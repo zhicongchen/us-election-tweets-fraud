@@ -1,0 +1,1010 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who Gets Heard When an Election Is Called Stolen?</title>
+<meta name="description" content="Standing, political utility, and reach in election-fraud discourse on Twitter/X around the 2020 and 2024 U.S. presidential elections.">
+<meta property="og:title" content="Who Gets Heard When an Election Is Called Stolen?">
+<meta property="og:description" content="Which communicators turned election-fraud claims into reach on Twitter/X in 2020 and 2024, and why, visualized.">
+<meta property="og:type" content="article">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Quattrocento+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+<style>
+:root {
+  color-scheme: light;
+  --page: #ffffff;
+  --surface: #ffffff;
+  --ink: #0f1b2d;
+  --ink-2: #44536a;
+  --muted: #5f6f86;
+  --grid: #e3e9f1;
+  --axis: #c2cddb;
+  --border: rgba(15, 40, 80, 0.12);
+  --wash: rgba(31, 86, 179, 0.07);
+  --accent: #1f56b3;
+  --c2020: #1f56b3;
+  --c2024: #4aa0ea;
+  --bench: #9aa7b8;
+  --other: #cdd5df;
+  /* account types (validated adjacent order) */
+  --t-political: #2747b0;
+  --t-media: #5aa6ee;
+  --t-influencer: #e5832c;
+  --t-institutional: #0fa3b8;
+  --t-ordinary: #7b63d6;
+  /* stance (validated adjacent order) */
+  --s-support: #2747b0;
+  --s-rebut: #47b3d6;
+  --s-neutral: #8a6fdc;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --page: #0b111b;
+    --surface: #121a26;
+    --ink: #eef3fa;
+    --ink-2: #b4c0d3;
+    --muted: #8d9bb0;
+    --grid: #223047;
+    --axis: #3a4a63;
+    --border: rgba(180, 205, 240, 0.13);
+    --wash: rgba(70, 167, 232, 0.10);
+    --accent: #6fa8f0;
+    --c2020: #3c6fd4;
+    --c2024: #46a7e8;
+    --bench: #6b7a90;
+    --other: #34435a;
+    --t-political: #3d63d1;
+    --t-media: #46a7e8;
+    --t-influencer: #de7f2a;
+    --t-institutional: #12a3b6;
+    --t-ordinary: #9a83ea;
+    --s-support: #3d63d1;
+    --s-rebut: #12a3b6;
+    --s-neutral: #9a83ea;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #0b111b;
+  --surface: #121a26;
+  --ink: #eef3fa;
+  --ink-2: #b4c0d3;
+  --muted: #8d9bb0;
+  --grid: #223047;
+  --axis: #3a4a63;
+  --border: rgba(180, 205, 240, 0.13);
+  --wash: rgba(70, 167, 232, 0.10);
+  --accent: #6fa8f0;
+  --c2020: #3c6fd4;
+  --c2024: #46a7e8;
+  --bench: #6b7a90;
+  --other: #34435a;
+  --t-political: #3d63d1;
+  --t-media: #46a7e8;
+  --t-influencer: #de7f2a;
+  --t-institutional: #12a3b6;
+  --t-ordinary: #9a83ea;
+  --s-support: #3d63d1;
+  --s-rebut: #12a3b6;
+  --s-neutral: #9a83ea;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font: 17px/1.6 "Quattrocento Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+a { color: var(--accent); text-underline-offset: 3px; }
+.wrap { max-width: 860px; margin: 0 auto; padding: 0 16px; }
+.prose { max-width: 680px; }
+
+.top { position: relative; border-bottom: 1px solid var(--border); }
+header.hero { padding: 64px 16px 36px; }
+.eyebrow { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); font-weight: 700; margin: 0 0 12px; }
+h1 { font-size: clamp(32px, 6.2vw, 50px); line-height: 1.08; letter-spacing: -0.01em; margin: 0 0 16px; font-weight: 700; }
+.dek { font-size: clamp(18px, 2.5vw, 21px); color: var(--ink-2); margin: 0 0 20px; max-width: 680px; line-height: 1.45; }
+.byline { font-size: 15px; color: var(--muted); margin: 0; }
+
+.tiles { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 32px 0 0; }
+@media (min-width: 720px) { .tiles { grid-template-columns: repeat(4, 1fr); } }
+.tile { background: var(--surface); border: 1px solid var(--border); border-top: 3px solid var(--accent); border-radius: 10px; padding: 16px; }
+.tile .v { font-size: 30px; font-weight: 700; line-height: 1.1; color: var(--ink); }
+.tile .v small { font-size: 18px; font-weight: 700; color: var(--ink-2); }
+.tile .k { font-size: 14px; color: var(--ink-2); margin-top: 6px; line-height: 1.4; }
+
+nav.toc { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 15px; color: var(--ink-2); padding: 14px 0; border-bottom: 1px solid var(--border); margin: 8px 0 8px; }
+nav.toc a { text-decoration: none; color: var(--ink-2); }
+nav.toc a:hover { text-decoration: underline; color: var(--accent); }
+
+section { padding: 44px 0 8px; }
+h2 { font-size: clamp(23px, 3.6vw, 29px); line-height: 1.2; margin: 0 0 12px; font-weight: 700; }
+h3.sub-h { font-size: 20px; margin: 28px 0 10px; }
+.rq { font-size: 13px; color: var(--accent); font-weight: 700; letter-spacing: .06em; text-transform: uppercase; margin: 0 0 6px; }
+p { margin: 0 0 14px; }
+.key { color: var(--ink); font-weight: 700; }
+
+figure { margin: 20px 0 8px; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 18px 18px 12px; }
+figure h3 { font-size: 17px; margin: 0 0 2px; line-height: 1.35; }
+figure .sub { font-size: 14px; color: var(--ink-2); margin: 0 0 10px; }
+figcaption { font-size: 13.5px; color: var(--muted); margin-top: 10px; line-height: 1.5; }
+.chart { width: 100%; position: relative; }
+.chart svg { display: block; overflow: visible; }
+.chart text { font-family: inherit; }
+.chart text.halo { paint-order: stroke; stroke: var(--surface); stroke-width: 5px; stroke-linejoin: round; }
+
+.legend { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 14px; color: var(--ink-2); margin: 0 0 10px; }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.sw { width: 12px; height: 12px; border-radius: 3px; display: inline-block; flex: none; }
+.sw.line { height: 3px; border-radius: 2px; width: 16px; }
+.sw.dot { border-radius: 50%; }
+.sw.ring { border-radius: 50%; background: var(--surface); border: 2px solid var(--ink-2); }
+
+.controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 0 0 12px; font-size: 14px; color: var(--ink-2); }
+.seg { display: inline-flex; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+.seg button { font: inherit; font-size: 14px; color: var(--ink-2); background: transparent; border: 0; padding: 5px 12px; cursor: pointer; }
+.seg button + button { border-left: 1px solid var(--border); }
+.seg button[aria-pressed="true"] { background: var(--wash); color: var(--accent); font-weight: 700; }
+.seg button:focus-visible, [tabindex]:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+details.table { margin-top: 10px; font-size: 13.5px; }
+details.table summary { cursor: pointer; color: var(--ink-2); width: max-content; }
+.tscroll { overflow-x: auto; margin-top: 8px; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+th, td { text-align: right; padding: 5px 8px; border-bottom: 1px solid var(--grid); white-space: nowrap; }
+th:first-child, td:first-child { text-align: left; white-space: normal; }
+th { color: var(--ink-2); font-weight: 700; }
+
+.flow { display: grid; grid-template-columns: auto repeat(4, 1fr); gap: 0; font-size: 15px; margin: 16px 0 6px; overflow-x: auto; }
+.flow div { padding: 8px 10px; border-bottom: 1px solid var(--grid); font-variant-numeric: tabular-nums; }
+.flow .h { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .04em; border-bottom-color: var(--axis); }
+.flow .c { font-weight: 700; display: flex; align-items: center; gap: 8px; }
+.flow .n { text-align: right; }
+
+.callout { border-left: 3px solid var(--accent); padding: 4px 0 4px 16px; color: var(--ink-2); margin: 18px 0; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin: 16px 0; }
+.cards div { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; font-size: 15px; color: var(--ink-2); }
+.cards b { color: var(--ink); display: block; margin-bottom: 4px; font-size: 16px; }
+.cards.argue div { border-top: 3px solid var(--accent); }
+
+.conclusion { background: var(--wash); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; margin: 20px 0 0; font-size: 18px; line-height: 1.55; }
+
+footer { margin: 48px 0 0; padding: 28px 0 48px; border-top: 1px solid var(--border); font-size: 15px; color: var(--ink-2); }
+footer h2 { font-size: 19px; }
+
+#tip {
+  position: fixed; z-index: 10; pointer-events: none; max-width: 280px;
+  background: var(--surface); color: var(--ink); border: 1px solid var(--border);
+  box-shadow: 0 4px 18px rgba(10, 30, 70, 0.16); border-radius: 8px; padding: 8px 10px;
+  font-size: 13.5px; line-height: 1.45;
+}
+#tip b { font-weight: 700; }
+#tip .m { color: var(--ink-2); }
+#tip .row { display: flex; align-items: center; gap: 6px; }
+
+.theme-toggle { position: absolute; top: 16px; right: 16px; font: inherit; font-size: 14px; color: var(--ink-2); background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 4px 10px; cursor: pointer; }
+
+@media (max-width: 560px) {
+  header.hero { padding-top: 56px; }
+  figure { padding: 14px 12px 10px; }
+  .flow { font-size: 13px; }
+}
+@media print {
+  .theme-toggle, .controls, #tip { display: none !important; }
+  figure { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="top">
+<button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle light or dark theme">Theme</button>
+<header class="hero wrap">
+  <p class="eyebrow">Research · Political communication · Twitter/X, 2020 &amp; 2024</p>
+  <h1>Who Gets Heard When an Election Is Called Stolen?</h1>
+  <p class="dek">Standing, political utility, and reach in election-fraud discourse on Twitter/X around the 2020 and 2024 U.S. presidential elections.</p>
+  <p class="byline">Zhicong Chen · Department of Communications and New Media, National University of Singapore</p>
+
+  <div class="tiles" aria-label="Headline findings">
+    <div class="tile"><div class="v">10.4% <small>→ 2.7%</small></div><div class="k">of original election posts made explicit fraud claims (2020 → 2024)</div></div>
+    <div class="tile"><div class="v">0.88 <small>/ 0.91</small></div><div class="k">retweet salience of fraud posts. Below 1: not over-amplified as a genre.</div></div>
+    <div class="tile"><div class="v">11–23%</div><div class="k">of fraud retweets went to the most prolific 1% of fraud posters, against 42–47% in election talk overall</div></div>
+    <div class="tile"><div class="v">88%</div><div class="k">of retweets of the most-engaged 2024 fraud posts went to partisan influencers and activists</div></div>
+  </div>
+</header>
+</div>
+
+<div class="wrap">
+<nav class="toc" aria-label="Sections">
+  <a href="#argument">Argument</a>
+  <a href="#prevalence">1 · Prevalence</a>
+  <a href="#salience">2 · Salience</a>
+  <a href="#concentration">3 · Concentration</a>
+  <a href="#who">4 · Who gets heard</a>
+  <a href="#claims">5 · Claims</a>
+  <a href="#stance">6 · Critics</a>
+  <a href="#persistence">7 · Persistence</a>
+  <a href="#discussion">What it means</a>
+  <a href="#data">Data &amp; caveats</a>
+</nav>
+
+<section id="argument">
+  <div class="prose">
+    <p class="rq">The question</p>
+    <h2>Concentration is not the puzzle. Allocation is.</h2>
+    <p>Attention on social media is concentrated for almost any topic: a few posts capture most engagement. So the fact that attention to election-fraud claims is concentrated says little on its own. What needs explaining is <em>who</em> turns fraud claims into reach, and why those speakers rather than others.</p>
+    <p>Two common answers fall short. A content-based answer says false and moralized claims outperform other content, so fraud talk should be over-amplified whoever voices it. A volume-based answer looks to the accounts that post the most. This study argues instead that reach for claims that contest an election's legitimacy depends on <span class="key">standing</span> and <span class="key">utility</span>.</p>
+  </div>
+  <div class="cards argue">
+    <div><b>Standing: a certification logic</b>A claim that an election was stolen concerns facts audiences cannot see for themselves. Its credibility rests on who says it, not on how many repeat it. So audiences amplify speakers whose office, institution, or audience lets them appear to certify the claim, and pass over the many who repeat it.</div>
+    <div><b>Utility: who has a use for the claim</b>Which kind of standing pays depends on the political moment. After a disputed loss, officeholders and allied media carry the claim. After a win, it is costly for officeholders but still useful to partisan influencers, whose standing comes from their audiences. Critics engage only when the claim threatens an outcome.</div>
+  </div>
+  <div class="prose">
+    <p>The 2020 and 2024 elections give leverage because the claim's repertoire stayed available while its political use reversed: Trump lost in 2020 and won in 2024. Throughout, fraud talk is benchmarked against election talk in general. The study separates <span class="key">prevalence</span> (how much of the election conversation made fraud claims), <span class="key">salience</span> (whether those posts drew more engagement than their volume implied), and <span class="key">concentration</span> (how unequally that engagement was spread across posts and accounts).</p>
+  </div>
+</section>
+
+<!-- 1 PREVALENCE -->
+<section id="prevalence">
+  <div class="prose">
+    <p class="rq">RQ1 · Prevalence</p>
+    <h2>Fraud talk was four times as common in 2020, and almost all of it came after the vote</h2>
+    <p>Explicit fraud claims were 10.4% of original election posts in 2020 and 2.7% in 2024. In 2020 they were 1.5% of election posts before election day and 14.3% after it, and stayed between 13% and 19% every week through early January. In 2024 they rose only from 1.9% to 3.2%, peaking at 4.3% in the week after the election. Over the same matched window (30 days before to 25 days after), the shares were 7.4% and 2.7%.</p>
+  </div>
+  <figure>
+    <h3>Weekly share of original election posts that made explicit fraud claims</h3>
+    <p class="sub">Weeks aligned by days from election day (Nov 3, 2020; Nov 5, 2024).</p>
+    <div class="controls">
+      <span>Share of election</span>
+      <div class="seg" role="group" aria-label="Measure">
+        <button type="button" data-metric="posts" aria-pressed="true">posts</button>
+        <button type="button" data-metric="retweets" aria-pressed="false">retweets</button>
+        <button type="button" data-metric="likes" aria-pressed="false">likes</button>
+      </div>
+    </div>
+    <div class="legend">
+      <span><i class="sw line" style="background:var(--c2020)"></i>2020</span>
+      <span><i class="sw line" style="background:var(--c2024)"></i>2024</span>
+      <span><i class="sw ring"></i>Thin week (&lt; 20,000 election posts)</span>
+    </div>
+    <div class="chart" id="chart-weekly"></div>
+    <figcaption>Points sit at the middle of each week. The first week of each window holds a single day, and the last week holds six. The 2024 archive has thin coverage on 16 of 54 days, including election eve and election day.</figcaption>
+    <details class="table"><summary>Data table</summary><div class="tscroll" id="table-weekly"></div></details>
+  </figure>
+</section>
+
+<!-- 2 SALIENCE -->
+<section id="salience">
+  <div class="prose">
+    <p class="rq">RQ2 · Salience</p>
+    <h2>Fraud posts were not over-amplified as a genre</h2>
+    <p>The salience ratio divides fraud posts' share of election retweets (or likes) by their share of election posts. Above 1 would mean fraud talk drew more attention than its volume implied. In neither cycle did it: retweets were roughly proportional to volume, and likes fell short. Reach did not attach to the claim itself. The result holds when hashtag-only fraud posts are counted (retweet ratios 0.80 and 0.85) and when 2024 is restricted to its 38 well-covered days (1.04).</p>
+    <p>Two partial exceptions stand out. In 2020, the small set of pre-election fraud posts drew more retweets than their volume implied (1.33). In 2024, posts making <em>specific</em> allegations (stolen election, illegal ballots, Stop the Steal) did too (1.54), although the same kind of post was under-amplified in 2020 (0.70).</p>
+  </div>
+  <figure>
+    <h3>Salience ratio of fraud posts, with 95% bootstrap intervals</h3>
+    <p class="sub">Fraud share of election engagement ÷ fraud share of election posts.</p>
+    <div class="legend">
+      <span><i class="sw dot" style="background:var(--c2020)"></i>2020</span>
+      <span><i class="sw dot" style="background:var(--c2024)"></i>2024</span>
+    </div>
+    <div class="chart" id="chart-salience"></div>
+    <figcaption>Poisson bootstrap over posts, 200 replicates. Wide 2024 intervals reflect how few posts carried its fraud engagement.</figcaption>
+    <details class="table"><summary>Data table</summary><div class="tscroll" id="table-salience"></div></details>
+  </figure>
+  <div class="prose"><p>The near-proportional average rests on a few posts. Take away the most-retweeted fraud posts and the ratio collapses, especially in 2024: without its top 100 posts (0.8% of fraud posts), 2024 fraud talk drew almost no retweets at all.</p></div>
+  <figure>
+    <h3>Retweet salience after removing the most-retweeted fraud posts</h3>
+    <p class="sub">Each step drops the top 1, 10, or 100 fraud posts by retweets.</p>
+    <div class="legend">
+      <span><i class="sw line" style="background:var(--c2020)"></i>2020</span>
+      <span><i class="sw line" style="background:var(--c2024)"></i>2024</span>
+    </div>
+    <div class="chart" id="chart-drop"></div>
+    <details class="table"><summary>Data table</summary><div class="tscroll" id="table-drop"></div></details>
+  </figure>
+</section>
+
+<!-- 3 CONCENTRATION -->
+<section id="concentration">
+  <div class="prose">
+    <p class="rq">RQ2 · Concentration</p>
+    <h2>Concentration is the baseline, not the finding</h2>
+    <p>About 90% of fraud posts in 2020 and 87% in 2024 got <span class="key">no retweets at all</span>. The most-retweeted 1% of fraud posts drew 92% of fraud retweets in 2020 and 97% in 2024. In 2024, <span class="key">eleven posts held half of all fraud retweets</span>. In 2020 it took 271, but that gap reflects corpus size: in random 2020 samples the size of the 2024 corpus, a median of 6 posts (95% range 2–14) held half.</p>
+    <p>Election talk in general was almost as unequal. Its top 1% of posts drew 90% (2020) and 95% (2024) of election retweets. Fraud talk did not travel farther than other election talk, and its attention was only slightly more concentrated. What sets it apart is <em>who</em> held that attention.</p>
+  </div>
+  <figure>
+    <h3>Share of retweets held by the most-retweeted posts</h3>
+    <p class="sub">Fraud posts compared with all original election posts in the same cycle.</p>
+    <div class="legend">
+      <span><i class="sw" style="background:var(--accent)"></i>Top 10 posts</span>
+      <span><i class="sw" style="background:var(--accent);opacity:.45"></i>Posts 11–100</span>
+      <span><i class="sw" style="background:var(--other)"></i>All other posts</span>
+    </div>
+    <div class="chart" id="chart-conc"></div>
+    <figcaption>Bars take the colour of their cycle: solid for the top 10 posts, lighter for posts 11–100. Top 1% of posts: 92.1% (2020) and 96.8% (2024) of fraud retweets, against 90.2% and 95.3% of all election retweets. Gini coefficients of fraud retweets: 0.993 (2020), 0.996 (2024).</figcaption>
+    <details class="table"><summary>Data table</summary><div class="tscroll" id="table-conc"></div></details>
+  </figure>
+</section>
+
+<!-- 4 WHO -->
+<section id="who">
+  <div class="prose">
+    <p class="rq">RQ3 · Who converts fraud claims into reach</p>
+    <h2>Repetition bought little reach</h2>
+    <p>Take the top 1% of accounts in two ways. By <em>volume</em>, they are the accounts that posted most often. By <em>attention</em>, they are the accounts whose posts drew the most retweets. For fraud talk, the attention elites wrote 7.5% (2020) and 1.8% (2024) of fraud posts but captured 95% and 98% of fraud retweets. The most prolific 1% wrote 20% and 7% of fraud posts and received only 11% and 23% of the retweets.</p>
+    <p>The benchmark shows what is distinctive. In election talk generally, attention was just as concentrated, but the most prolific posters were far more visible: they received <span class="key">42% and 47% of election retweets</span>. They also overlapped more with the attention elites (20% and 14% of them, against 12% and 5% for fraud talk). Fraud talk separated the accounts that wrote it from the accounts that were seen, as the certification logic predicts.</p>
+  </div>
+  <figure>
+    <h3>Share of posts written vs. share of retweets received, top 1% of accounts</h3>
+    <p class="sub">Fraud-posting accounts compared with all election-posting accounts, by volume and by attention.</p>
+    <div class="legend">
+      <span><i class="sw ring"></i>Share of posts written</span>
+      <span><i class="sw dot" style="background:var(--ink-2)"></i>Share of retweets received</span>
+      <span><i class="sw line" style="background:var(--c2020)"></i>Fraud talk, 2020</span>
+      <span><i class="sw line" style="background:var(--c2024)"></i>Fraud talk, 2024</span>
+      <span><i class="sw line" style="background:var(--bench)"></i>All election talk</span>
+    </div>
+    <div class="chart" id="chart-elites"></div>
+    <figcaption>Fraud-posting accounts: 411,860 (2020) and 9,674 (2024). Elites are defined the same way for fraud and all election posting; attention elites are the top 1% by retweets or by likes.</figcaption>
+    <details class="table"><summary>Data table</summary><div class="tscroll" id="table-elites"></div></details>
+  </figure>
+
+  <div class="prose">
+    <h3 class="sub-h">Which standing pays depends on who the claim serves</h3>
+    <p>In 2020, after Trump's defeat, fraud attention was shared by media elites (anchors, reporters, networks), political elites (members of Congress, White House and campaign officials, Trump's lawyers, and a sitting Federal Election Commission commissioner), and movement and influencer accounts. In 2024, after his win, <span class="key">partisan influencer and activist accounts</span> held it: 35 of the top 50, with 7 media elites and only 4 political elites. Under every coder, influencers rose from 15–22 of the top 50 to 31–36, and political elites fell from 10–12 to 3–5.</p>
+    <p>The volume layer did not change. In both cycles the most prolific accounts were ordinary users and activists, and none was a political or media elite. The shift lay in who held attention, not in who produced volume.</p>
+  </div>
+  <figure>
+    <h3>The 50 accounts with the most fraud attention, by type</h3>
+    <p class="sub">Each square is one account. Orange marks accounts whose standing comes from an audience rather than from office or institutions.</p>
+    <div class="legend" id="legend-types"></div>
+    <div class="chart" id="chart-waffle"></div>
+    <details class="table"><summary>Data table</summary><div class="tscroll" id="table-waffle"></div></details>
+  </figure>
+  <figure>
+    <h3>Who wrote the most-engaged fraud posts, by share of their retweets</h3>
+    <p class="sub">The top 100 fraud posts by retweets and by likes in each cycle, typed by author.</p>
+    <div class="legend" id="legend-types-2"></div>
+    <div class="chart" id="chart-authors"></div>
+    <figcaption>Covers posts by coded accounts, which held 79% (2020) and 81% (2024) of these posts' retweets. The 2020 "ordinary user" share is a single viral post. Hover a segment for the range across coders.</figcaption>
+    <details class="table"><summary>Data table</summary><div class="tscroll" id="table-authors"></div></details>
+  </figure>
+</section>
+
+<!-- 5 CLAIMS -->
+<section id="claims">
+  <div class="prose">
+    <p class="rq">RQ3 · Claim families</p>
+    <h2>The claims that drew attention changed with the speakers</h2>
+    <p>In 2020, generic "voter fraud" talk dominated both volume (62%) and attention (68%). In 2024 it was 26% of posts and drew 9% of retweets. <em>Stop the Steal</em> posts were 8% of fraud posts but drew 34% of fraud retweets, and <em>illegal ballots</em> posts were 10% of posts and drew 24%. Much of this concerned post-election counting disputes in down-ballot races, especially Pennsylvania's Senate race, after the presidential result was known.</p>
+  </div>
+  <figure>
+    <h3>Claim families: share of fraud posts vs. share of fraud retweets</h3>
+    <p class="sub">Sorted by share of 2024 fraud retweets.</p>
+    <div class="legend">
+      <span><i class="sw ring"></i>Share of fraud posts</span>
+      <span><i class="sw dot" style="background:var(--ink-2)"></i>Share of fraud retweets</span>
+      <span><i class="sw line" style="background:var(--c2020)"></i>2020</span>
+      <span><i class="sw line" style="background:var(--c2024)"></i>2024</span>
+    </div>
+    <div class="chart" id="chart-families"></div>
+    <figcaption>Each explicit fraud post goes into one family through an ordered set of patterns. "Generic election fraud" covers explicit posts that match no more specific family.</figcaption>
+    <details class="table"><summary>Data table</summary><div class="tscroll" id="table-families"></div></details>
+  </figure>
+</section>
+
+<!-- 6 STANCE -->
+<section id="stance">
+  <div class="prose">
+    <p class="rq">RQ4 · Critics</p>
+    <h2>Critics also answer to utility: a two-sided flow became one-sided</h2>
+    <p>Fraud vocabulary is not the property of its proponents. Critics mock fraud claims, journalists report and debunk them. In a random sample, 68% of 2020 fraud posts supported a fraud claim and 22% rebutted or mocked one. In 2024, 87% supported and 10% rebutted. Among posts taking a side, support rose from 76% to 90% (Fisher's exact test, p = .01), and it rose under every coder.</p>
+    <p>The <em>attention</em> shows the sharper change. Among the most-engaged 2020 posts, <span class="key">rebuttals drew as many retweets as supporting posts</span> (43% each). That parity rests heavily on one post: the most-retweeted 2020 fraud post, which mocked Trump supporters' belief in fraud and drew 7% of all 2020 fraud retweets. Without it, supporting posts drew 57% and rebuttals 26%. In 2024, supporting posts drew 87% and rebuttals 9%, with or without the top post. In 2020, when the claims threatened the result, critics had reason to answer them. In 2024 they had little.</p>
+  </div>
+  <figure>
+    <h3>Stance of fraud posts: what was written vs. what drew attention</h3>
+    <p class="sub">Random sample, as a share of posts. Most-engaged posts, as a share of their retweets.</p>
+    <div class="legend" id="legend-stance"></div>
+    <div class="chart" id="chart-stance"></div>
+    <figcaption>Supports: asserts, insinuates, or agrees that fraud occurred, whoever is accused. Majority vote of three local language models. Hover a segment for the range across coders.</figcaption>
+    <details class="table"><summary>Data table</summary><div class="tscroll" id="table-stance"></div></details>
+  </figure>
+  <p class="callout prose">The most-engaged 2024 fraud posts hold 93% of all 2024 fraud retweets. Most platform attention to fraud talk that year went to claims left unanswered within the same attention layer.</p>
+</section>
+
+<!-- 7 PERSISTENCE -->
+<section id="persistence">
+  <div class="prose">
+    <p class="rq">RQ5 · Persistence</p>
+    <h2>A core of repeat speakers held the 2024 attention layer</h2>
+    <p>Fraud narratives can travel across elections as a repertoire anyone can reuse, or through a core of speakers who carry them. The repertoire travelled: all seven claim families appeared in both cycles, and 33 of the top 100 fraud hashtags recurred, against 29 of 100 for election-integrity hashtags.</p>
+    <p>So did the speakers, more than a baseline would predict. Of the accounts that posted fraud claims in 2024, 15.2% had posted fraud claims in 2020, against 9.8% of accounts that posted only other election content. The effect was strongest in the attention layer: <span class="key">36 of the 111 attention elites of 2024 (32%) had posted fraud claims in 2020</span>. When office-based certifiers stepped back, audience-based standing was held largely by accounts that had built it by carrying the claim before.</p>
+  </div>
+  <figure>
+    <h3>Share of 2024 accounts that had posted fraud claims in 2020</h3>
+    <p class="sub">Accounts matched by numeric user ID across the two archives.</p>
+    <div class="chart" id="chart-persist"></div>
+    <figcaption>Fraud-posting and other election accounts in 2024 were equally likely to appear in the 2020 archive at all (24% each). Measured from 2020, fraud posters were more than twice as likely as other election posters to reappear in 2024 (5.8% vs. 2.5%).</figcaption>
+    <details class="table"><summary>Data table</summary><div class="tscroll" id="table-persist"></div></details>
+  </figure>
+</section>
+
+<!-- DISCUSSION -->
+<section id="discussion">
+  <div class="prose">
+    <p class="rq">Discussion</p>
+    <h2>What it means</h2>
+  </div>
+  <div class="cards">
+    <div><b>Repetition does not buy reach; standing does</b>Ordinary users wrote most fraud posts, and almost nobody saw them. The opinion leaders of platform fraud talk are selected by the crowd, but not from among its most active members. Studies of "supersharers" find the accounts that post most, not the accounts that are seen.</div>
+    <div><b>Which standing pays depends on who the claim serves</b>When the claim served an office-holding coalition, officeholders carried it, and other officeholders could answer them. When it no longer did, it passed to influencers who are less answerable to party elites and have their own reasons to keep it alive.</div>
+    <div><b>Critics answer to utility too</b>In 2020, audiences often met fraud vocabulary as mockery, fact-checking, or reporting. In 2024 they met it mostly as unanswered claims. Disengaging avoids spreading a claim's language, but it leaves the visible layer to the claim's proponents.</div>
+    <div><b>Concrete claims may stand in for standing</b>Specific allegations tied to named events were over-amplified only in 2024, when office-holding certifiers had withdrawn. A claim anchored in a concrete event may carry some of its own evidentiary weight. The design can suggest this but not test it.</div>
+  </div>
+  <p class="conclusion prose">Electoral distrust on platforms is sustained by speakers whose standing fits the claim's political moment, not by the volume of talk. The question shifts from how much fraud talk circulates, or how concentrated its attention is, to which speakers audiences treat as able to certify it, and why.</p>
+</section>
+
+<!-- DATA -->
+<section id="data">
+  <div class="prose">
+    <h2>Data and method</h2>
+    <p>Two public research archives: the #Election2020 archive (Chen, Deb &amp; Ferrara, 2022), hydrated from tweet IDs, and the X-24 archive of the 2024 election (Balasubramanian et al., 2024). The unit of analysis is the <em>original post</em> (tweets, replies, and quotes), deduplicated. Retweets are dropped because a retweet record carries the cumulative counts of the post it reshares. One rule-based phrase taxonomy is applied to both cycles. "Big lie" is excluded because critics mostly use it.</p>
+    <p>Stance and account types are the majority vote of three open-weight language models run locally (Qwen3.5 9B, Qwen3.8 27B, GLM-4.7-Flash), applying one written codebook with deterministic decoding. Agreement among the models (Krippendorff's α) was 0.67 for fraud claims, 0.68 for stance, and 0.75 for account type. Coded findings are reported with their range across coders.</p>
+  </div>
+  <div class="flow" role="table" aria-label="Records at each stage of the pipeline">
+    <div class="h" role="columnheader">Cycle</div>
+    <div class="h n" role="columnheader">Records read</div>
+    <div class="h n" role="columnheader">Original posts in window</div>
+    <div class="h n" role="columnheader">Election posts</div>
+    <div class="h n" role="columnheader">Explicit fraud posts</div>
+    <div class="c" role="cell"><i class="sw" style="background:var(--c2020)"></i>2020</div>
+    <div class="n" role="cell">244.7M</div><div class="n" role="cell">88.6M</div><div class="n" role="cell">9,869,931</div><div class="n" role="cell">1,031,119</div>
+    <div class="c" role="cell"><i class="sw" style="background:var(--c2024)"></i>2024</div>
+    <div class="n" role="cell">15.2M</div><div class="n" role="cell">8.0M</div><div class="n" role="cell">447,925</div><div class="n" role="cell">12,271</div>
+  </div>
+  <p class="prose" style="font-size:15px;color:var(--ink-2)">Windows: Oct 4, 2020 – Jan 2, 2021 (T−30 to T+60) and Oct 6 – Nov 30, 2024 (T−30 to T+25, where the archive ends). The archives differ greatly in size and design, so the study compares within-cycle shares and distributions, not raw volumes.</p>
+
+  <div class="prose">
+    <h3 class="sub-h">What this does and does not show</h3>
+  </div>
+  <div class="cards">
+    <div><b>Some prominent accounts are missing</b>Trump's posts are absent from both archives. Hydration cannot recover accounts suspended after Jan 6, 2021. The 2024 archive holds only two election posts by Elon Musk, so its keyword collection missed some high-profile accounts.</div>
+    <div><b>Uneven 2024 coverage</b>16 of 54 days, including election eve and election day, have fewer than 1,000 election posts, and two days are missing. Restricting to the 38 well-covered days leaves the salience results intact.</div>
+    <div><b>Automated coding, not human-validated</b>Agreement among the models shows consistency, not accuracy: they can share errors, especially with sarcasm. Account types were coded for the top accounts only, so the results show who held each layer, not the reach premium of a type net of audience size.</div>
+    <div><b>Observational, one platform</b>Outcome, platform ownership, and archive design all changed between cycles, so the comparison cannot isolate any one mechanism. Engagement measures visibility on Twitter/X, not belief or trust. Fraud prevalence is a lower bound.</div>
+  </div>
+</section>
+</div>
+
+<footer>
+  <div class="wrap">
+    <h2>Sources</h2>
+    <p><b>Source archives.</b> Chen, E., Deb, A., &amp; Ferrara, E. (2022). #Election2020: The first public Twitter dataset on the 2020 US presidential election. <em>Journal of Computational Social Science, 5</em>(1), 1–18. · Balasubramanian, A., et al. (2024). A public dataset tracking social media discourse about the 2024 U.S. presidential election on Twitter/X. arXiv:2411.00376.</p>
+  </div>
+</footer>
+
+<div id="tip" role="tooltip" hidden></div>
+
+<script>
+"use strict";
+// Figures come from the pipeline tables (analysis/processed/*.csv) and the
+// three-model majority vote in coder_findings.csv; ranges span the three models
+// and the earlier interactive coding pass.
+const D = {
+  weekly: {
+    // [days from election to week start, week start, election posts, fraud share of posts, of retweets, of likes]
+    2020: [[-36,"2020-09-28",50272,.009110,.002397,.001501],[-29,"2020-10-05",537777,.012769,.012772,.007597],[-22,"2020-10-12",618665,.022272,.041983,.022934],[-15,"2020-10-19",641622,.014577,.020412,.010858],[-8,"2020-10-26",945513,.012134,.011053,.007367],[-1,"2020-11-02",1130446,.057896,.095150,.052840],[6,"2020-11-09",922916,.158454,.173229,.155639],[13,"2020-11-16",906697,.140902,.129765,.112090],[20,"2020-11-23",767146,.146288,.113359,.102594],[27,"2020-11-30",895039,.187101,.175041,.160599],[34,"2020-12-07",768317,.126264,.082034,.077068],[41,"2020-12-14",639511,.148024,.122152,.102128],[48,"2020-12-21",511237,.169835,.193011,.179880],[55,"2020-12-28",534773,.171211,.134614,.132420]],
+    2024: [[-36,"2024-09-30",15625,.024512,.002924,.004943],[-29,"2024-10-07",102090,.017700,.016681,.010951],[-22,"2024-10-14",31413,.017350,.001387,.001600],[-15,"2024-10-21",1942,.012358,.000022,.000056],[-8,"2024-10-28",12706,.027310,.017232,.019082],[-1,"2024-11-04",51877,.019392,.010471,.005601],[6,"2024-11-11",56239,.042995,.110554,.086333],[13,"2024-11-18",104305,.034399,.066670,.055606],[20,"2024-11-25",71728,.030016,.029133,.024868]]
+  },
+  salience: {
+    2020: {retweets: [.879, .778, 1.011], likes: [.754, .681, .828]},
+    2024: {retweets: [.913, .574, 1.228], likes: [.657, .408, .906]}
+  },
+  drop: {2020: [.879, .822, .775, .595], 2024: [.913, .844, .481, .039]},
+  conc: {
+    2020: {fraud: {n: 1031119, top10: .1286, top100: .3437, top1pct: .9208, to50: 271}, all: {n: 9869931, top10: .0290, top100: .1045, top1pct: .9025, to50: 3030}},
+    2024: {fraud: {n: 12271, top10: .4795, top100: .9589, top1pct: .9684, to50: 11}, all: {n: 447925, top10: .0677, top100: .3155, top1pct: .9533, to50: 245}}
+  },
+  // top 1% of accounts: share of posts written, share of retweets received, overlap with the other elite set
+  elites: {
+    2020: {
+      fraud: {volume: {n: 4121, posts: .2017, rts: .1145}, attention: {n: 5161, posts: .0753, rts: .9463}, overlap: [640, 5161]},
+      all: {volume: {posts: .257, rts: .420}, attention: {n: 29460, posts: .118, rts: .948}, overlap: [5932, 29460]}
+    },
+    2024: {
+      fraud: {volume: {n: 98, posts: .0716, rts: .2272}, attention: {n: 111, posts: .0183, rts: .9772}, overlap: [6, 111]},
+      all: {volume: {posts: .139, rts: .467}, attention: {n: 2787, posts: .048, rts: .981}, overlap: [400, 2787]}
+    }
+  },
+  // value, low, high across coders
+  top50: {
+    2020: {political: [11, 10, 12], media: [16, 15, 19], influencer: [17, 15, 22], institutional: [1, 0, 3], ordinary: [2, 1, 3], other: [3]},
+    2024: {political: [4, 3, 5], media: [7, 6, 8], influencer: [35, 31, 36], institutional: [0, 0, 0], ordinary: [4, 3, 6], other: [0]}
+  },
+  authors: {
+    2020: {political: [.301, .211, .303], media: [.210, .197, .253], influencer: [.170, .161, .198], institutional: [.024, 0, .086], ordinary: [.295, .288, .288]},
+    2024: {political: [.055, .054, .099], media: [.058, .053, .069], influencer: [.879, .768, .880], institutional: [0, 0, 0], ordinary: [.008, .008, .081]}
+  },
+  stance: {
+    random: {
+      2020: {support: [.680, .63, .69], rebut: [.220, .17, .27], neutral: [.060, .04, .11]},
+      2024: {support: [.869, .82, .89], rebut: [.101, .07, .14], neutral: [0, 0, .02]}
+    },
+    top: {
+      2020: {support: [.4349, .381, .509], rebut: [.431, .353, .470], neutral: [.125, .037, .139]},
+      2024: {support: [.870, .847, .904], rebut: [.085, .085, .094], neutral: [.042, 0, .064]}
+    },
+    // most-engaged posts without each cycle's most-retweeted post (support, rebut)
+    topExcl: {2020: [.567, .257], 2024: [.858, .093]}
+  },
+  families: [
+    // key, label, 2020 [posts, retweets], 2024 [posts, retweets]
+    ["stop_the_steal", "Stop the Steal", [.0704, .0506], [.0755, .3363]],
+    ["illegal_ballots", "Illegal ballots", [.0118, .0229], [.0976, .2420]],
+    ["other_explicit_fraud", "Generic “election fraud”", [.2191, .1914], [.3391, .2291]],
+    ["voter_fraud", "Voter fraud", [.6187, .6800], [.2589, .0919]],
+    ["rigged_election", "Rigged election", [.0364, .0226], [.0426, .0624]],
+    ["stolen_election", "Stolen election", [.0182, .0126], [.1226, .0373]],
+    ["ballot_stuffing", "Ballot stuffing / fake ballots", [.0255, .0199], [.0636, .0010]]
+  ],
+  persist: [
+    ["2024 attention elites (top 1% by fraud retweets)", 36, 111, true],
+    ["2024 volume elites (top 1% by fraud posts)", 25, 98, true],
+    ["All 2024 fraud-posting accounts", 1475, 9674, true],
+    ["Baseline: 2024 accounts posting only other election content", 22467, 229331, false]
+  ]
+};
+
+// Order is the validated adjacent order of the palette.
+const TYPES = [
+  ["political", "Political elite", "--t-political"],
+  ["media", "Media elite", "--t-media"],
+  ["influencer", "Movement / influencer", "--t-influencer"],
+  ["institutional", "Institutional actor", "--t-institutional"],
+  ["ordinary", "Ordinary user", "--t-ordinary"],
+  ["other", "Unclear / no majority", "--other"]
+];
+const STANCES = [
+  ["support", "Supports a fraud claim", "--s-support"],
+  ["rebut", "Rebuts or mocks", "--s-rebut"],
+  ["neutral", "Neutral report", "--s-neutral"],
+  ["other", "Unclear / no majority", "--other"]
+];
+const CYC = {2020: "--c2020", 2024: "--c2024"};
+
+/* ---------- helpers ---------- */
+const $ = (s, r = document) => r.querySelector(s);
+const pct = (v, d = 0) => (v * 100).toFixed(d) + "%";
+const num = v => v.toLocaleString("en-US");
+const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const lin = (d, r) => v => r[0] + (v - d[0]) / (d[1] - d[0]) * (r[1] - r[0]);
+const v = name => `var(${name})`;
+const cssVal = name => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+const fmtWeek = s => new Date(s + "T00:00:00").toLocaleDateString("en-US", {month: "short", day: "numeric", year: "numeric"});
+const rangeTxt = (r, f) => r.length > 2 ? ` <span class="m">(coders: ${f(r[1])}–${f(r[2])})</span>` : "";
+let uid = 0;
+
+function luminance(hex) {
+  const m = hex.replace("#", "");
+  if (m.length < 6) return 0.5;
+  const c = [0, 2, 4].map(i => parseInt(m.slice(i, i + 2), 16) / 255).map(x => x <= .03928 ? x / 12.92 : ((x + .055) / 1.055) ** 2.4);
+  return .2126 * c[0] + .7152 * c[1] + .0722 * c[2];
+}
+const inkOn = name => luminance(cssVal(name)) > .22 ? "#0f1b2d" : "#ffffff";
+
+function svgWrap(w, h, label, inner) {
+  return `<svg viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" role="img" aria-label="${esc(label)}">${inner}</svg>`;
+}
+const txt = (x, y, s, o = {}) =>
+  `<text x="${x}" y="${y}" font-size="${o.size || 12}" text-anchor="${o.anchor || "start"}" ${o.weight ? `font-weight="${o.weight}"` : ""} style="fill:${o.fill || v("--ink-2")}" ${o.base ? `dominant-baseline="${o.base}"` : ""} ${o.halo ? `class="halo"` : ""}>${esc(s)}</text>`;
+const tipAttr = html => `data-tip="${esc(html)}" tabindex="0"`;
+
+function table(el, head, rows) {
+  el.innerHTML = `<table><thead><tr>${head.map(h => `<th>${h}</th>`).join("")}</tr></thead><tbody>${rows.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
+}
+
+function xAxis(x, ticks, y0, y1, h, f) {
+  return ticks.map(t => `<line x1="${x(t)}" x2="${x(t)}" y1="${y0}" y2="${y1}" style="stroke:${v("--grid")}" stroke-width="1"/>` +
+    txt(x(t), h - 4, f(t), {anchor: "middle", size: 11, fill: v("--muted")})).join("");
+}
+
+/* ---------- tooltip ---------- */
+const tip = $("#tip");
+function showTip(html, cx, cy) {
+  tip.innerHTML = html;
+  tip.hidden = false;
+  const r = tip.getBoundingClientRect();
+  let x = cx + 14, y = cy + 14;
+  if (x + r.width > innerWidth - 8) x = cx - r.width - 14;
+  if (y + r.height > innerHeight - 8) y = cy - r.height - 14;
+  tip.style.left = Math.max(8, x) + "px";
+  tip.style.top = Math.max(8, y) + "px";
+}
+const hideTip = () => { tip.hidden = true; };
+document.addEventListener("pointermove", e => {
+  if (e.target.closest("[data-cross]")) return;
+  const t = e.target.closest("[data-tip]");
+  t ? showTip(t.dataset.tip, e.clientX, e.clientY) : hideTip();
+});
+document.addEventListener("focusin", e => {
+  const t = e.target.closest("[data-tip]");
+  if (t) { const r = t.getBoundingClientRect(); showTip(t.dataset.tip, r.right, r.top); }
+});
+document.addEventListener("focusout", hideTip);
+addEventListener("scroll", hideTip, {passive: true});
+
+/* ---------- 1. weekly line chart ---------- */
+let metric = "posts";
+function drawWeekly() {
+  const el = $("#chart-weekly"), w = el.clientWidth;
+  const h = Math.round(Math.max(250, Math.min(340, w * 0.48)));
+  const m = {l: 40, r: 40, t: 18, b: 30};
+  const col = {posts: 3, retweets: 4, likes: 5}[metric];
+  const x = lin([-38, 60], [m.l, w - m.r]), y = lin([0, .2], [h - m.b, m.t]);
+  let s = "";
+  [0, .05, .1, .15, .2].forEach(t => {
+    s += `<line x1="${m.l}" x2="${w - m.r}" y1="${y(t)}" y2="${y(t)}" style="stroke:${t ? v("--grid") : v("--axis")}"/>`;
+    s += txt(m.l - 6, y(t), pct(t), {anchor: "end", size: 11, fill: v("--muted"), base: "middle"});
+  });
+  [-30, 30, 60].forEach(t => { s += txt(x(t), h - 6, (t > 0 ? "+" : "−") + Math.abs(t) + " days", {anchor: "middle", size: 11, fill: v("--muted")}); });
+  s += `<line x1="${x(0)}" x2="${x(0)}" y1="${m.t - 6}" y2="${h - m.b}" style="stroke:${v("--ink-2")}" stroke-width="1"/>`;
+  s += txt(x(0), h - 6, "Election day", {anchor: "middle", size: 11, fill: v("--ink-2"), weight: 700});
+  for (const c of [2020, 2024]) {
+    const pts = D.weekly[c].map(r => [x(r[0] + 3), y(r[col]), r]);
+    s += `<path d="M${pts.map(p => p[0].toFixed(1) + "," + p[1].toFixed(1)).join("L")}" fill="none" style="stroke:${v(CYC[c])}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`;
+    pts.forEach(p => {
+      const thin = p[2][2] < 20000;
+      s += `<circle cx="${p[0]}" cy="${p[1]}" r="4" style="fill:${thin ? v("--surface") : v(CYC[c])};stroke:${thin ? v(CYC[c]) : v("--surface")}" stroke-width="2"/>`;
+    });
+    const last = pts[pts.length - 1];
+    s += txt(last[0] + 9, last[1], String(c), {base: "middle", weight: 700, fill: v("--ink")});
+  }
+  s += `<line class="xh" x1="0" x2="0" y1="${m.t}" y2="${h - m.b}" style="stroke:${v("--muted")}" stroke-width="1" visibility="hidden"/>`;
+  s += `<rect data-cross tabindex="0" aria-label="Weekly values; use arrow keys" x="${m.l}" y="${m.t}" width="${w - m.l - m.r}" height="${h - m.t - m.b}" fill="transparent"/>`;
+  el.innerHTML = svgWrap(w, h, `Weekly fraud share of election ${metric}, 2020 vs 2024`, s);
+
+  const svg = $("svg", el), xh = $(".xh", el), ov = $("[data-cross]", el);
+  const days = D.weekly[2020].map(r => r[0]);
+  let idx = -1;
+  const show = (i, cx, cy) => {
+    idx = i;
+    const d = days[i];
+    xh.setAttribute("x1", x(d + 3)); xh.setAttribute("x2", x(d + 3)); xh.setAttribute("visibility", "visible");
+    const label = d < 0 ? `${-d} days before election day` : `${d} days after election day`;
+    let html = `<b>Week starting ${label}</b>`;
+    for (const c of [2020, 2024]) {
+      const r = D.weekly[c].find(r => r[0] === d);
+      html += r ? `<div class="row"><i class="sw dot" style="background:${v(CYC[c])}"></i><b>${pct(r[col], 1)}</b>&nbsp;<span class="m">week of ${fmtWeek(r[1])} · ${num(r[2])} posts</span></div>`
+               : `<div class="row m"><i class="sw dot" style="background:${v(CYC[c])}"></i>${c}: outside archive window</div>`;
+    }
+    html += `<div class="m">Fraud share of election ${metric}</div>`;
+    if (cx == null) { const b = svg.getBoundingClientRect(); cx = b.left + x(d + 3) * b.width / w; cy = b.top + 20; }
+    showTip(html, cx, cy);
+  };
+  ov.addEventListener("pointermove", e => {
+    const b = svg.getBoundingClientRect(), px = (e.clientX - b.left) * w / b.width;
+    let best = 0;
+    days.forEach((d, i) => { if (Math.abs(x(d + 3) - px) < Math.abs(x(days[best] + 3) - px)) best = i; });
+    show(best, e.clientX, e.clientY);
+  });
+  const leave = () => { xh.setAttribute("visibility", "hidden"); hideTip(); };
+  ov.addEventListener("pointerleave", leave);
+  ov.addEventListener("blur", leave);
+  ov.addEventListener("focus", () => show(Math.max(0, idx)));
+  ov.addEventListener("keydown", e => {
+    if (e.key === "ArrowRight") { show(Math.min(days.length - 1, idx + 1)); e.preventDefault(); }
+    if (e.key === "ArrowLeft") { show(Math.max(0, idx - 1)); e.preventDefault(); }
+  });
+}
+document.querySelectorAll("[data-metric]").forEach(b => b.addEventListener("click", () => {
+  metric = b.dataset.metric;
+  document.querySelectorAll("[data-metric]").forEach(o => o.setAttribute("aria-pressed", String(o === b)));
+  drawWeekly();
+}));
+table($("#table-weekly"), ["Week starting", "Cycle", "Election posts", "Fraud share: posts", "retweets", "likes"],
+  [2020, 2024].flatMap(c => D.weekly[c].map(r => [fmtWeek(r[1]), c, num(r[2]), pct(r[3], 1), pct(r[4], 1), pct(r[5], 1)])));
+
+/* ---------- row-based layouts (labels above tracks: works at any width) ---------- */
+const ROW_LABEL = 18, TRACK = 22, ROW_GAP = 14;
+
+function dotRows(el, rows, o) {
+  // rows: {label, color, lo?, hi?, a?, b, tipA?, tipB, note?, head?}
+  const w = el.clientWidth, m = {l: 2, r: o.rightPad || 70, t: o.top || 6, b: 26};
+  const rowH = ROW_LABEL + TRACK + ROW_GAP, HEAD = 26;
+  const heads = rows.filter(r => r.head).length;
+  const h = m.t + rows.length * rowH + heads * HEAD + m.b;
+  const x = lin(o.domain, [m.l + 6, w - m.r]);
+  let s = xAxis(x, o.ticks, m.t, h - m.b, h, o.tickFmt);
+  if (o.ref != null) {
+    s += `<line x1="${x(o.ref)}" x2="${x(o.ref)}" y1="${m.t}" y2="${h - m.b}" style="stroke:${v("--ink-2")}" stroke-width="1"/>`;
+  }
+  let y = m.t;
+  rows.forEach(r => {
+    if (r.head) {
+      s += `<rect x="${m.l}" y="${y + 2}" width="${w - m.l}" height="${HEAD - 6}" style="fill:${v("--surface")}"/>`;
+      s += txt(m.l, y + 16, r.head, {size: 12, weight: 700, fill: v("--muted")});
+      y += HEAD;
+    }
+    const cy = y + ROW_LABEL + TRACK / 2;
+    s += txt(m.l, y + 12, r.label, {size: 13, fill: v("--ink")});
+    s += `<line x1="${x(o.domain[0])}" x2="${w - m.r}" y1="${cy}" y2="${cy}" style="stroke:${v("--grid")}"/>`;
+    if (r.lo != null) s += `<line x1="${x(r.lo)}" x2="${x(r.hi)}" y1="${cy}" y2="${cy}" style="stroke:${v(r.color)}" stroke-width="2" stroke-linecap="round"/>`;
+    if (r.a != null) {
+      s += `<line x1="${x(r.a)}" x2="${x(r.b)}" y1="${cy}" y2="${cy}" style="stroke:${v(r.color)}" stroke-width="2" opacity=".55"/>`;
+      s += `<circle cx="${x(r.a)}" cy="${cy}" r="5" style="fill:${v("--surface")};stroke:${v(r.color)}" stroke-width="2"/>`;
+      s += `<circle cx="${x(r.a)}" cy="${cy}" r="12" fill="transparent" ${tipAttr(r.tipA)}/>`;
+    }
+    s += `<circle cx="${x(r.b)}" cy="${cy}" r="5.5" style="fill:${v(r.color)};stroke:${v("--surface")}" stroke-width="2"/>`;
+    s += `<circle cx="${x(r.b)}" cy="${cy}" r="12" fill="transparent" ${tipAttr(r.tipB)}/>`;
+    if (r.note) {
+      const right = Math.max(x(r.b), x(r.hi ?? r.b), x(r.a ?? r.b));
+      s += txt(right + 10, cy, r.note, {base: "middle", size: 12, fill: v("--ink-2"), halo: true});
+    }
+    y += rowH;
+  });
+  el.innerHTML = svgWrap(w, h, o.label, s);
+}
+
+function stackRows(el, rows, cats, o) {
+  // rows: {label, values: {key: number|[v, lo, hi]}, colorOf?(key)->cssvar, opacityOf?(key)}
+  const w = el.clientWidth, rowH = ROW_LABEL + TRACK + ROW_GAP;
+  const h = rows.length * rowH;
+  const x0 = 0, x1 = w;
+  let s = "";
+  rows.forEach((r, i) => {
+    const y0 = i * rowH, by = y0 + ROW_LABEL + 2, id = "clip" + (++uid);
+    s += txt(0, y0 + 12, r.label, {size: 13, fill: v("--ink")});
+    s += `<clipPath id="${id}"><rect x="${x0}" y="${by}" width="${x1 - x0}" height="${TRACK}" rx="4"/></clipPath><g clip-path="url(#${id})">`;
+    let acc = 0;
+    const total = cats.reduce((t, c) => t + val(r.values[c[0]]), 0) || 1;
+    cats.forEach(([k, label, cv]) => {
+      const raw = r.values[k];
+      const share = val(raw) / total;
+      if (share <= 0) return;
+      const xa = x0 + acc * (x1 - x0), xb = x0 + (acc + share) * (x1 - x0);
+      acc += share;
+      const color = r.colorOf ? r.colorOf(k) : cv;
+      const op = r.opacityOf ? r.opacityOf(k) : 1;
+      const width = Math.max(0, xb - xa - 2);
+      const tipHtml = `<b>${esc(r.label)}</b><div class="row"><i class="sw" style="background:${v(color)};opacity:${op}"></i>${esc(label)}: <b>${(o.fmt || pct)(val(raw))}</b>${Array.isArray(raw) ? rangeTxt(raw, o.fmt || pct) : ""}</div>`;
+      s += `<rect x="${xa}" y="${by}" width="${width}" height="${TRACK}" style="fill:${v(color)}" opacity="${op}" ${tipAttr(tipHtml)}/>`;
+      const lab = (o.fmt || pct)(val(raw));
+      if (width > lab.length * 7 + 10) {
+        const ink = op < 1 ? v("--ink") : inkOn(color);
+        s += `<text x="${xa + 6}" y="${by + TRACK / 2}" font-size="12" font-weight="700" dominant-baseline="middle" style="fill:${ink};pointer-events:none">${esc(lab)}</text>`;
+      }
+    });
+    s += `</g>`;
+  });
+  el.innerHTML = svgWrap(w, h, o.label, s);
+}
+const val = x => Array.isArray(x) ? x[0] : (x || 0);
+
+function legend(el, cats, skip = []) {
+  el.innerHTML = cats.filter(c => !skip.includes(c[0])).map(([k, l, cv]) => `<span><i class="sw" style="background:${v(cv)}"></i>${esc(l)}</span>`).join("");
+}
+
+/* ---------- 2. salience ---------- */
+function drawSalience() {
+  const rows = [];
+  for (const c of [2020, 2024]) for (const mtr of ["retweets", "likes"]) {
+    const [e, lo, hi] = D.salience[c][mtr];
+    rows.push({label: `${c} · ${mtr}`, color: CYC[c], lo, hi, b: e, note: `${e.toFixed(2)} (${lo.toFixed(2)}–${hi.toFixed(2)})`,
+      tipB: `<b>${c}, ${mtr}</b><br>Salience ratio ${e.toFixed(2)}<br><span class="m">95% CI ${lo.toFixed(2)}–${hi.toFixed(2)}</span>`});
+  }
+  dotRows($("#chart-salience"), rows, {domain: [0, 1.6], ticks: [0, .5, 1, 1.5], tickFmt: t => t === 1 ? "1.0 = proportional" : t.toFixed(1), ref: 1, rightPad: 110, label: "Salience ratios with confidence intervals"});
+}
+table($("#table-salience"), ["Cycle", "Measure", "Salience ratio", "95% CI"],
+  [2020, 2024].flatMap(c => ["retweets", "likes"].map(mm => { const r = D.salience[c][mm]; return [c, mm, r[0].toFixed(2), `${r[1].toFixed(2)}–${r[2].toFixed(2)}`]; })));
+
+/* ---------- 2b. drop top posts ---------- */
+const DROP_LABELS = ["All fraud posts", "Without top 1", "Without top 10", "Without top 100"];
+function drawDrop() {
+  const el = $("#chart-drop"), w = el.clientWidth, h = 230;
+  const m = {l: 34, r: 44, t: 14, b: 30};
+  const x = i => m.l + 20 + i * (w - m.l - m.r - 40) / 3, y = lin([0, 1.1], [h - m.b, m.t]);
+  let s = "";
+  [0, .25, .5, .75, 1].forEach(t => {
+    s += `<line x1="${m.l}" x2="${w - m.r}" y1="${y(t)}" y2="${y(t)}" style="stroke:${t === 1 ? v("--ink-2") : t ? v("--grid") : v("--axis")}"/>`;
+    s += txt(m.l - 6, y(t), t.toFixed(t === 1 || t === 0 ? 1 : 2), {anchor: "end", size: 11, fill: v("--muted"), base: "middle"});
+  });
+  s += txt(w - m.r, y(1) - 6, "proportional", {anchor: "end", size: 11, fill: v("--ink-2")});
+  const short = w < 520 ? ["All", "−top 1", "−top 10", "−top 100"] : DROP_LABELS;
+  short.forEach((l, i) => { s += txt(x(i), h - 8, l, {anchor: "middle", size: 11, fill: v("--muted")}); });
+  for (const c of [2020, 2024]) {
+    const vs = D.drop[c];
+    s += `<path d="M${vs.map((d, i) => x(i) + "," + y(d)).join("L")}" fill="none" style="stroke:${v(CYC[c])}" stroke-width="2" stroke-linejoin="round"/>`;
+    vs.forEach((d, i) => {
+      s += `<circle cx="${x(i)}" cy="${y(d)}" r="4.5" style="fill:${v(CYC[c])};stroke:${v("--surface")}" stroke-width="2"/>`;
+      s += `<circle cx="${x(i)}" cy="${y(d)}" r="12" fill="transparent" ${tipAttr(`<b>${c} · ${DROP_LABELS[i]}</b><br>Retweet salience ${d.toFixed(2)}`)}/>`;
+    });
+    const last = vs.length - 1;
+    s += txt(x(last) + 10, y(vs[last]), `${c}: ${vs[last].toFixed(2)}`, {base: "middle", size: 12, weight: 700, fill: v("--ink")});
+  }
+  el.innerHTML = svgWrap(w, h, "Retweet salience after removing top fraud posts", s);
+}
+table($("#table-drop"), ["Cycle", ...DROP_LABELS], [2020, 2024].map(c => [c, ...D.drop[c].map(d => d.toFixed(2))]));
+
+/* ---------- 3. concentration ---------- */
+function drawConc() {
+  const rows = [];
+  for (const c of [2020, 2024]) for (const set of ["fraud", "all"]) {
+    const r = D.conc[c][set];
+    rows.push({
+      label: `${c} · ${set === "fraud" ? "fraud posts" : "all election posts"} (${num(r.n)})`,
+      values: {top10: r.top10, next: r.top100 - r.top10, rest: 1 - r.top100},
+      colorOf: k => k === "rest" ? "--other" : CYC[c],
+      opacityOf: k => k === "next" ? .45 : 1
+    });
+  }
+  stackRows($("#chart-conc"), rows, [["top10", "Top 10 posts"], ["next", "Posts 11–100"], ["rest", "All other posts"]], {label: "Share of retweets held by top posts"});
+}
+table($("#table-conc"), ["Set", "Posts", "Top 10 share", "Top 100 share", "Top 1% share", "Posts needed for 50%"],
+  [2020, 2024].flatMap(c => ["fraud", "all"].map(s => { const r = D.conc[c][s]; return [`${c} ${s === "fraud" ? "fraud posts" : "all election posts"}`, num(r.n), pct(r.top10, 1), pct(r.top100, 1), pct(r.top1pct, 1), num(r.to50)]; })));
+
+/* ---------- 4. elites, with the all-election benchmark ---------- */
+const SET_NAME = {fraud: "fraud talk", all: "all election talk"};
+function drawElites() {
+  const rows = [];
+  for (const k of ["volume", "attention"]) {
+    let first = true;
+    for (const c of [2020, 2024]) for (const set of ["fraud", "all"]) {
+      const e = D.elites[c][set][k];
+      const who = `${c} · ${SET_NAME[set]}`;
+      const name = `top 1% by ${k}`;
+      rows.push({
+        head: first ? (k === "volume" ? "Most prolific 1% of accounts" : "Most-retweeted 1% of accounts") : null,
+        label: who, color: set === "fraud" ? CYC[c] : "--bench", a: e.posts, b: e.rts,
+        note: `${pct(e.posts)} → ${pct(e.rts)}`,
+        tipA: `<b>${who}, ${name}</b><br>Wrote <b>${pct(e.posts, 1)}</b> of posts`,
+        tipB: `<b>${who}, ${name}</b><br>Received <b>${pct(e.rts, 1)}</b> of retweets`
+      });
+      first = false;
+    }
+  }
+  dotRows($("#chart-elites"), rows, {domain: [0, 1], ticks: [0, .25, .5, .75, 1], tickFmt: t => pct(t), rightPad: 96, label: "Share of posts vs retweets for the top 1% of accounts, fraud talk and all election talk"});
+}
+table($("#table-elites"), ["Group", "Share of posts", "Share of retweets", "Attention elites who are also volume elites"],
+  [2020, 2024].flatMap(c => ["fraud", "all"].flatMap(set => ["volume", "attention"].map(k => {
+    const e = D.elites[c][set][k], ov = D.elites[c][set].overlap;
+    return [`${c} ${SET_NAME[set]}, top 1% by ${k}`, pct(e.posts, 1), pct(e.rts, 1), k === "attention" ? `${num(ov[0])} of ${num(ov[1])} (${pct(ov[0] / ov[1])})` : ""];
+  }))));
+
+/* ---------- 4b. waffle ---------- */
+function drawWaffle() {
+  const el = $("#chart-waffle"), w = el.clientWidth;
+  const side = w >= 560;
+  const panelW = side ? (w - 32) / 2 : w;
+  const cell = Math.min(26, Math.floor((panelW - 9 * 3) / 10)), gap = 3;
+  const gridH = 5 * cell + 4 * gap;
+  const panelH = 22 + gridH;
+  const h = side ? panelH : panelH * 2 + 20;
+  let s = "";
+  [2020, 2024].forEach((c, pi) => {
+    const ox = side ? pi * (panelW + 32) : 0, oy = side ? 0 : pi * (panelH + 20);
+    const t = D.top50[c];
+    s += txt(ox, oy + 13, String(c), {size: 14, weight: 700, fill: v("--ink")});
+    const inf = t.influencer[0];
+    s += txt(ox + 44, oy + 13, `${inf} of 50 movement / influencer`, {size: 12, fill: v("--ink-2")});
+    let n = 0;
+    TYPES.forEach(([k, label, cv]) => {
+      const r = t[k] || [0];
+      for (let j = 0; j < r[0]; j++, n++) {
+        const col = n % 10, row = Math.floor(n / 10);
+        const html = `<b>${c}: ${esc(label)}</b><br>${r[0]} of the top 50 attention accounts${rangeTxt(r, x => x)}`;
+        s += `<rect x="${ox + col * (cell + gap)}" y="${oy + 22 + row * (cell + gap)}" width="${cell}" height="${cell}" rx="3" style="fill:${v(cv)}" ${tipAttr(html)}/>`;
+      }
+    });
+  });
+  el.innerHTML = svgWrap(w, h, "Top 50 attention accounts by type, 2020 and 2024", s);
+}
+legend($("#legend-types"), TYPES);
+table($("#table-waffle"), ["Account type", "2020 (coders' range)", "2024 (coders' range)"],
+  TYPES.map(([k, l]) => [l, ...[2020, 2024].map(c => { const r = D.top50[c][k]; return r.length > 2 ? `${r[0]} (${r[1]}–${r[2]})` : String(r[0]); })]));
+
+/* ---------- 4c. authors stacked ---------- */
+function drawAuthors() {
+  const rows = [2020, 2024].map(c => ({label: `${c} · most-engaged fraud posts`, values: {...D.authors[c], other: [Math.max(0, 1 - Object.values(D.authors[c]).reduce((t, r) => t + r[0], 0))]}}));
+  stackRows($("#chart-authors"), rows, TYPES, {label: "Share of retweets of most-engaged fraud posts by author type"});
+}
+legend($("#legend-types-2"), TYPES, ["other"]);
+table($("#table-authors"), ["Author type", "2020 (coders' range)", "2024 (coders' range)"],
+  TYPES.filter(t => t[0] !== "other").map(([k, l]) => [l, ...[2020, 2024].map(c => { const r = D.authors[c][k]; return `${pct(r[0])} (${pct(r[1])}–${pct(r[2])})`; })]));
+
+/* ---------- 5. stance ---------- */
+function drawStance() {
+  const rows = [];
+  for (const c of [2020, 2024]) for (const set of ["random", "top"]) {
+    const vals = D.stance[set][c];
+    const other = Math.max(0, 1 - Object.values(vals).reduce((t, r) => t + r[0], 0));
+    rows.push({label: `${c} · ${set === "random" ? "random sample (share of posts)" : "most-engaged posts (share of retweets)"}`, values: {...vals, other: [other]}});
+  }
+  stackRows($("#chart-stance"), rows, STANCES, {label: "Stance of fraud posts by sample"});
+}
+legend($("#legend-stance"), STANCES);
+table($("#table-stance"), ["Stance", "2020 random", "2020 most-engaged", "2024 random", "2024 most-engaged"],
+  [...STANCES.filter(s => s[0] !== "other").map(([k, l]) => [l, ...[2020, 2024].flatMap(c => ["random", "top"].map(s => { const r = D.stance[s][c][k]; return `${pct(r[0])} (${pct(r[1])}–${pct(r[2])})`; }))]),
+   ["Most-engaged, excluding the top post: supports / rebuts", "", `${pct(D.stance.topExcl[2020][0])} / ${pct(D.stance.topExcl[2020][1])}`, "", `${pct(D.stance.topExcl[2024][0])} / ${pct(D.stance.topExcl[2024][1])}`]]);
+
+/* ---------- 6. claim families ---------- */
+function drawFamilies() {
+  const el = $("#chart-families"), w = el.clientWidth;
+  const m = {l: 2, r: 64, t: 4, b: 26}, sub = 18, groupGap = 14;
+  const groupH = ROW_LABEL + 2 * sub + groupGap;
+  const h = m.t + D.families.length * groupH + m.b;
+  const labW = 40;
+  const x = lin([0, .7], [m.l + labW, w - m.r]);
+  let s = xAxis(x, [0, .1, .2, .3, .4, .5, .6, .7], m.t, h - m.b, h, t => w < 520 && (t * 10) % 2 ? "" : pct(t));
+  D.families.forEach(([k, label, a, b], i) => {
+    const y0 = m.t + i * groupH;
+    s += txt(m.l, y0 + 12, label, {size: 13, weight: 700, fill: v("--ink")});
+    [[2020, a], [2024, b]].forEach(([c, [p, r]], j) => {
+      const cy = y0 + ROW_LABEL + j * sub + sub / 2;
+      s += txt(m.l, cy, String(c), {size: 11, fill: v("--muted"), base: "middle"});
+      s += `<line x1="${x(Math.min(p, r))}" x2="${x(Math.max(p, r))}" y1="${cy}" y2="${cy}" style="stroke:${v(CYC[c])}" stroke-width="2" opacity=".55"/>`;
+      s += `<circle cx="${x(p)}" cy="${cy}" r="4.5" style="fill:${v("--surface")};stroke:${v(CYC[c])}" stroke-width="2"/>`;
+      s += `<circle cx="${x(r)}" cy="${cy}" r="5" style="fill:${v(CYC[c])};stroke:${v("--surface")}" stroke-width="2"/>`;
+      const html = `<b>${esc(label)}, ${c}</b><br>${pct(p, 1)} of fraud posts<br>${pct(r, 1)} of fraud retweets`;
+      s += `<rect x="${x(0)}" y="${cy - sub / 2}" width="${x(.7) - x(0)}" height="${sub}" fill="transparent" ${tipAttr(html)}/>`;
+      if (r > p * 1.5 && r > .05) s += txt(x(Math.max(p, r)) + 9, cy, `${pct(p)} → ${pct(r)}`, {base: "middle", size: 11, fill: v("--ink-2")});
+    });
+  });
+  el.innerHTML = svgWrap(w, h, "Claim family shares of fraud posts and retweets", s);
+}
+table($("#table-families"), ["Claim family", "2020 posts", "2020 retweets", "2024 posts", "2024 retweets"],
+  D.families.map(([k, l, a, b]) => [l, pct(a[0], 1), pct(a[1], 1), pct(b[0], 1), pct(b[1], 1)]));
+
+/* ---------- 7. persistence ---------- */
+function drawPersist() {
+  const el = $("#chart-persist"), w = el.clientWidth, rowH = ROW_LABEL + TRACK + ROW_GAP;
+  const h = D.persist.length * rowH + 4, m = {r: 56};
+  const x = lin([0, .4], [0, w - m.r]);
+  let s = "";
+  D.persist.forEach(([label, k, n, focal], i) => {
+    const y0 = i * rowH, by = y0 + ROW_LABEL + 2, share = k / n;
+    s += txt(0, y0 + 12, label, {size: 13, fill: v("--ink")});
+    s += `<rect x="0" y="${by}" width="${x(share)}" height="${TRACK}" rx="4" style="fill:${v(focal ? "--c2024" : "--bench")}" ${tipAttr(`<b>${esc(label)}</b><br>${num(k)} of ${num(n)} accounts (${pct(share, 1)}) posted fraud claims in 2020`)}/>`;
+    s += txt(x(share) + 8, by + TRACK / 2, pct(share, 1), {base: "middle", size: 13, weight: 700, fill: v("--ink")});
+  });
+  el.innerHTML = svgWrap(w, h, "Share of 2024 accounts that posted fraud claims in 2020", s);
+}
+table($("#table-persist"), ["Group", "Posted fraud in 2020", "Accounts", "Share"], D.persist.map(([l, k, n]) => [l, num(k), num(n), pct(k / n, 1)]));
+
+/* ---------- render + theme ---------- */
+function drawAll() {
+  drawWeekly(); drawSalience(); drawDrop(); drawConc(); drawElites(); drawWaffle(); drawAuthors(); drawStance(); drawFamilies(); drawPersist();
+}
+let lastW = 0, raf = 0;
+new ResizeObserver(() => {
+  const wNow = $("#chart-weekly").clientWidth;
+  if (wNow === lastW) return;
+  lastW = wNow;
+  cancelAnimationFrame(raf);
+  raf = requestAnimationFrame(drawAll);
+}).observe(document.body);
+
+const root = document.documentElement;
+function currentDark() {
+  const t = root.dataset.theme;
+  return t ? t === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+}
+function setTheme(t) {
+  root.dataset.theme = t;
+  try { localStorage.setItem("theme", t); } catch (e) {}
+  $("#themeToggle").textContent = t === "dark" ? "Light theme" : "Dark theme";
+  drawAll();
+}
+try { const saved = localStorage.getItem("theme"); if (saved) root.dataset.theme = saved; } catch (e) {}
+$("#themeToggle").textContent = currentDark() ? "Light theme" : "Dark theme";
+$("#themeToggle").addEventListener("click", () => setTheme(currentDark() ? "light" : "dark"));
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => { if (!root.dataset.theme) drawAll(); });
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(drawAll);
+drawAll();
+</script>
+</body>
+</html>
