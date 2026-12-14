@@ -1,0 +1,16 @@
+cycle,analysis,subset,elite_definition,accounts,elite_accounts,elite_share_of_posts,elite_share_of_retweets,overlap_with_other_elite_set,value,posts,posts_to_50pct,top10_share,top100_share,top1pct_share,gini
+2020,account_elites,all_election_posts,volume_elite,2332570.0,23875.0,0.2571563063612096,0.42008297306061987,5932.0,,,,,,,
+2020,account_elites,all_election_posts,attention_elite,2332570.0,29460.0,0.1176447940720153,0.9476032669843079,5932.0,,,,,,,
+2020,account_elites,fraud_posts,volume_elite,411860.0,4121.0,0.20172744368011838,0.11450852174834075,640.0,,,,,,,
+2020,account_elites,fraud_posts,attention_elite,411860.0,5161.0,0.07529877734771641,0.9463142223323219,640.0,,,,,,,
+2020,handle_present,elonmusk,,,,,,,0.0,,,,,,
+2024,account_elites,all_election_posts,volume_elite,239005.0,2436.0,0.13861472344700565,0.4669122179598865,400.0,,,,,,,
+2024,account_elites,all_election_posts,attention_elite,239005.0,2787.0,0.048445610314226714,0.980924712269182,400.0,,,,,,,
+2024,account_elites,fraud_posts,volume_elite,9674.0,98.0,0.07155081085486105,0.2272154852473832,6.0,,,,,,,
+2024,account_elites,fraud_posts,attention_elite,9674.0,111.0,0.01833591394344389,0.9771802982376864,6.0,,,,,,,
+2024,handle_present,elonmusk,,,,,,,2.0,,,,,,
+2024,post_concentration,fraud_posts,,,,,,,,12271.0,11.0,0.4795322720437356,0.958890460986866,0.9686946730571215,0.9956005222177292
+2020,post_concentration,fraud_posts,,,,,,,,1031119.0,271.0,0.12858594759047248,0.34372973739489576,0.9208282420952104,0.992547913906658
+2020,post_concentration_subsample_median,fraud_posts,,,,,,,,12271.0,6.0,0.6214113828537149,0.8943331223245123,0.9065917553158548,0.9911383794314534
+2020,post_concentration_subsample_2.5%,fraud_posts,,,,,,,,12271.0,2.0,0.4442063974843488,0.8188051039651043,0.8408912177204744,0.9852961421694786
+2020,post_concentration_subsample_97.5%,fraud_posts,,,,,,,,12271.0,14.0,0.7868315317934715,0.9442601729034851,0.9520785458286604,0.9953682792746829

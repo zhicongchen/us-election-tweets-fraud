@@ -1,0 +1,316 @@
+sheet,variable,stratum,coder_a,coder_b,units,percent_agreement,krippendorff_alpha
+posts,explicit_fraud,all,llm,gemma4,833,0.885954381752701,0.5362157787792513
+posts,explicit_fraud,all,llm,glm-4.7-flash,833,0.8727490996398559,0.5046979187714691
+posts,explicit_fraud,all,llm,qwen3.5_9b,833,0.8751500600240096,0.5752384316495938
+posts,explicit_fraud,all,llm,qwen3.8,833,0.8943577430972389,0.6386861313868613
+posts,explicit_fraud,all,llm,majority_trio,833,0.8943577430972389,0.6287625418060201
+posts,explicit_fraud,all,gemma4,glm-4.7-flash,833,0.9147659063625451,0.6326319420489823
+posts,explicit_fraud,all,gemma4,qwen3.5_9b,833,0.8883553421368547,0.5879513455546006
+posts,explicit_fraud,all,gemma4,qwen3.8,833,0.8979591836734694,0.6211178128840023
+posts,explicit_fraud,all,gemma4,majority_trio,833,0.9123649459783914,0.6643451077426108
+posts,explicit_fraud,all,glm-4.7-flash,qwen3.5_9b,833,0.9015606242496998,0.6501814045012912
+posts,explicit_fraud,all,glm-4.7-flash,qwen3.8,833,0.9039615846338536,0.6567717996289424
+posts,explicit_fraud,all,glm-4.7-flash,majority_trio,833,0.9519807923169268,0.8233046800382045
+posts,explicit_fraud,all,qwen3.5_9b,qwen3.8,833,0.9015606242496998,0.6874599395659738
+posts,explicit_fraud,all,qwen3.5_9b,majority_trio,833,0.9495798319327731,0.8360759493670886
+posts,explicit_fraud,all,qwen3.8,majority_trio,833,0.9519807923169268,0.8431198884408095
+posts,explicit_fraud,explicit phrase,llm,gemma4,200,0.985,0.39392405063291136
+posts,explicit_fraud,explicit phrase,llm,glm-4.7-flash,200,0.97,-0.01269035532994911
+posts,explicit_fraud,explicit phrase,llm,qwen3.5_9b,200,0.975,0.2748091603053435
+posts,explicit_fraud,explicit phrase,llm,qwen3.8,200,0.97,0.2366071428571429
+posts,explicit_fraud,explicit phrase,llm,majority_trio,200,0.97,0.2366071428571429
+posts,explicit_fraud,explicit phrase,gemma4,glm-4.7-flash,200,0.965,0.20630861040068194
+posts,explicit_fraud,explicit phrase,gemma4,qwen3.5_9b,200,0.97,0.3861538461538462
+posts,explicit_fraud,explicit phrase,gemma4,qwen3.8,200,0.975,0.5337695723299836
+posts,explicit_fraud,explicit phrase,gemma4,majority_trio,200,0.975,0.5337695723299836
+posts,explicit_fraud,explicit phrase,glm-4.7-flash,qwen3.5_9b,200,0.975,0.5337695723299836
+posts,explicit_fraud,explicit phrase,glm-4.7-flash,qwen3.8,200,0.97,0.4858247422680413
+posts,explicit_fraud,explicit phrase,glm-4.7-flash,majority_trio,200,0.98,0.6572164948453608
+posts,explicit_fraud,explicit phrase,qwen3.5_9b,qwen3.8,200,0.985,0.7620751341681574
+posts,explicit_fraud,explicit phrase,qwen3.5_9b,majority_trio,200,0.995,0.9206917113893858
+posts,explicit_fraud,explicit phrase,qwen3.8,majority_trio,200,0.99,0.8523316062176166
+posts,explicit_fraud,broad phrase,llm,gemma4,200,0.705,0.3553766532489937
+posts,explicit_fraud,broad phrase,llm,glm-4.7-flash,200,0.665,0.2811970638057595
+posts,explicit_fraud,broad phrase,llm,qwen3.5_9b,200,0.715,0.4250865795394222
+posts,explicit_fraud,broad phrase,llm,qwen3.8,200,0.73,0.4559090909090908
+posts,explicit_fraud,broad phrase,llm,majority_trio,200,0.73,0.45058139534883723
+posts,explicit_fraud,broad phrase,gemma4,glm-4.7-flash,200,0.82,0.5764830758344144
+posts,explicit_fraud,broad phrase,gemma4,qwen3.5_9b,200,0.75,0.47339246119733924
+posts,explicit_fraud,broad phrase,gemma4,qwen3.8,200,0.745,0.46414746543778795
+posts,explicit_fraud,broad phrase,gemma4,majority_trio,200,0.775,0.5172219085262564
+posts,explicit_fraud,broad phrase,glm-4.7-flash,qwen3.5_9b,200,0.79,0.56359375
+posts,explicit_fraud,broad phrase,glm-4.7-flash,qwen3.8,200,0.755,0.4919046752774241
+posts,explicit_fraud,broad phrase,glm-4.7-flash,majority_trio,200,0.875,0.7360482654600302
+posts,explicit_fraud,broad phrase,qwen3.5_9b,qwen3.8,200,0.795,0.5905233911541639
+posts,explicit_fraud,broad phrase,qwen3.5_9b,majority_trio,200,0.915,0.829465744814582
+posts,explicit_fraud,broad phrase,qwen3.8,majority_trio,200,0.88,0.7594211637021405
+posts,explicit_fraud,hashtag/URL,llm,gemma4,200,0.87,0.6158346911568657
+posts,explicit_fraud,hashtag/URL,llm,glm-4.7-flash,200,0.87,0.6338932806324111
+posts,explicit_fraud,hashtag/URL,llm,qwen3.5_9b,200,0.82,0.5390835579514826
+posts,explicit_fraud,hashtag/URL,llm,qwen3.8,200,0.895,0.7225404814728964
+posts,explicit_fraud,hashtag/URL,llm,majority_trio,200,0.89,0.7074
+posts,explicit_fraud,hashtag/URL,gemma4,glm-4.7-flash,200,0.9,0.6822742474916388
+posts,explicit_fraud,hashtag/URL,gemma4,qwen3.5_9b,200,0.86,0.6057312252964426
+posts,explicit_fraud,hashtag/URL,gemma4,qwen3.8,200,0.905,0.7216040542029305
+posts,explicit_fraud,hashtag/URL,gemma4,majority_trio,200,0.92,0.7635905791734559
+posts,explicit_fraud,hashtag/URL,glm-4.7-flash,qwen3.5_9b,200,0.86,0.6225165562913907
+posts,explicit_fraud,hashtag/URL,glm-4.7-flash,qwen3.8,200,0.895,0.7065251654933278
+posts,explicit_fraud,hashtag/URL,glm-4.7-flash,majority_trio,200,0.95,0.8591897233201581
+posts,explicit_fraud,hashtag/URL,qwen3.5_9b,qwen3.8,200,0.855,0.6309208637683008
+posts,explicit_fraud,hashtag/URL,qwen3.5_9b,majority_trio,200,0.91,0.7695417789757413
+posts,explicit_fraud,hashtag/URL,qwen3.8,majority_trio,200,0.945,0.8546640617238981
+posts,explicit_fraud,most-engaged,llm,gemma4,233,0.9699570815450643,-0.013071895424836555
+posts,explicit_fraud,most-engaged,llm,glm-4.7-flash,233,0.9699570815450643,-0.013071895424836555
+posts,explicit_fraud,most-engaged,llm,qwen3.5_9b,233,0.9742489270386266,-0.010869565217391353
+posts,explicit_fraud,most-engaged,llm,qwen3.8,233,0.9699570815450643,-0.013071895424836555
+posts,explicit_fraud,most-engaged,llm,majority_trio,233,0.9742489270386266,-0.010869565217391353
+posts,explicit_fraud,most-engaged,gemma4,glm-4.7-flash,233,0.9656652360515021,0.4121365360303414
+posts,explicit_fraud,most-engaged,gemma4,qwen3.5_9b,233,0.9613733905579399,0.2893530310748853
+posts,explicit_fraud,most-engaged,gemma4,qwen3.8,233,0.9570815450643777,0.2651706700379267
+posts,explicit_fraud,most-engaged,gemma4,majority_trio,233,0.9699570815450643,0.4472745797249109
+posts,explicit_fraud,most-engaged,glm-4.7-flash,qwen3.5_9b,233,0.9699570815450643,0.4472745797249109
+posts,explicit_fraud,most-engaged,glm-4.7-flash,qwen3.8,233,0.9828326180257511,0.7060682680151706
+posts,explicit_fraud,most-engaged,glm-4.7-flash,majority_trio,233,0.9957081545064378,0.9210392256749873
+posts,explicit_fraud,most-engaged,qwen3.5_9b,qwen3.8,233,0.9613733905579399,0.2893530310748853
+posts,explicit_fraud,most-engaged,qwen3.5_9b,majority_trio,233,0.9742489270386266,0.48788546255506604
+posts,explicit_fraud,most-engaged,qwen3.8,majority_trio,233,0.9871244635193133,0.7631176770249618
+posts,position,all,llm,gemma4,833,0.7178871548619448,0.5031567372086112
+posts,position,all,llm,glm-4.7-flash,833,0.7623049219687875,0.5821715369172429
+posts,position,all,llm,qwen3.5_9b,833,0.7346938775510204,0.5208633093525179
+posts,position,all,llm,qwen3.8,833,0.7935174069627852,0.6379350235093171
+posts,position,all,llm,majority_trio,818,0.8007334963325183,0.6402640264026402
+posts,position,all,gemma4,glm-4.7-flash,833,0.7635054021608644,0.584345525256327
+posts,position,all,gemma4,qwen3.5_9b,833,0.7527010804321729,0.5525384723765988
+posts,position,all,gemma4,qwen3.8,833,0.7851140456182473,0.6237079104226981
+posts,position,all,gemma4,majority_trio,818,0.8019559902200489,0.6423416112249127
+posts,position,all,glm-4.7-flash,qwen3.5_9b,833,0.7935174069627852,0.6272438196119368
+posts,position,all,glm-4.7-flash,qwen3.8,833,0.8319327731092437,0.7058463510940218
+posts,position,all,glm-4.7-flash,majority_trio,818,0.9168704156479217,0.8498944887056337
+posts,position,all,qwen3.5_9b,qwen3.8,833,0.8067226890756303,0.6516487443552841
+posts,position,all,qwen3.5_9b,majority_trio,818,0.89119804400978,0.7986071417202851
+posts,position,all,qwen3.8,majority_trio,818,0.9303178484107579,0.8745961496799474
+posts,position,explicit phrase,llm,gemma4,200,0.825,0.573431486346142
+posts,position,explicit phrase,llm,glm-4.7-flash,200,0.865,0.6785426550890699
+posts,position,explicit phrase,llm,qwen3.5_9b,200,0.815,0.5266448634090035
+posts,position,explicit phrase,llm,qwen3.8,200,0.875,0.6947487606340657
+posts,position,explicit phrase,llm,majority_trio,199,0.8693467336683417,0.6715563050879816
+posts,position,explicit phrase,gemma4,glm-4.7-flash,200,0.835,0.599945310363686
+posts,position,explicit phrase,gemma4,qwen3.5_9b,200,0.815,0.5119185373756074
+posts,position,explicit phrase,gemma4,qwen3.8,200,0.835,0.5893653516295025
+posts,position,explicit phrase,gemma4,majority_trio,199,0.8542713567839196,0.6216562602694709
+posts,position,explicit phrase,glm-4.7-flash,qwen3.5_9b,200,0.84,0.5915938969388734
+posts,position,explicit phrase,glm-4.7-flash,qwen3.8,200,0.895,0.7448305265401833
+posts,position,explicit phrase,glm-4.7-flash,majority_trio,199,0.9447236180904522,0.8605727786469142
+posts,position,explicit phrase,qwen3.5_9b,qwen3.8,200,0.85,0.606676962507804
+posts,position,explicit phrase,qwen3.5_9b,majority_trio,199,0.8994974874371859,0.7264615702621697
+posts,position,explicit phrase,qwen3.8,majority_trio,199,0.9547738693467337,0.8825018908875661
+posts,position,broad phrase,llm,gemma4,200,0.495,0.30313510522402254
+posts,position,broad phrase,llm,glm-4.7-flash,200,0.57,0.3810940966397922
+posts,position,broad phrase,llm,qwen3.5_9b,200,0.595,0.3802803397825545
+posts,position,broad phrase,llm,qwen3.8,200,0.65,0.47038076456310685
+posts,position,broad phrase,llm,majority_trio,191,0.6701570680628273,0.5003018632247319
+posts,position,broad phrase,gemma4,glm-4.7-flash,200,0.595,0.4417652647033422
+posts,position,broad phrase,gemma4,qwen3.5_9b,200,0.605,0.43017517218938117
+posts,position,broad phrase,gemma4,qwen3.8,200,0.62,0.45707482140619127
+posts,position,broad phrase,gemma4,majority_trio,191,0.6387434554973822,0.48073162541726744
+posts,position,broad phrase,glm-4.7-flash,qwen3.5_9b,200,0.67,0.5011649713019264
+posts,position,broad phrase,glm-4.7-flash,qwen3.8,200,0.71,0.5676089759159957
+posts,position,broad phrase,glm-4.7-flash,majority_trio,191,0.837696335078534,0.753686054513983
+posts,position,broad phrase,qwen3.5_9b,qwen3.8,200,0.735,0.5738983255757723
+posts,position,broad phrase,qwen3.5_9b,majority_trio,191,0.8638743455497382,0.778957938190338
+posts,position,broad phrase,qwen3.8,majority_trio,191,0.9057591623036649,0.8502848909555308
+posts,position,hashtag/URL,llm,gemma4,200,0.765,0.5154138349828161
+posts,position,hashtag/URL,llm,glm-4.7-flash,200,0.8,0.6013488197826902
+posts,position,hashtag/URL,llm,qwen3.5_9b,200,0.77,0.5274824292665345
+posts,position,hashtag/URL,llm,qwen3.8,200,0.83,0.6613579630554169
+posts,position,hashtag/URL,llm,majority_trio,196,0.8367346938775511,0.6602123672704561
+posts,position,hashtag/URL,gemma4,glm-4.7-flash,200,0.81,0.5922878347854146
+posts,position,hashtag/URL,gemma4,qwen3.5_9b,200,0.8,0.5585062240663901
+posts,position,hashtag/URL,gemma4,qwen3.8,200,0.85,0.6795952782462058
+posts,position,hashtag/URL,gemma4,majority_trio,196,0.8673469387755102,0.7017018779342723
+posts,position,hashtag/URL,glm-4.7-flash,qwen3.5_9b,200,0.825,0.6268836165437641
+posts,position,hashtag/URL,glm-4.7-flash,qwen3.8,200,0.86,0.7106149303217116
+posts,position,hashtag/URL,glm-4.7-flash,majority_trio,196,0.9387755102040817,0.8673189491841755
+posts,position,hashtag/URL,qwen3.5_9b,qwen3.8,200,0.825,0.6267439995723527
+posts,position,hashtag/URL,qwen3.5_9b,majority_trio,196,0.9030612244897959,0.7852952226814254
+posts,position,hashtag/URL,qwen3.8,majority_trio,196,0.9387755102040817,0.8674351585014409
+posts,position,most-engaged,llm,gemma4,233,0.776824034334764,0.5190069821567106
+posts,position,most-engaged,llm,glm-4.7-flash,233,0.8068669527896996,0.6020198562136254
+posts,position,most-engaged,llm,qwen3.5_9b,233,0.7553648068669528,0.4578091439091746
+posts,position,most-engaged,llm,qwen3.8,233,0.8154506437768241,0.6117475728155339
+posts,position,most-engaged,llm,majority_trio,232,0.8189655172413793,0.6093219487694626
+posts,position,most-engaged,gemma4,glm-4.7-flash,233,0.8068669527896996,0.6321396550814831
+posts,position,most-engaged,gemma4,qwen3.5_9b,233,0.7854077253218884,0.5623199864460382
+posts,position,most-engaged,gemma4,qwen3.8,233,0.8283261802575107,0.6675365531047797
+posts,position,most-engaged,gemma4,majority_trio,232,0.8362068965517241,0.676432183908046
+posts,position,most-engaged,glm-4.7-flash,qwen3.5_9b,233,0.8326180257510729,0.6717112289784761
+posts,position,most-engaged,glm-4.7-flash,qwen3.8,233,0.8583690987124464,0.7348229560889625
+posts,position,most-engaged,glm-4.7-flash,majority_trio,232,0.9396551724137931,0.8844666250779788
+posts,position,most-engaged,qwen3.5_9b,qwen3.8,233,0.8154506437768241,0.6324313393874774
+posts,position,most-engaged,qwen3.5_9b,majority_trio,232,0.896551724137931,0.789158112441417
+posts,position,most-engaged,qwen3.8,majority_trio,232,0.9224137931034483,0.8489642798890882
+posts,stance,all,llm,gemma4,833,0.7647058823529411,0.5575464803970882
+posts,stance,all,llm,glm-4.7-flash,833,0.7971188475390156,0.627374225475772
+posts,stance,all,llm,qwen3.5_9b,833,0.758703481392557,0.5440090253961896
+posts,stance,all,llm,qwen3.8,833,0.8199279711884754,0.6706861200297998
+posts,stance,all,llm,majority_trio,826,0.8232445520581114,0.6703856299150688
+posts,stance,all,gemma4,glm-4.7-flash,833,0.8031212484993998,0.6287181216449204
+posts,stance,all,gemma4,qwen3.5_9b,833,0.7983193277310925,0.605773309787595
+posts,stance,all,gemma4,qwen3.8,833,0.8355342136854742,0.6904784520191056
+posts,stance,all,gemma4,majority_trio,826,0.8426150121065376,0.6980376598235187
+posts,stance,all,glm-4.7-flash,qwen3.5_9b,833,0.8151260504201681,0.6496647761508076
+posts,stance,all,glm-4.7-flash,qwen3.8,833,0.8595438175270108,0.7425557164908125
+posts,stance,all,glm-4.7-flash,majority_trio,826,0.9309927360774818,0.8708889205964186
+posts,stance,all,qwen3.5_9b,qwen3.8,833,0.8199279711884754,0.6596303155932245
+posts,stance,all,qwen3.5_9b,majority_trio,826,0.8910411622276029,0.7906991485135964
+posts,stance,all,qwen3.8,majority_trio,826,0.9358353510895884,0.8805705121643294
+posts,stance,explicit phrase,llm,gemma4,200,0.83,0.5804027094738795
+posts,stance,explicit phrase,llm,glm-4.7-flash,200,0.88,0.7124065231101901
+posts,stance,explicit phrase,llm,qwen3.5_9b,200,0.825,0.5484236054971706
+posts,stance,explicit phrase,llm,qwen3.8,200,0.885,0.7175177763413058
+posts,stance,explicit phrase,llm,majority_trio,199,0.8793969849246231,0.6948598879103283
+posts,stance,explicit phrase,gemma4,glm-4.7-flash,200,0.85,0.6305555555555555
+posts,stance,explicit phrase,gemma4,qwen3.5_9b,200,0.82,0.5156624068516708
+posts,stance,explicit phrase,gemma4,qwen3.8,200,0.84,0.596089968681788
+posts,stance,explicit phrase,gemma4,majority_trio,199,0.8592964824120602,0.6288604721044373
+posts,stance,explicit phrase,glm-4.7-flash,qwen3.5_9b,200,0.855,0.626994616550079
+posts,stance,explicit phrase,glm-4.7-flash,qwen3.8,200,0.91,0.7799834574028123
+posts,stance,explicit phrase,glm-4.7-flash,majority_trio,199,0.9597989949748744,0.897972951267307
+posts,stance,explicit phrase,qwen3.5_9b,qwen3.8,200,0.85,0.6035898794542324
+posts,stance,explicit phrase,qwen3.5_9b,majority_trio,199,0.8994974874371859,0.7242385301983121
+posts,stance,explicit phrase,qwen3.8,majority_trio,199,0.9547738693467337,0.8819077207826547
+posts,stance,broad phrase,llm,gemma4,200,0.625,0.3480960264900662
+posts,stance,broad phrase,llm,glm-4.7-flash,200,0.65,0.42883435582822094
+posts,stance,broad phrase,llm,qwen3.5_9b,200,0.645,0.3973450762652371
+posts,stance,broad phrase,llm,qwen3.8,200,0.705,0.49651381640858927
+posts,stance,broad phrase,llm,majority_trio,197,0.7208121827411168,0.5276442307692307
+posts,stance,broad phrase,gemma4,glm-4.7-flash,200,0.7,0.47834045149481397
+posts,stance,broad phrase,gemma4,qwen3.5_9b,200,0.75,0.5416006066037086
+posts,stance,broad phrase,gemma4,qwen3.8,200,0.77,0.5756104328523861
+posts,stance,broad phrase,gemma4,majority_trio,197,0.7715736040609137,0.5855887521968366
+posts,stance,broad phrase,glm-4.7-flash,qwen3.5_9b,200,0.72,0.5232873205180175
+posts,stance,broad phrase,glm-4.7-flash,qwen3.8,200,0.785,0.6331779697254768
+posts,stance,broad phrase,glm-4.7-flash,majority_trio,197,0.8730964467005076,0.7848414505956552
+posts,stance,broad phrase,qwen3.5_9b,qwen3.8,200,0.77,0.5877636277878849
+posts,stance,broad phrase,qwen3.5_9b,majority_trio,197,0.8578680203045685,0.7477072633895818
+posts,stance,broad phrase,qwen3.8,majority_trio,197,0.9238578680203046,0.8648958357206701
+posts,stance,hashtag/URL,llm,gemma4,200,0.81,0.5794291420487643
+posts,stance,hashtag/URL,llm,glm-4.7-flash,200,0.835,0.6552870644291436
+posts,stance,hashtag/URL,llm,qwen3.5_9b,200,0.8,0.5735926687862353
+posts,stance,hashtag/URL,llm,qwen3.8,200,0.86,0.7080970919447129
+posts,stance,hashtag/URL,llm,majority_trio,198,0.8585858585858586,0.6966122616924977
+posts,stance,hashtag/URL,gemma4,glm-4.7-flash,200,0.85,0.6596821425525261
+posts,stance,hashtag/URL,gemma4,qwen3.5_9b,200,0.835,0.6175607772517354
+posts,stance,hashtag/URL,gemma4,qwen3.8,200,0.895,0.7628562533608808
+posts,stance,hashtag/URL,gemma4,majority_trio,198,0.898989898989899,0.7651256132005352
+posts,stance,hashtag/URL,glm-4.7-flash,qwen3.5_9b,200,0.85,0.6733435214496234
+posts,stance,hashtag/URL,glm-4.7-flash,qwen3.8,200,0.88,0.7444969182742336
+posts,stance,hashtag/URL,glm-4.7-flash,majority_trio,198,0.9494949494949495,0.8894207888916884
+posts,stance,hashtag/URL,qwen3.5_9b,qwen3.8,200,0.84,0.6527320695188621
+posts,stance,hashtag/URL,qwen3.5_9b,majority_trio,198,0.9090909090909091,0.7993169437466482
+posts,stance,hashtag/URL,qwen3.8,majority_trio,198,0.9393939393939394,0.8678671981713266
+posts,stance,most-engaged,llm,gemma4,233,0.7896995708154506,0.5404767666989352
+posts,stance,most-engaged,llm,glm-4.7-flash,233,0.8197424892703863,0.6250072003225744
+posts,stance,most-engaged,llm,qwen3.5_9b,233,0.7639484978540773,0.4716454911682677
+posts,stance,most-engaged,llm,qwen3.8,233,0.8283261802575107,0.635215438624017
+posts,stance,most-engaged,llm,majority_trio,232,0.8318965517241379,0.6341404113058453
+posts,stance,most-engaged,gemma4,glm-4.7-flash,233,0.8111587982832618,0.6316367499054786
+posts,stance,most-engaged,gemma4,qwen3.5_9b,233,0.7896995708154506,0.5600926730379381
+posts,stance,most-engaged,gemma4,qwen3.8,233,0.8369098712446352,0.6763914070655459
+posts,stance,most-engaged,gemma4,majority_trio,232,0.8405172413793104,0.6777706718832293
+posts,stance,most-engaged,glm-4.7-flash,qwen3.5_9b,233,0.8326180257510729,0.6668503720033068
+posts,stance,most-engaged,glm-4.7-flash,qwen3.8,233,0.8626609442060086,0.7385988335324292
+posts,stance,most-engaged,glm-4.7-flash,majority_trio,232,0.9396551724137931,0.882920309226212
+posts,stance,most-engaged,qwen3.5_9b,qwen3.8,233,0.8197424892703863,0.6348099253912751
+posts,stance,most-engaged,qwen3.5_9b,majority_trio,232,0.896551724137931,0.7862871429945187
+posts,stance,most-engaged,qwen3.8,majority_trio,232,0.9267241379310345,0.8552938797271707
+posts,side,all,llm,gemma4,546,0.9304029304029304,0.7248241072613832
+posts,side,all,llm,glm-4.7-flash,576,0.9461805555555556,0.8289296416157257
+posts,side,all,llm,qwen3.5_9b,557,0.9030520646319569,0.6425053533190579
+posts,side,all,llm,qwen3.8,575,0.9443478260869566,0.816439012700695
+posts,side,all,llm,majority_trio,574,0.945993031358885,0.8160670408400796
+posts,side,all,gemma4,glm-4.7-flash,556,0.9424460431654677,0.771328599361943
+posts,side,all,gemma4,qwen3.5_9b,541,0.9353049907578558,0.6922407411926434
+posts,side,all,gemma4,qwen3.8,558,0.9444444444444444,0.7751943026243049
+posts,side,all,gemma4,majority_trio,558,0.953405017921147,0.8021538545533959
+posts,side,all,glm-4.7-flash,qwen3.5_9b,577,0.9081455805892548,0.6591136027668536
+posts,side,all,glm-4.7-flash,qwen3.8,584,0.9606164383561644,0.8690011957344006
+posts,side,all,glm-4.7-flash,majority_trio,606,0.9818481848184818,0.9373974913881017
+posts,side,all,qwen3.5_9b,qwen3.8,567,0.91005291005291,0.6588739528540815
+posts,side,all,qwen3.5_9b,majority_trio,587,0.9369676320272572,0.7493777898402176
+posts,side,all,qwen3.8,majority_trio,599,0.9799666110183639,0.9302447552447553
+posts,side,explicit phrase,llm,gemma4,171,0.9239766081871345,0.7105830123392309
+posts,side,explicit phrase,llm,glm-4.7-flash,180,0.9388888888888889,0.8115125769653
+posts,side,explicit phrase,llm,qwen3.5_9b,177,0.8926553672316384,0.6146509623671359
+posts,side,explicit phrase,llm,qwen3.8,182,0.9395604395604396,0.8157785467128027
+posts,side,explicit phrase,llm,majority_trio,180,0.9388888888888889,0.798838571646885
+posts,side,explicit phrase,gemma4,glm-4.7-flash,171,0.9298245614035088,0.7286472148541114
+posts,side,explicit phrase,gemma4,qwen3.5_9b,166,0.9337349397590361,0.6948285977705138
+posts,side,explicit phrase,gemma4,qwen3.8,172,0.9244186046511628,0.7108863385852299
+posts,side,explicit phrase,gemma4,majority_trio,171,0.9415204678362573,0.7583616780045351
+posts,side,explicit phrase,glm-4.7-flash,qwen3.5_9b,178,0.898876404494382,0.6402027027027026
+posts,side,explicit phrase,glm-4.7-flash,qwen3.8,182,0.9505494505494505,0.8429553429793779
+posts,side,explicit phrase,glm-4.7-flash,majority_trio,183,0.9781420765027322,0.9279510461902882
+posts,side,explicit phrase,qwen3.5_9b,qwen3.8,179,0.8994413407821229,0.6306896551724138
+posts,side,explicit phrase,qwen3.5_9b,majority_trio,180,0.9277777777777778,0.7217883755588674
+posts,side,explicit phrase,qwen3.8,majority_trio,185,0.972972972972973,0.9091177774493867
+posts,side,broad phrase,llm,gemma4,61,0.7868852459016393,0.4423963133640554
+posts,side,broad phrase,llm,glm-4.7-flash,74,0.8918918918918919,0.7358490566037736
+posts,side,broad phrase,llm,qwen3.5_9b,69,0.7681159420289855,0.35377358490566035
+posts,side,broad phrase,llm,qwen3.8,69,0.8695652173913043,0.6579750346740638
+posts,side,broad phrase,llm,majority_trio,72,0.875,0.6749179085627683
+posts,side,broad phrase,gemma4,glm-4.7-flash,70,0.9142857142857143,0.7340561224489796
+posts,side,broad phrase,gemma4,qwen3.5_9b,67,0.8955223880597015,0.5739130434782609
+posts,side,broad phrase,gemma4,qwen3.8,65,0.9384615384615385,0.7971698113207547
+posts,side,broad phrase,gemma4,majority_trio,67,0.9402985074626866,0.8105413105413106
+posts,side,broad phrase,glm-4.7-flash,qwen3.5_9b,80,0.8375,0.5068002863278454
+posts,side,broad phrase,glm-4.7-flash,qwen3.8,78,0.9871794871794872,0.9634002361275088
+posts,side,broad phrase,glm-4.7-flash,majority_trio,88,0.9886363636363636,0.967246865057084
+posts,side,broad phrase,qwen3.5_9b,qwen3.8,73,0.8493150684931506,0.5035792094615625
+posts,side,broad phrase,qwen3.5_9b,majority_trio,82,0.8780487804878049,0.5945273631840796
+posts,side,broad phrase,qwen3.8,majority_trio,82,1.0,1.0
+posts,side,hashtag/URL,llm,gemma4,124,0.9919354838709677,0.7967078189300412
+posts,side,hashtag/URL,llm,glm-4.7-flash,130,0.9692307692307692,0.7621671258034894
+posts,side,hashtag/URL,llm,qwen3.5_9b,122,0.9754098360655737,0.7572427572427572
+posts,side,hashtag/URL,llm,qwen3.8,128,0.984375,0.8671875
+posts,side,hashtag/URL,llm,majority_trio,127,0.984251968503937,0.8494047619047619
+posts,side,hashtag/URL,gemma4,glm-4.7-flash,136,0.9705882352941176,0.4867424242424242
+posts,side,hashtag/URL,gemma4,qwen3.5_9b,130,0.9769230769230769,0.5612648221343873
+posts,side,hashtag/URL,gemma4,qwen3.8,137,0.9708029197080292,0.48684210526315785
+posts,side,hashtag/URL,gemma4,majority_trio,137,0.9781021897810219,0.5617977528089887
+posts,side,hashtag/URL,glm-4.7-flash,qwen3.5_9b,135,0.9555555555555556,0.6028543307086613
+posts,side,hashtag/URL,glm-4.7-flash,qwen3.8,137,0.9781021897810219,0.8309597523219814
+posts,side,hashtag/URL,glm-4.7-flash,majority_trio,143,0.986013986013986,0.8818407960199005
+posts,side,hashtag/URL,qwen3.5_9b,qwen3.8,130,0.9615384615384616,0.6476190476190475
+posts,side,hashtag/URL,qwen3.5_9b,majority_trio,135,0.9777777777777777,0.7584555522298713
+posts,side,hashtag/URL,qwen3.8,majority_trio,138,0.9927536231884058,0.9375425846014082
+posts,side,most-engaged,llm,gemma4,190,0.9421052631578948,0.8139752799964304
+posts,side,most-engaged,llm,glm-4.7-flash,192,0.9583333333333334,0.8859440142942228
+posts,side,most-engaged,llm,qwen3.5_9b,189,0.9153439153439153,0.7371906587661206
+posts,side,most-engaged,llm,qwen3.8,196,0.9489795918367347,0.8538427033492824
+posts,side,most-engaged,llm,majority_trio,195,0.9538461538461539,0.8671901672925914
+posts,side,most-engaged,gemma4,glm-4.7-flash,179,0.9441340782122905,0.8334266517357223
+posts,side,most-engaged,gemma4,qwen3.5_9b,178,0.9213483146067416,0.7273425499231951
+posts,side,most-engaged,gemma4,qwen3.8,184,0.9456521739130435,0.8346250901225667
+posts,side,most-engaged,gemma4,majority_trio,183,0.9508196721311475,0.843160658868465
+posts,side,most-engaged,glm-4.7-flash,qwen3.5_9b,184,0.9130434782608695,0.7354001441961067
+posts,side,most-engaged,glm-4.7-flash,qwen3.8,187,0.946524064171123,0.8540688575899844
+posts,side,most-engaged,glm-4.7-flash,majority_trio,192,0.9791666666666666,0.9411855036855037
+posts,side,most-engaged,qwen3.5_9b,qwen3.8,185,0.9081081081081082,0.7219538141039847
+posts,side,most-engaged,qwen3.5_9b,majority_trio,190,0.9421052631578948,0.8177486338797815
+posts,side,most-engaged,qwen3.8,majority_trio,194,0.9690721649484536,0.9134228187919463
+accounts,account_type,all,llm,gemma4,198,0.5151515151515151,0.30432230131356863
+accounts,account_type,all,llm,glm-4.7-flash,198,0.6060606060606061,0.4558556012786775
+accounts,account_type,all,llm,qwen3.5_9b,198,0.6060606060606061,0.45033183472489835
+accounts,account_type,all,llm,qwen3.8,198,0.6919191919191919,0.5678104428620114
+accounts,account_type,all,llm,majority_trio,195,0.6461538461538462,0.5054264708592064
+accounts,account_type,all,gemma4,glm-4.7-flash,198,0.7525252525252525,0.6130238323736403
+accounts,account_type,all,gemma4,qwen3.5_9b,198,0.797979797979798,0.6776233906674012
+accounts,account_type,all,gemma4,qwen3.8,198,0.7373737373737373,0.5833248808195557
+accounts,account_type,all,gemma4,majority_trio,195,0.7897435897435897,0.6658565712011062
+accounts,account_type,all,glm-4.7-flash,qwen3.5_9b,198,0.8484848484848485,0.7728057057402508
+accounts,account_type,all,glm-4.7-flash,qwen3.8,198,0.8080808080808081,0.7116400591704609
+accounts,account_type,all,glm-4.7-flash,majority_trio,195,0.9128205128205128,0.8689508937418255
+accounts,account_type,all,qwen3.5_9b,qwen3.8,198,0.8434343434343434,0.7614734299516908
+accounts,account_type,all,qwen3.5_9b,majority_trio,195,0.9487179487179487,0.9220018847873599
+accounts,account_type,all,qwen3.8,majority_trio,195,0.9076923076923077,0.8598366562575066

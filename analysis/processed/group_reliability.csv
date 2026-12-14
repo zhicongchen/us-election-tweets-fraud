@@ -1,0 +1,6 @@
+sheet,group,coders,variable,units,unanimous_share,majority_share,krippendorff_alpha
+posts,trio,qwen3.5_9b+qwen3.8+glm-4.7-flash,explicit_fraud,833,0.8535414165666266,1.0,0.6659915389842397
+posts,trio,qwen3.5_9b+qwen3.8+glm-4.7-flash,position,833,0.7250900360144058,0.9819927971188476,0.66223151992014
+posts,trio,qwen3.5_9b+qwen3.8+glm-4.7-flash,stance,833,0.751500600240096,0.9915966386554622,0.6846791796593907
+posts,trio,qwen3.5_9b+qwen3.8+glm-4.7-flash,side,628,0.8909090909090909,1.0,0.733745332534874
+accounts,trio,qwen3.5_9b+qwen3.8+glm-4.7-flash,account_type,198,0.7575757575757576,0.9848484848484849,0.7484876786509922

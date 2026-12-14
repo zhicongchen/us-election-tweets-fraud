@@ -1,0 +1,337 @@
+coder,cycle,finding,value,n
+llm,2020,random explicit-phrase posts: share that are fraud claims,1.0,100
+llm,2020,random hashtag/URL posts: share that are fraud claims,0.87,100
+llm,2020,random broad-phrase posts: share that are fraud claims,0.66,100
+llm,2020,random explicit-phrase posts: share supports,0.65,100
+llm,2020,random explicit-phrase posts: share rejects_or_mocks,0.27,100
+llm,2020,random explicit-phrase posts: share neutral_report,0.04,100
+llm,2020,random explicit-phrase posts taking a side: share supports,0.7065217391304348,92
+llm,2020,"most-engaged posts: share of their retweets, supports",0.5050482221678985,121
+llm,2020,"most-engaged posts: share of their retweets, rejects_or_mocks",0.4535674257064985,121
+llm,2020,"most-engaged posts: share of their retweets, neutral_report",0.03694957312657651,121
+llm,2020,"most-engaged posts taking a side: share of their retweets, supports",0.5268516357810098,115
+llm,2020,"most-engaged posts excluding the top post: share of their retweets, supports",0.6589695908333202,120
+llm,2020,"most-engaged posts excluding the top post: share of their retweets, rejects_or_mocks",0.287033526512483,120
+llm,2020,"most-engaged posts: share of their retweets, author political",0.2084911142987609,121
+llm,2020,"most-engaged posts: share of their retweets, author media",0.2558784460054681,121
+llm,2020,"most-engaged posts: share of their retweets, author movement/influencer",0.20702553860771333,121
+llm,2020,"most-engaged posts: share of their retweets, author ordinary",0.2335788643460403,121
+llm,2024,random explicit-phrase posts: share that are fraud claims,0.99,100
+llm,2024,random hashtag/URL posts: share that are fraud claims,0.63,100
+llm,2024,random broad-phrase posts: share that are fraud claims,0.51,100
+llm,2024,random explicit-phrase posts: share supports,0.82,100
+llm,2024,random explicit-phrase posts: share rejects_or_mocks,0.14,100
+llm,2024,random explicit-phrase posts: share neutral_report,0.01,100
+llm,2024,random explicit-phrase posts taking a side: share supports,0.8541666666666666,96
+llm,2024,"most-engaged posts: share of their retweets, supports",0.9042115541611306,112
+llm,2024,"most-engaged posts: share of their retweets, rejects_or_mocks",0.09377150998063102,112
+llm,2024,"most-engaged posts: share of their retweets, neutral_report",0.0,112
+llm,2024,"most-engaged posts taking a side: share of their retweets, supports",0.9060389766621221,107
+llm,2024,"most-engaged posts excluding the top post: share of their retweets, supports",0.8955029053649933,111
+llm,2024,"most-engaged posts excluding the top post: share of their retweets, rejects_or_mocks",0.10229678816374826,111
+llm,2024,"most-engaged posts: share of their retweets, author political",0.04451665572825777,112
+llm,2024,"most-engaged posts: share of their retweets, author media",0.021906164460309442,112
+llm,2024,"most-engaged posts: share of their retweets, author movement/influencer",0.9035352403515235,112
+llm,2024,"most-engaged posts: share of their retweets, author ordinary",0.0,112
+gemma4,2020,random explicit-phrase posts: share that are fraud claims,0.99,100
+gemma4,2020,random hashtag/URL posts: share that are fraud claims,0.88,100
+gemma4,2020,random broad-phrase posts: share that are fraud claims,0.68,100
+gemma4,2020,random explicit-phrase posts: share supports,0.72,100
+gemma4,2020,random explicit-phrase posts: share rejects_or_mocks,0.14,100
+gemma4,2020,random explicit-phrase posts: share neutral_report,0.08,100
+gemma4,2020,random explicit-phrase posts taking a side: share supports,0.8372093023255814,86
+gemma4,2020,"most-engaged posts: share of their retweets, supports",0.48830768095420324,121
+gemma4,2020,"most-engaged posts: share of their retweets, rejects_or_mocks",0.35385754281418436,121
+gemma4,2020,"most-engaged posts: share of their retweets, neutral_report",0.08047405781125268,121
+gemma4,2020,"most-engaged posts taking a side: share of their retweets, supports",0.5798240857882986,94
+gemma4,2020,"most-engaged posts excluding the top post: share of their retweets, supports",0.6371271070669883,120
+gemma4,2020,"most-engaged posts excluding the top post: share of their retweets, rejects_or_mocks",0.1569354926068349,120
+gemma4,2020,"most-engaged posts: share of their retweets, author political",0.0739810155482473,121
+gemma4,2020,"most-engaged posts: share of their retweets, author media",0.13182224907637513,121
+gemma4,2020,"most-engaged posts: share of their retweets, author movement/influencer",0.4461888113500811,121
+gemma4,2020,"most-engaged posts: share of their retweets, author ordinary",0.34800792402529657,121
+gemma4,2024,random explicit-phrase posts: share that are fraud claims,0.97,100
+gemma4,2024,random hashtag/URL posts: share that are fraud claims,0.76,100
+gemma4,2024,random broad-phrase posts: share that are fraud claims,0.74,100
+gemma4,2024,random explicit-phrase posts: share supports,0.81,100
+gemma4,2024,random explicit-phrase posts: share rejects_or_mocks,0.08,100
+gemma4,2024,random explicit-phrase posts: share neutral_report,0.0,100
+gemma4,2024,random explicit-phrase posts taking a side: share supports,0.9101123595505618,89
+gemma4,2024,"most-engaged posts: share of their retweets, supports",0.9002297065838547,112
+gemma4,2024,"most-engaged posts: share of their retweets, rejects_or_mocks",0.09113028445198577,112
+gemma4,2024,"most-engaged posts: share of their retweets, neutral_report",0.006166861423700542,112
+gemma4,2024,"most-engaged posts taking a side: share of their retweets, supports",0.9080754869310724,102
+gemma4,2024,"most-engaged posts excluding the top post: share of their retweets, supports",0.8911590463592349,111
+gemma4,2024,"most-engaged posts excluding the top post: share of their retweets, rejects_or_mocks",0.09941543445138598,111
+gemma4,2024,"most-engaged posts: share of their retweets, author political",0.024039154167533702,112
+gemma4,2024,"most-engaged posts: share of their retweets, author media",0.012345728417985863,112
+gemma4,2024,"most-engaged posts: share of their retweets, author movement/influencer",0.9108266235533287,112
+gemma4,2024,"most-engaged posts: share of their retweets, author ordinary",0.05278849386115171,112
+glm-4.7-flash,2020,random explicit-phrase posts: share that are fraud claims,0.96,100
+glm-4.7-flash,2020,random hashtag/URL posts: share that are fraud claims,0.88,100
+glm-4.7-flash,2020,random broad-phrase posts: share that are fraud claims,0.64,100
+glm-4.7-flash,2020,random explicit-phrase posts: share supports,0.63,100
+glm-4.7-flash,2020,random explicit-phrase posts: share rejects_or_mocks,0.25,100
+glm-4.7-flash,2020,random explicit-phrase posts: share neutral_report,0.08,100
+glm-4.7-flash,2020,random explicit-phrase posts taking a side: share supports,0.7159090909090909,88
+glm-4.7-flash,2020,"most-engaged posts: share of their retweets, supports",0.38133564566046596,121
+glm-4.7-flash,2020,"most-engaged posts: share of their retweets, rejects_or_mocks",0.4703483250234091,121
+glm-4.7-flash,2020,"most-engaged posts: share of their retweets, neutral_report",0.13925275242263832,121
+glm-4.7-flash,2020,"most-engaged posts taking a side: share of their retweets, supports",0.44774312865635546,96
+glm-4.7-flash,2020,"most-engaged posts excluding the top post: share of their retweets, supports",0.49755366589034083,120
+glm-4.7-flash,2020,"most-engaged posts excluding the top post: share of their retweets, rejects_or_mocks",0.308928668147104,120
+glm-4.7-flash,2020,"most-engaged posts: share of their retweets, author political",0.16849623401242564,121
+glm-4.7-flash,2020,"most-engaged posts: share of their retweets, author media",0.3427590644299804,121
+glm-4.7-flash,2020,"most-engaged posts: share of their retweets, author movement/influencer",0.13954794312044144,121
+glm-4.7-flash,2020,"most-engaged posts: share of their retweets, author ordinary",0.28812802974046553,121
+glm-4.7-flash,2024,random explicit-phrase posts: share that are fraud claims,0.99,100
+glm-4.7-flash,2024,random hashtag/URL posts: share that are fraud claims,0.7,100
+glm-4.7-flash,2024,random broad-phrase posts: share that are fraud claims,0.72,100
+glm-4.7-flash,2024,random explicit-phrase posts: share supports,0.84,100
+glm-4.7-flash,2024,random explicit-phrase posts: share rejects_or_mocks,0.13,100
+glm-4.7-flash,2024,random explicit-phrase posts: share neutral_report,0.02,100
+glm-4.7-flash,2024,random explicit-phrase posts taking a side: share supports,0.865979381443299,97
+glm-4.7-flash,2024,"most-engaged posts: share of their retweets, supports",0.8638568295689197,112
+glm-4.7-flash,2024,"most-engaged posts: share of their retweets, rejects_or_mocks",0.09145043300091246,112
+glm-4.7-flash,2024,"most-engaged posts: share of their retweets, neutral_report",0.04221958988970875,112
+glm-4.7-flash,2024,"most-engaged posts taking a side: share of their retweets, supports",0.9042711841686354,100
+glm-4.7-flash,2024,"most-engaged posts excluding the top post: share of their retweets, supports",0.8514793131900514,111
+glm-4.7-flash,2024,"most-engaged posts excluding the top post: share of their retweets, rejects_or_mocks",0.09976468944682382,111
+glm-4.7-flash,2024,"most-engaged posts: share of their retweets, author political",0.024039154167533702,112
+glm-4.7-flash,2024,"most-engaged posts: share of their retweets, author media",0.22213907252965395,112
+glm-4.7-flash,2024,"most-engaged posts: share of their retweets, author movement/influencer",0.6505978774151207,112
+glm-4.7-flash,2024,"most-engaged posts: share of their retweets, author ordinary",0.10322389588769158,112
+qwen3.5_9b,2020,random explicit-phrase posts: share that are fraud claims,0.97,100
+qwen3.5_9b,2020,random hashtag/URL posts: share that are fraud claims,0.83,100
+qwen3.5_9b,2020,random broad-phrase posts: share that are fraud claims,0.49,100
+qwen3.5_9b,2020,random explicit-phrase posts: share supports,0.69,100
+qwen3.5_9b,2020,random explicit-phrase posts: share rejects_or_mocks,0.17,100
+qwen3.5_9b,2020,random explicit-phrase posts: share neutral_report,0.11,100
+qwen3.5_9b,2020,random explicit-phrase posts taking a side: share supports,0.8023255813953488,86
+qwen3.5_9b,2020,"most-engaged posts: share of their retweets, supports",0.5092835168281751,121
+qwen3.5_9b,2020,"most-engaged posts: share of their retweets, rejects_or_mocks",0.35265602442703214,121
+qwen3.5_9b,2020,"most-engaged posts: share of their retweets, neutral_report",0.12899718185130613,121
+qwen3.5_9b,2020,"most-engaged posts taking a side: share of their retweets, supports",0.5908575862368795,99
+qwen3.5_9b,2020,"most-engaged posts excluding the top post: share of their retweets, supports",0.6644956579826332,120
+qwen3.5_9b,2020,"most-engaged posts excluding the top post: share of their retweets, rejects_or_mocks",0.15536779264234088,120
+qwen3.5_9b,2020,"most-engaged posts: share of their retweets, author political",0.13869119824361495,121
+qwen3.5_9b,2020,"most-engaged posts: share of their retweets, author media",0.23803555202966561,121
+qwen3.5_9b,2020,"most-engaged posts: share of their retweets, author movement/influencer",0.13729942022701885,121
+qwen3.5_9b,2020,"most-engaged posts: share of their retweets, author ordinary",0.4471850799551703,121
+qwen3.5_9b,2024,random explicit-phrase posts: share that are fraud claims,0.97,100
+qwen3.5_9b,2024,random hashtag/URL posts: share that are fraud claims,0.61,100
+qwen3.5_9b,2024,random broad-phrase posts: share that are fraud claims,0.55,100
+qwen3.5_9b,2024,random explicit-phrase posts: share supports,0.89,100
+qwen3.5_9b,2024,random explicit-phrase posts: share rejects_or_mocks,0.07,100
+qwen3.5_9b,2024,random explicit-phrase posts: share neutral_report,0.01,100
+qwen3.5_9b,2024,random explicit-phrase posts taking a side: share supports,0.9270833333333334,96
+qwen3.5_9b,2024,"most-engaged posts: share of their retweets, supports",0.8467969137679882,112
+qwen3.5_9b,2024,"most-engaged posts: share of their retweets, rejects_or_mocks",0.08525555857918084,112
+qwen3.5_9b,2024,"most-engaged posts: share of their retweets, neutral_report",0.06362952409918199,112
+qwen3.5_9b,2024,"most-engaged posts taking a side: share of their retweets, supports",0.9085292286554603,96
+qwen3.5_9b,2024,"most-engaged posts excluding the top post: share of their retweets, supports",0.8328683876206566,111
+qwen3.5_9b,2024,"most-engaged posts excluding the top post: share of their retweets, rejects_or_mocks",0.09300660528510137,111
+qwen3.5_9b,2024,"most-engaged posts: share of their retweets, author political",0.024039154167533702,112
+qwen3.5_9b,2024,"most-engaged posts: share of their retweets, author media",0.009868579020665583,112
+qwen3.5_9b,2024,"most-engaged posts: share of their retweets, author movement/influencer",0.3967360855436921,112
+qwen3.5_9b,2024,"most-engaged posts: share of their retweets, author ordinary",0.5693561812681085,112
+qwen3.8,2020,random explicit-phrase posts: share that are fraud claims,0.96,100
+qwen3.8,2020,random hashtag/URL posts: share that are fraud claims,0.86,100
+qwen3.8,2020,random broad-phrase posts: share that are fraud claims,0.51,100
+qwen3.8,2020,random explicit-phrase posts: share supports,0.66,100
+qwen3.8,2020,random explicit-phrase posts: share rejects_or_mocks,0.25,100
+qwen3.8,2020,random explicit-phrase posts: share neutral_report,0.04,100
+qwen3.8,2020,random explicit-phrase posts taking a side: share supports,0.7252747252747253,91
+qwen3.8,2020,"most-engaged posts: share of their retweets, supports",0.4370817170873901,121
+qwen3.8,2020,"most-engaged posts: share of their retweets, rejects_or_mocks",0.45252042120022806,121
+qwen3.8,2020,"most-engaged posts: share of their retweets, neutral_report",0.0897794833240312,121
+qwen3.8,2020,"most-engaged posts taking a side: share of their retweets, supports",0.4913226916571066,100
+qwen3.8,2020,"most-engaged posts excluding the top post: share of their retweets, supports",0.5702892271028562,120
+qwen3.8,2020,"most-engaged posts excluding the top post: share of their retweets, rejects_or_mocks",0.2856674309580108,120
+qwen3.8,2020,"most-engaged posts: share of their retweets, author political",0.1736240192980919,121
+qwen3.8,2020,"most-engaged posts: share of their retweets, author media",0.22441526873884238,121
+qwen3.8,2020,"most-engaged posts: share of their retweets, author movement/influencer",0.12614444049831777,121
+qwen3.8,2020,"most-engaged posts: share of their retweets, author ordinary",0.4758162714647481,121
+qwen3.8,2024,random explicit-phrase posts: share that are fraud claims,0.97,100
+qwen3.8,2024,random hashtag/URL posts: share that are fraud claims,0.63,100
+qwen3.8,2024,random broad-phrase posts: share that are fraud claims,0.52,100
+qwen3.8,2024,random explicit-phrase posts: share supports,0.84,100
+qwen3.8,2024,random explicit-phrase posts: share rejects_or_mocks,0.13,100
+qwen3.8,2024,random explicit-phrase posts: share neutral_report,0.0,100
+qwen3.8,2024,random explicit-phrase posts taking a side: share supports,0.865979381443299,97
+qwen3.8,2024,"most-engaged posts: share of their retweets, supports",0.8667541739367065,112
+qwen3.8,2024,"most-engaged posts: share of their retweets, rejects_or_mocks",0.08727249443741902,112
+qwen3.8,2024,"most-engaged posts: share of their retweets, neutral_report",0.03920218981607467,112
+qwen3.8,2024,"most-engaged posts taking a side: share of their retweets, supports",0.90852195506636,100
+qwen3.8,2024,"most-engaged posts excluding the top post: share of their retweets, supports",0.8546400708987641,111
+qwen3.8,2024,"most-engaged posts excluding the top post: share of their retweets, rejects_or_mocks",0.09520691175635983,111
+qwen3.8,2024,"most-engaged posts: share of their retweets, author political",0.02785292375662296,112
+qwen3.8,2024,"most-engaged posts: share of their retweets, author media",0.05278849386115171,112
+qwen3.8,2024,"most-engaged posts: share of their retweets, author movement/influencer",0.2792575755150387,112
+qwen3.8,2024,"most-engaged posts: share of their retweets, author ordinary",0.6401010068671864,112
+majority_trio,2020,random explicit-phrase posts: share that are fraud claims,0.96,100
+majority_trio,2020,random hashtag/URL posts: share that are fraud claims,0.86,100
+majority_trio,2020,random broad-phrase posts: share that are fraud claims,0.56,100
+majority_trio,2020,random explicit-phrase posts: share supports,0.68,100
+majority_trio,2020,random explicit-phrase posts: share rejects_or_mocks,0.22,100
+majority_trio,2020,random explicit-phrase posts: share neutral_report,0.06,100
+majority_trio,2020,random explicit-phrase posts taking a side: share supports,0.7555555555555555,90
+majority_trio,2020,"most-engaged posts: share of their retweets, supports",0.43491621657772495,121
+majority_trio,2020,"most-engaged posts: share of their retweets, rejects_or_mocks",0.43061750204096816,121
+majority_trio,2020,"most-engaged posts: share of their retweets, neutral_report",0.1254030044878202,121
+majority_trio,2020,"most-engaged posts taking a side: share of their retweets, supports",0.502483273871535,98
+majority_trio,2020,"most-engaged posts excluding the top post: share of their retweets, supports",0.5674637563415138,120
+majority_trio,2020,"most-engaged posts excluding the top post: share of their retweets, rejects_or_mocks",0.2570892535822382,120
+majority_trio,2020,"most-engaged posts: share of their retweets, author political",0.1598905535642704,120
+majority_trio,2020,"most-engaged posts: share of their retweets, author media",0.2693358274417752,120
+majority_trio,2020,"most-engaged posts: share of their retweets, author movement/influencer",0.11074654784795916,120
+majority_trio,2020,"most-engaged posts: share of their retweets, author ordinary",0.4209435398137576,120
+majority_trio,2024,random explicit-phrase posts: share that are fraud claims,0.97,100
+majority_trio,2024,random hashtag/URL posts: share that are fraud claims,0.64,100
+majority_trio,2024,random broad-phrase posts: share that are fraud claims,0.55,100
+majority_trio,2024,random explicit-phrase posts: share supports,0.8686868686868687,99
+majority_trio,2024,random explicit-phrase posts: share rejects_or_mocks,0.10101010101010101,99
+majority_trio,2024,random explicit-phrase posts: share neutral_report,0.0,99
+majority_trio,2024,random explicit-phrase posts taking a side: share supports,0.8958333333333334,96
+majority_trio,2024,"most-engaged posts: share of their retweets, supports",0.8696309667067789,111
+majority_trio,2024,"most-engaged posts: share of their retweets, rejects_or_mocks",0.08545527476935429,111
+majority_trio,2024,"most-engaged posts: share of their retweets, neutral_report",0.04243481748896908,111
+majority_trio,2024,"most-engaged posts taking a side: share of their retweets, supports",0.9105261168485906,101
+majority_trio,2024,"most-engaged posts excluding the top post: share of their retweets, supports",0.8577481124849545,110
+majority_trio,2024,"most-engaged posts excluding the top post: share of their retweets, rejects_or_mocks",0.09324433745486391,110
+majority_trio,2024,"most-engaged posts: share of their retweets, author political",0.02482898299129928,105
+majority_trio,2024,"most-engaged posts: share of their retweets, author media",0.057920515841031826,105
+majority_trio,2024,"most-engaged posts: share of their retweets, author movement/influencer",0.396015458697584,105
+majority_trio,2024,"most-engaged posts: share of their retweets, author ordinary",0.5212350424700849,105
+llm,2020,most-engaged posts by coded accounts: share of all their retweets covered,0.8110226051501577,54
+llm,2020,"most-engaged posts by coded accounts: share of their retweets, account political",0.21348322594220784,54
+llm,2020,"most-engaged posts by coded accounts: share of their retweets, account media",0.2521866842587147,54
+llm,2020,"most-engaged posts by coded accounts: share of their retweets, account movement/influencer",0.19849775644488815,54
+llm,2020,"most-engaged posts by coded accounts: share of their retweets, account ordinary",0.28800536860843,54
+llm,2020,"most-engaged posts by coded accounts: share of their retweets, account institutional",0.0478269647457592,54
+llm,2024,most-engaged posts by coded accounts: share of all their retweets covered,0.810428038609915,56
+llm,2024,"most-engaged posts by coded accounts: share of their retweets, account political",0.05492980697535452,56
+llm,2024,"most-engaged posts by coded accounts: share of their retweets, account media",0.06881039735720663,56
+llm,2024,"most-engaged posts by coded accounts: share of their retweets, account movement/influencer",0.8504639208347122,56
+llm,2024,"most-engaged posts by coded accounts: share of their retweets, account ordinary",0.011080770123399388,56
+llm,2024,"most-engaged posts by coded accounts: share of their retweets, account institutional",0.0,56
+gemma4,2020,most-engaged posts by coded accounts: share of all their retweets covered,0.8110226051501577,54
+gemma4,2020,"most-engaged posts by coded accounts: share of their retweets, account political",0.22233375228194302,54
+gemma4,2020,"most-engaged posts by coded accounts: share of their retweets, account media",0.12315240819622665,54
+gemma4,2020,"most-engaged posts by coded accounts: share of their retweets, account movement/influencer",0.3343735960008393,54
+gemma4,2020,"most-engaged posts by coded accounts: share of their retweets, account ordinary",0.32014024352099096,54
+gemma4,2020,"most-engaged posts by coded accounts: share of their retweets, account institutional",0.0,54
+gemma4,2024,most-engaged posts by coded accounts: share of all their retweets covered,0.810428038609915,56
+gemma4,2024,"most-engaged posts by coded accounts: share of their retweets, account political",0.03308923377758461,56
+gemma4,2024,"most-engaged posts by coded accounts: share of their retweets, account media",0.007160034170645714,56
+gemma4,2024,"most-engaged posts by coded accounts: share of their retweets, account movement/influencer",0.9546152592673066,56
+gemma4,2024,"most-engaged posts by coded accounts: share of their retweets, account ordinary",0.005135472784463089,56
+gemma4,2024,"most-engaged posts by coded accounts: share of their retweets, account institutional",0.0,56
+glm-4.7-flash,2020,most-engaged posts by coded accounts: share of all their retweets covered,0.8110226051501577,54
+glm-4.7-flash,2020,"most-engaged posts by coded accounts: share of their retweets, account political",0.2113790044188652,54
+glm-4.7-flash,2020,"most-engaged posts by coded accounts: share of their retweets, account media",0.25285918208340485,54
+glm-4.7-flash,2020,"most-engaged posts by coded accounts: share of their retweets, account movement/influencer",0.16126440965211955,54
+glm-4.7-flash,2020,"most-engaged posts by coded accounts: share of their retweets, account ordinary",0.28800536860843,54
+glm-4.7-flash,2020,"most-engaged posts by coded accounts: share of their retweets, account institutional",0.08649203523718031,54
+glm-4.7-flash,2024,most-engaged posts by coded accounts: share of all their retweets covered,0.810428038609915,56
+glm-4.7-flash,2024,"most-engaged posts by coded accounts: share of their retweets, account political",0.09859120155249285,56
+glm-4.7-flash,2024,"most-engaged posts by coded accounts: share of their retweets, account media",0.05299906672658049,56
+glm-4.7-flash,2024,"most-engaged posts by coded accounts: share of their retweets, account movement/influencer",0.7677334294588498,56
+glm-4.7-flash,2024,"most-engaged posts by coded accounts: share of their retweets, account ordinary",0.08067630226207698,56
+glm-4.7-flash,2024,"most-engaged posts by coded accounts: share of their retweets, account institutional",0.0,56
+qwen3.5_9b,2020,most-engaged posts by coded accounts: share of all their retweets covered,0.8110226051501577,54
+qwen3.5_9b,2020,"most-engaged posts by coded accounts: share of their retweets, account political",0.30301642998913775,54
+qwen3.5_9b,2020,"most-engaged posts by coded accounts: share of their retweets, account media",0.21899685504188404,54
+qwen3.5_9b,2020,"most-engaged posts by coded accounts: share of their retweets, account movement/influencer",0.18998134636054817,54
+qwen3.5_9b,2020,"most-engaged posts by coded accounts: share of their retweets, account ordinary",0.28800536860843,54
+qwen3.5_9b,2020,"most-engaged posts by coded accounts: share of their retweets, account institutional",0.0,54
+qwen3.5_9b,2024,most-engaged posts by coded accounts: share of all their retweets covered,0.810428038609915,56
+qwen3.5_9b,2024,"most-engaged posts by coded accounts: share of their retweets, account political",0.05365087673383924,56
+qwen3.5_9b,2024,"most-engaged posts by coded accounts: share of their retweets, account media",0.057976524963829386,56
+qwen3.5_9b,2024,"most-engaged posts by coded accounts: share of their retweets, account movement/influencer",0.8803533600312082,56
+qwen3.5_9b,2024,"most-engaged posts by coded accounts: share of their retweets, account ordinary",0.008019238271123141,56
+qwen3.5_9b,2024,"most-engaged posts by coded accounts: share of their retweets, account institutional",0.0,56
+qwen3.8,2020,most-engaged posts by coded accounts: share of all their retweets covered,0.8110226051501577,54
+qwen3.8,2020,"most-engaged posts by coded accounts: share of their retweets, account political",0.29353037187850106,54
+qwen3.8,2020,"most-engaged posts by coded accounts: share of their retweets, account media",0.19737882243213767,54
+qwen3.8,2020,"most-engaged posts by coded accounts: share of their retweets, account movement/influencer",0.19720820987619028,54
+qwen3.8,2020,"most-engaged posts by coded accounts: share of their retweets, account ordinary",0.28800536860843,54
+qwen3.8,2020,"most-engaged posts by coded accounts: share of their retweets, account institutional",0.023877227204740878,54
+qwen3.8,2024,most-engaged posts by coded accounts: share of all their retweets covered,0.810428038609915,56
+qwen3.8,2024,"most-engaged posts by coded accounts: share of their retweets, account political",0.05492980697535452,56
+qwen3.8,2024,"most-engaged posts by coded accounts: share of their retweets, account media",0.05391752628226326,56
+qwen3.8,2024,"most-engaged posts by coded accounts: share of their retweets, account movement/influencer",0.8699589655972707,56
+qwen3.8,2024,"most-engaged posts by coded accounts: share of their retweets, account ordinary",0.021193701145111512,56
+qwen3.8,2024,"most-engaged posts by coded accounts: share of their retweets, account institutional",0.0,56
+majority_trio,2020,most-engaged posts by coded accounts: share of all their retweets covered,0.7913359224017477,52
+majority_trio,2020,"most-engaged posts by coded accounts: share of their retweets, account political",0.30083275654803104,52
+majority_trio,2020,"most-engaged posts by coded accounts: share of their retweets, account media",0.20980365014024852,52
+majority_trio,2020,"most-engaged posts by coded accounts: share of their retweets, account movement/influencer",0.16972205019853387,52
+majority_trio,2020,"most-engaged posts by coded accounts: share of their retweets, account ordinary",0.29517030344978623,52
+majority_trio,2020,"most-engaged posts by coded accounts: share of their retweets, account institutional",0.02447123966340037,52
+majority_trio,2024,most-engaged posts by coded accounts: share of all their retweets covered,0.810428038609915,56
+majority_trio,2024,"most-engaged posts by coded accounts: share of their retweets, account political",0.05492980697535452,56
+majority_trio,2024,"most-engaged posts by coded accounts: share of their retweets, account media",0.057976524963829386,56
+majority_trio,2024,"most-engaged posts by coded accounts: share of their retweets, account movement/influencer",0.8790744297896931,56
+majority_trio,2024,"most-engaged posts by coded accounts: share of their retweets, account ordinary",0.008019238271123141,56
+majority_trio,2024,"most-engaged posts by coded accounts: share of their retweets, account institutional",0.0,56
+llm,2020,top-50 attention accounts: number political,10.0,50
+llm,2020,top-50 attention accounts: number media,18.0,50
+llm,2020,top-50 attention accounts: number movement/influencer,20.0,50
+llm,2020,top-50 attention accounts: number ordinary,1.0,50
+llm,2020,top-50 attention accounts: number institutional,1.0,50
+llm,2024,top-50 attention accounts: number political,4.0,50
+llm,2024,top-50 attention accounts: number media,8.0,50
+llm,2024,top-50 attention accounts: number movement/influencer,31.0,50
+llm,2024,top-50 attention accounts: number ordinary,3.0,50
+llm,2024,top-50 attention accounts: number institutional,0.0,50
+gemma4,2020,top-50 attention accounts: number political,10.0,50
+gemma4,2020,top-50 attention accounts: number media,10.0,50
+gemma4,2020,top-50 attention accounts: number movement/influencer,24.0,50
+gemma4,2020,top-50 attention accounts: number ordinary,6.0,50
+gemma4,2020,top-50 attention accounts: number institutional,0.0,50
+gemma4,2024,top-50 attention accounts: number political,2.0,50
+gemma4,2024,top-50 attention accounts: number media,3.0,50
+gemma4,2024,top-50 attention accounts: number movement/influencer,42.0,50
+gemma4,2024,top-50 attention accounts: number ordinary,3.0,50
+gemma4,2024,top-50 attention accounts: number institutional,0.0,50
+glm-4.7-flash,2020,top-50 attention accounts: number political,11.0,50
+glm-4.7-flash,2020,top-50 attention accounts: number media,19.0,50
+glm-4.7-flash,2020,top-50 attention accounts: number movement/influencer,15.0,50
+glm-4.7-flash,2020,top-50 attention accounts: number ordinary,2.0,50
+glm-4.7-flash,2020,top-50 attention accounts: number institutional,3.0,50
+glm-4.7-flash,2024,top-50 attention accounts: number political,5.0,50
+glm-4.7-flash,2024,top-50 attention accounts: number media,6.0,50
+glm-4.7-flash,2024,top-50 attention accounts: number movement/influencer,33.0,50
+glm-4.7-flash,2024,top-50 attention accounts: number ordinary,6.0,50
+glm-4.7-flash,2024,top-50 attention accounts: number institutional,0.0,50
+qwen3.5_9b,2020,top-50 attention accounts: number political,12.0,50
+qwen3.5_9b,2020,top-50 attention accounts: number media,17.0,50
+qwen3.5_9b,2020,top-50 attention accounts: number movement/influencer,18.0,50
+qwen3.5_9b,2020,top-50 attention accounts: number ordinary,3.0,50
+qwen3.5_9b,2020,top-50 attention accounts: number institutional,0.0,50
+qwen3.5_9b,2024,top-50 attention accounts: number political,3.0,50
+qwen3.5_9b,2024,top-50 attention accounts: number media,7.0,50
+qwen3.5_9b,2024,top-50 attention accounts: number movement/influencer,36.0,50
+qwen3.5_9b,2024,top-50 attention accounts: number ordinary,4.0,50
+qwen3.5_9b,2024,top-50 attention accounts: number institutional,0.0,50
+qwen3.8,2020,top-50 attention accounts: number political,11.0,50
+qwen3.8,2020,top-50 attention accounts: number media,15.0,50
+qwen3.8,2020,top-50 attention accounts: number movement/influencer,22.0,50
+qwen3.8,2020,top-50 attention accounts: number ordinary,1.0,50
+qwen3.8,2020,top-50 attention accounts: number institutional,1.0,50
+qwen3.8,2024,top-50 attention accounts: number political,4.0,50
+qwen3.8,2024,top-50 attention accounts: number media,6.0,50
+qwen3.8,2024,top-50 attention accounts: number movement/influencer,34.0,50
+qwen3.8,2024,top-50 attention accounts: number ordinary,6.0,50
+qwen3.8,2024,top-50 attention accounts: number institutional,0.0,50
+majority_trio,2020,top-50 attention accounts: number political,11.0,47
+majority_trio,2020,top-50 attention accounts: number media,16.0,47
+majority_trio,2020,top-50 attention accounts: number movement/influencer,17.0,47
+majority_trio,2020,top-50 attention accounts: number ordinary,2.0,47
+majority_trio,2020,top-50 attention accounts: number institutional,1.0,47
+majority_trio,2024,top-50 attention accounts: number political,4.0,50
+majority_trio,2024,top-50 attention accounts: number media,7.0,50
+majority_trio,2024,top-50 attention accounts: number movement/influencer,35.0,50
+majority_trio,2024,top-50 attention accounts: number ordinary,4.0,50
+majority_trio,2024,top-50 attention accounts: number institutional,0.0,50

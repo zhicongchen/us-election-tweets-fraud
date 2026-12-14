@@ -1,0 +1,88 @@
+[qwen3.5:9b] posts: 5 already coded, 828 to code
+[qwen3.5:9b] posts: 25/828 coded, 1.0s per item, about 13 min left
+[qwen3.5:9b] posts: 50/828 coded, 0.9s per item, about 11 min left
+[qwen3.5:9b] posts: 75/828 coded, 0.8s per item, about 10 min left
+[qwen3.5:9b] posts: 100/828 coded, 0.8s per item, about 10 min left
+[qwen3.5:9b] posts: 125/828 coded, 0.8s per item, about 9 min left
+[qwen3.5:9b] posts: 150/828 coded, 0.8s per item, about 9 min left
+[qwen3.5:9b] posts: 175/828 coded, 0.8s per item, about 8 min left
+[qwen3.5:9b] posts: 200/828 coded, 0.8s per item, about 8 min left
+[qwen3.5:9b] posts: 225/828 coded, 0.8s per item, about 8 min left
+[qwen3.5:9b] posts: 250/828 coded, 0.8s per item, about 7 min left
+[qwen3.5:9b] posts: 275/828 coded, 0.8s per item, about 7 min left
+[qwen3.5:9b] posts: 300/828 coded, 0.8s per item, about 7 min left
+[qwen3.5:9b] posts: 325/828 coded, 0.8s per item, about 6 min left
+[qwen3.5:9b] posts: 350/828 coded, 0.8s per item, about 6 min left
+[qwen3.5:9b] posts: 375/828 coded, 0.8s per item, about 6 min left
+[qwen3.5:9b] posts: 400/828 coded, 0.8s per item, about 5 min left
+[qwen3.5:9b] posts: 425/828 coded, 0.8s per item, about 5 min left
+[qwen3.5:9b] posts: 450/828 coded, 0.8s per item, about 5 min left
+[qwen3.5:9b] posts: 475/828 coded, 0.8s per item, about 4 min left
+[qwen3.5:9b] posts: 500/828 coded, 0.8s per item, about 4 min left
+[qwen3.5:9b] posts: 525/828 coded, 0.8s per item, about 4 min left
+[qwen3.5:9b] posts: 550/828 coded, 0.8s per item, about 4 min left
+[qwen3.5:9b] posts: 575/828 coded, 0.8s per item, about 3 min left
+[qwen3.5:9b] posts: 600/828 coded, 0.8s per item, about 3 min left
+[qwen3.5:9b] posts: 625/828 coded, 0.8s per item, about 3 min left
+[qwen3.5:9b] posts: 650/828 coded, 0.8s per item, about 2 min left
+[qwen3.5:9b] posts: 675/828 coded, 0.8s per item, about 2 min left
+[qwen3.5:9b] posts: 700/828 coded, 0.8s per item, about 2 min left
+[qwen3.5:9b] posts: 725/828 coded, 0.8s per item, about 1 min left
+[qwen3.5:9b] posts: 750/828 coded, 0.8s per item, about 1 min left
+[qwen3.5:9b] posts: 775/828 coded, 0.8s per item, about 1 min left
+[qwen3.5:9b] posts: 800/828 coded, 0.8s per item, about 0 min left
+[qwen3.5:9b] posts: 825/828 coded, 0.8s per item, about 0 min left
+[qwen3.5:9b] posts: finished 828 items in 10.5 min
+[qwen3.5:9b] accounts: 0 already coded, 198 to code
+[qwen3.5:9b] accounts: 25/198 coded, 0.5s per item, about 2 min left
+[qwen3.5:9b] accounts: 50/198 coded, 0.5s per item, about 1 min left
+[qwen3.5:9b] accounts: 75/198 coded, 0.5s per item, about 1 min left
+[qwen3.5:9b] accounts: 100/198 coded, 0.5s per item, about 1 min left
+[qwen3.5:9b] accounts: 125/198 coded, 0.5s per item, about 1 min left
+[qwen3.5:9b] accounts: 150/198 coded, 0.6s per item, about 0 min left
+[qwen3.5:9b] accounts: 175/198 coded, 0.6s per item, about 0 min left
+[qwen3.5:9b] accounts: finished 198 items in 1.9 min
+[glm-4.7-flash:latest] posts: 5 already coded, 828 to code
+[glm-4.7-flash:latest] posts: 25/828 coded, 0.8s per item, about 11 min left
+[glm-4.7-flash:latest] posts: 50/828 coded, 0.7s per item, about 9 min left
+[glm-4.7-flash:latest] posts: 75/828 coded, 0.6s per item, about 8 min left
+[glm-4.7-flash:latest] posts: 100/828 coded, 0.6s per item, about 7 min left
+[glm-4.7-flash:latest] posts: 125/828 coded, 0.6s per item, about 7 min left
+[glm-4.7-flash:latest] posts: 150/828 coded, 0.6s per item, about 6 min left
+[glm-4.7-flash:latest] posts: 175/828 coded, 0.5s per item, about 6 min left
+[glm-4.7-flash:latest] posts: 200/828 coded, 0.5s per item, about 6 min left
+[glm-4.7-flash:latest] posts: 225/828 coded, 0.5s per item, about 5 min left
+[glm-4.7-flash:latest] posts: 250/828 coded, 0.5s per item, about 5 min left
+[glm-4.7-flash:latest] posts: 275/828 coded, 0.5s per item, about 5 min left
+[glm-4.7-flash:latest] posts: 300/828 coded, 0.5s per item, about 5 min left
+[glm-4.7-flash:latest] posts: 325/828 coded, 0.5s per item, about 4 min left
+[glm-4.7-flash:latest] posts: 350/828 coded, 0.5s per item, about 4 min left
+[glm-4.7-flash:latest] posts: 375/828 coded, 0.5s per item, about 4 min left
+[glm-4.7-flash:latest] posts: 400/828 coded, 0.5s per item, about 4 min left
+[glm-4.7-flash:latest] posts: 425/828 coded, 0.5s per item, about 4 min left
+[glm-4.7-flash:latest] posts: 450/828 coded, 0.5s per item, about 3 min left
+[glm-4.7-flash:latest] posts: 475/828 coded, 0.5s per item, about 3 min left
+[glm-4.7-flash:latest] posts: 500/828 coded, 0.5s per item, about 3 min left
+[glm-4.7-flash:latest] posts: 525/828 coded, 0.5s per item, about 3 min left
+[glm-4.7-flash:latest] posts: 550/828 coded, 0.5s per item, about 2 min left
+[glm-4.7-flash:latest] posts: 575/828 coded, 0.5s per item, about 2 min left
+[glm-4.7-flash:latest] posts: 600/828 coded, 0.5s per item, about 2 min left
+[glm-4.7-flash:latest] posts: 625/828 coded, 0.5s per item, about 2 min left
+[glm-4.7-flash:latest] posts: 650/828 coded, 0.5s per item, about 2 min left
+[glm-4.7-flash:latest] posts: 675/828 coded, 0.5s per item, about 1 min left
+[glm-4.7-flash:latest] posts: 700/828 coded, 0.5s per item, about 1 min left
+[glm-4.7-flash:latest] posts: 725/828 coded, 0.5s per item, about 1 min left
+[glm-4.7-flash:latest] posts: 750/828 coded, 0.5s per item, about 1 min left
+[glm-4.7-flash:latest] posts: 775/828 coded, 0.5s per item, about 0 min left
+[glm-4.7-flash:latest] posts: 800/828 coded, 0.5s per item, about 0 min left
+[glm-4.7-flash:latest] posts: 825/828 coded, 0.5s per item, about 0 min left
+[glm-4.7-flash:latest] posts: finished 828 items in 7.2 min
+[glm-4.7-flash:latest] accounts: 0 already coded, 198 to code
+[glm-4.7-flash:latest] accounts: 25/198 coded, 0.4s per item, about 1 min left
+[glm-4.7-flash:latest] accounts: 50/198 coded, 0.4s per item, about 1 min left
+[glm-4.7-flash:latest] accounts: 75/198 coded, 0.4s per item, about 1 min left
+[glm-4.7-flash:latest] accounts: 100/198 coded, 0.4s per item, about 1 min left
+[glm-4.7-flash:latest] accounts: 125/198 coded, 0.4s per item, about 0 min left
+[glm-4.7-flash:latest] accounts: 150/198 coded, 0.4s per item, about 0 min left
+[glm-4.7-flash:latest] accounts: 175/198 coded, 0.4s per item, about 0 min left
+[glm-4.7-flash:latest] accounts: finished 198 items in 1.2 min

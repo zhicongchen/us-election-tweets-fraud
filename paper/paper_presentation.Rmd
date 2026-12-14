@@ -1,0 +1,370 @@
+---
+title: "Manufacturing Distrust"
+subtitle: "A Cross-Cycle Analysis of Electoral-Fraud Narratives on Twitter/X"
+author: ""
+date: "`r format(Sys.Date(), '%B %d, %Y')`"
+output:
+  beamer_presentation:
+    theme: "Singapore"
+    slide_level: 2
+    keep_tex: false
+fontsize: 10pt
+classoption:
+  - aspectratio=169
+header-includes:
+  - \usepackage[english]{babel}
+  - \usepackage{graphicx}
+  - \usepackage{booktabs}
+  - \usepackage{url}
+  - \setbeamertemplate{navigation symbols}{}
+  - \setbeamertemplate{footline}[frame number]
+  - \setbeamertemplate{items}[circle]
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(
+  echo = FALSE,
+  message = FALSE,
+  warning = FALSE,
+  fig.align = "center",
+  out.width = "\\linewidth"
+)
+fig_dir <- "figures"
+```
+
+## Why Electoral-Fraud Narratives Matter
+
+:::: {.columns}
+::: {.column width="48%"}
+### The empirical paradox
+
+- Documented systematic fraud in established democracies is rare.
+- Yet fraud beliefs can remain widespread, durable, and politically consequential.
+- Election legitimacy depends on public confidence as well as procedural quality.
+:::
+::: {.column width="48%"}
+### The democratic consequence
+
+- Allegations weaken confidence in election administration.
+- Repetition can normalize suspicion across electoral cycles.
+- Distrust is easier to create than institutional trust is to repair.
+:::
+::::
+
+\vspace{0.2cm}
+
+\begin{block}{Motivating problem}
+How can fraud discourse remain politically prominent even when it is not numerically central to election conversation?
+\end{block}
+
+\footnotesize Norris (2014); Slovic (1993); Eggers, Garro, and Grimmer (2021).
+
+## Election Fraud and Conspiracy: Related but Distinct
+
+:::: {.columns}
+::: {.column width="31%"}
+### Organizational mechanism
+
+Consequential fraud would require covert coordination across actors and institutions---but larger conspiracies also leave more opportunities for detection.
+:::
+::: {.column width="31%"}
+### Interpretive narrative
+
+Fraud allegations can turn complex, opaque procedures or unwanted outcomes into stories of intentional hidden coordination.
+:::
+::: {.column width="31%"}
+### Political strategy
+
+Actors can deploy conspiracy claims to explain defeat, mobilize supporters, contest results, or delegitimize electoral institutions.
+:::
+::::
+
+\vspace{0.2cm}
+
+\begin{alertblock}{Trust feedback}
+Institutional distrust $\rightarrow$ receptivity to fraud conspiracies $\rightarrow$ declining electoral legitimacy $\rightarrow$ deeper distrust
+\end{alertblock}
+
+\footnotesize \textbf{Analytical implication:} public fraud discourse captures allegations and interpretations; it is not evidence that coordinated electoral fraud occurred.
+
+## Research Gap and Contribution
+
+Most existing research explains fraud beliefs or examines discourse within a single election.
+
+\vspace{0.2cm}
+
+This study instead compares two consecutive U.S. presidential cycles under a common measurement framework:
+
+1. **Separate** explicit fraud allegations from broader election-integrity discussion.
+2. **Benchmark** fraud discourse against all election-related posts.
+3. **Compare** prevalence and engagement-based salience across 2020 and 2024.
+4. **Trace** continuity in claim families, hashtags, and highly active accounts.
+
+\begin{block}{Cross-cycle contribution}
+The analysis identifies what persists in the narrative ecology even when election outcomes, platform conditions, and prominent accounts change.
+\end{block}
+
+## Conceptual Argument: Weaponized Trust Destruction
+
+:::: {.columns align=center}
+::: {.column width="30%"}
+### Elite cues
+
+Explicit allegations provide a politically useful interpretation of unfavorable outcomes.
+:::
+::: {.column width="30%"}
+### Amplification
+
+Engagement can make a minority discourse appear more socially prominent than its volume suggests.
+:::
+::: {.column width="30%"}
+### Persistence
+
+Recurring narratives can carry distrust into later cycles without stable platform leadership.
+:::
+::::
+
+\vspace{0.3cm}
+
+\begin{block}{Core mechanism}
+Fraud rhetoric exploits motivated reasoning and asymmetric institutional trust: negative claims can produce larger, more durable effects than corrective information.
+\end{block}
+
+\footnotesize Lodge and Taber (2013); Lyons (2022); Wenke et al. (2023).
+
+## Research Questions and Expectations
+
+1. **Prevalence:** How much of election discourse consists of explicit fraud claims in each cycle?
+2. **Salience:** Does fraud discourse capture more engagement than its share of tweet volume would predict?
+3. **Concentration:** Which claim families capture fraud-related attention?
+4. **Persistence:** What recurs across cycles---claim families, hashtags, or highly active accounts?
+
+\vspace{0.2cm}
+
+:::: {.columns}
+::: {.column width="48%"}
+### Expected continuity
+
+Narrative families and recognizable slogans should persist across election cycles.
+:::
+::: {.column width="48%"}
+### Expected adaptation
+
+Their relative prominence and leading disseminators may change with political and platform conditions.
+:::
+::::
+
+## Data and Comparative Window
+
+:::: {.columns}
+::: {.column width="48%"}
+### 2020 Twitter archive
+
+- Chen, Deb, and Ferrara dataset
+- Archive coverage: December 2019--February 2021
+- Analysis window: **October 4, 2020--January 2, 2021**
+- Election-centered coverage: **T-30 through T+60**
+:::
+::: {.column width="48%"}
+### 2024 Twitter/X archive
+
+- USC X-24 dataset
+- Archive coverage: May 1--November 30, 2024
+- Analysis window: **October 6--November 30, 2024**
+- Election-centered coverage: **T-30 through available aftermath**
+:::
+::::
+
+\vspace{0.2cm}
+
+\begin{alertblock}{Coverage caveat}
+The 2024 archive ends before T+60. Comparisons therefore use aligned election anchors but unequal post-election endpoints.
+\end{alertblock}
+
+## Measuring Fraud-Themed Discourse
+
+:::: {.columns}
+::: {.column width="31%"}
+### Explicit fraud
+
+Strong allegation phrases such as:
+
+- *voter fraud*
+- *stolen election*
+- *rigged election*
+- *ballot stuffing*
+- *stop the steal*
+:::
+::: {.column width="31%"}
+### Broader integrity
+
+Election-anchored procedural terms such as:
+
+- *election integrity*
+- *election audit*
+- *mail-in ballot*
+- *vote counting*
+- *poll watcher*
+:::
+::: {.column width="31%"}
+### Election baseline
+
+All posts containing election anchors or any fraud/integrity match; this is the denominator for prevalence and salience.
+:::
+::::
+
+\vspace{0.2cm}
+
+\footnotesize The deterministic phrase classifier measures the visibility of fraud-themed discourse. It does not establish endorsement, belief, or truth at the individual-post level.
+
+## Analytical Framework
+
+:::: {.columns}
+::: {.column width="48%"}
+### Scale and attention
+
+- **Prevalence:** fraud tweets / election tweets
+- **Salience:** fraud share of retweets or likes compared with fraud share of tweets
+:::
+::: {.column width="48%"}
+### Structure and continuity
+
+- **Concentration:** distribution of fraud retweets across seven claim families
+- **Persistence:** overlap in claim families, top hashtags, and top-decile active accounts
+:::
+::::
+
+\vspace{0.35cm}
+
+\begin{block}{Interpretive test}
+When fraud's engagement share exceeds its tweet share, the discourse is disproportionately salient relative to its prevalence.
+\end{block}
+
+The same normalization, filtering, and classification rules are applied separately to both archives before producing harmonized comparisons.
+
+## Finding 1: Fraud Was More Prevalent in 2020
+
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Cycle & Election tweets & Explicit-fraud tweets & Fraud share \\
+\midrule
+2020 & 31,170,245 & 2,847,203 & \textbf{9.13\%} \\
+2024 & 639,300 & 17,866 & \textbf{2.79\%} \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\vspace{0.25cm}
+
+:::: {.columns}
+::: {.column width="48%"}
+### 2020
+
+Explicit fraud was a substantial minority of election conversation.
+:::
+::: {.column width="48%"}
+### 2024
+
+Explicit fraud was less prevalent; broader integrity discourse accounted for 3.66% of election tweets.
+:::
+::::
+
+\begin{block}{First contrast}
+Fraud discourse was more volumetrically central in 2020 than in 2024.
+\end{block}
+
+## Finding 2: Salience Was Disproportionate in 2024
+
+\begin{center}
+\begin{minipage}[c][0.68\textheight][c]{0.96\textwidth}
+\centering
+\includegraphics[width=\linewidth,height=0.64\textheight,keepaspectratio]{figures/election_fraud_salience_weekly.png}
+\end{minipage}
+\end{center}
+
+\scriptsize \textbf{Contrast:} 2020---tweets 9.13\%, retweets 5.19\%, likes 7.91\%; 2024---tweets 2.79\%, retweets 5.56\%, likes 4.82\%.
+
+## Finding 3: Attention Concentrated Around Different Claims
+
+\begin{center}
+\begin{minipage}[c][0.68\textheight][c]{0.96\textwidth}
+\centering
+\includegraphics[width=\linewidth,height=0.64\textheight,keepaspectratio]{figures/election_fraud_claim_family.png}
+\end{minipage}
+\end{center}
+
+\scriptsize \textbf{Contrast:} \texttt{voter\_fraud} captured 82.97\% of fraud retweets in 2020; \texttt{ballot\_stuffing} captured 77.07\% in 2024.
+
+## Finding 4: Narratives Persisted; Leaders Did Not
+
+\begin{center}
+\begin{tabular}{@{}p{0.37\textwidth}p{0.18\textwidth}p{0.34\textwidth}@{}}
+\toprule
+Cross-cycle feature & Overlap & Interpretation \\
+\midrule
+Coded claim families & \textbf{100\%} & All seven families appeared in both cycles \\
+Top fraud hashtags & \textbf{33\%} & 66 of 200 leading 2020 hashtags recurred \\
+Top-decile active accounts & \textbf{0\%} & No continuity among the most active accounts \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\vspace{0.35cm}
+
+\begin{block}{Persistence without stable leadership}
+The vocabulary and narrative repertoire remained available across cycles even though the most active accounts turned over completely.
+\end{block}
+
+This is consistent with an adaptable communication ecology rather than a fixed group of platform leaders.
+
+## The Seven Explicit-Fraud Claim Families
+
+:::: {.columns}
+::: {.column width="48%"}
+### Specific allegation families
+
+- **`voter_fraud`**: *voter fraud*, *vote fraud*
+- **`ballot_stuffing`**: *ballot stuffing*, *fake ballot*
+- **`illegal_ballots`**: *illegal ballot*
+- **`rigged_election`**: *rigged election*
+:::
+::: {.column width="48%"}
+### Outcome and movement narratives
+
+- **`stolen_election`**: *stolen election*, *election stolen*
+- **`stop_the_steal`**: *stop the steal*
+- **`other_explicit_fraud`**: explicit fraud language not assigned to one of the six specific families
+:::
+::::
+
+\vspace{0.3cm}
+
+\begin{block}{Cross-cycle continuity}
+All seven coded families appeared in both the 2020 and 2024 election windows, although their relative prominence changed substantially.
+\end{block}
+
+## Conclusions, Limitations, and Discussion
+
+:::: {.columns}
+::: {.column width="48%"}
+### Main conclusions
+
+- Fraud discourse was more prevalent in 2020.
+- Only in 2024 did its engagement clearly exceed its volume share.
+- Attention concentrated around different dominant claims.
+- Narratives persisted despite account-level turnover.
+:::
+::: {.column width="48%"}
+### Boundaries of the evidence
+
+- Phrase matching misses implicit claims and may capture rebuttals.
+- Engagement is not persuasion or off-platform reach.
+- Twitter in 2020 and X in 2024 are related but different environments.
+- The design is descriptive, not a causal estimate of platform change.
+:::
+::::
+
+\begin{block}{Questions for discussion}
+How should cross-platform exposure be incorporated, and what evidence would distinguish narrative persistence from cumulative trust erosion?
+\end{block}

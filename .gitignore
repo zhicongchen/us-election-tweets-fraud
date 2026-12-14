@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Large data files stay local, never in git: post-level extracts (~740 MB),
+# the fraud-account table, and the analyzed post-ID lists (local/)
+/local/*
+
+# LaTeX build files
+paper/**/*.aux
+paper/**/*.bbl
+paper/**/*.blg
+paper/**/*.log
+paper/**/*.out
+paper/**/*.fls
+paper/**/*.fdb_latexmk
+paper/**/*.synctex.gz

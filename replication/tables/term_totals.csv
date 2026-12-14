@@ -1,0 +1,82 @@
+cycle,bucket,term,posts
+2020,strong,voter fraud,628350
+2020,strong,election fraud,237692
+2020,strong,stop the steal,64773
+2020,strong,rigged election,40119
+2020,strong,fake ballot,22283
+2020,strong,stolen election,16932
+2020,strong,vote fraud,15422
+2020,strong,illegal ballot,13141
+2020,strong,voter fraud organization,10706
+2020,strong,ballot stuffing,5331
+2020,strong,election stolen,3368
+2020,strong,2020electionfraud,284
+2020,broad,mail-in ballot,257404
+2020,broad,absentee ballot,85322
+2020,broad,poll watcher,29728
+2020,broad,election interference,24642
+2020,broad,election integrity,22973
+2020,broad,ballot harvesting,21625
+2020,broad,mail ballot,20059
+2020,broad,drop box,16965
+2020,broad,vote counting,13912
+2020,broad,election security,12507
+2020,broad,counting ballots,7828
+2020,broad,voter roll,6369
+2020,broad,forensic audit,4692
+2020,broad,signature matching,1849
+2020,broad,election audit,1566
+2020,broad,ballot curing,851
+2020,broad,undated ballot,12
+2020,broad,misdated ballot,1
+2020,metadata,stopthesteal,163459
+2020,metadata,voterfraud,59693
+2020,metadata,electionfraud,39204
+2020,metadata,audit,34241
+2020,metadata,integrity,25505
+2020,metadata,drop-box,10389
+2020,metadata,election-security,6202
+2020,metadata,ballot-dispute,4965
+2020,metadata,signature-matching,776
+2020,counter,big lie,5913
+2020,counter,biglie,1809
+2024,strong,election fraud,4281
+2024,strong,voter fraud,3029
+2024,strong,stolen election,1325
+2024,strong,illegal ballot,1227
+2024,strong,stop the steal,912
+2024,strong,fake ballot,663
+2024,strong,rigged election,531
+2024,strong,voter fraud organization,241
+2024,strong,vote fraud,163
+2024,strong,election stolen,157
+2024,strong,ballot stuffing,136
+2024,strong,2020electionfraud,31
+2024,broad,election interference,5164
+2024,broad,mail-in ballot,2802
+2024,broad,election integrity,1937
+2024,broad,voter roll,1266
+2024,broad,counting ballots,717
+2024,broad,poll watcher,630
+2024,broad,vote counting,442
+2024,broad,ballot harvesting,403
+2024,broad,forensic audit,396
+2024,broad,absentee ballot,394
+2024,broad,drop box,263
+2024,broad,election security,237
+2024,broad,mail ballot,169
+2024,broad,election audit,77
+2024,broad,undated ballot,62
+2024,broad,ballot curing,58
+2024,broad,misdated ballot,9
+2024,broad,signature matching,3
+2024,metadata,audit,633
+2024,metadata,integrity,607
+2024,metadata,stopthesteal,509
+2024,metadata,electionfraud,399
+2024,metadata,voterfraud,204
+2024,metadata,election-security,31
+2024,metadata,ballot-dispute,19
+2024,metadata,drop-box,8
+2024,counter,big lie,903
+2024,counter,biglie,86
