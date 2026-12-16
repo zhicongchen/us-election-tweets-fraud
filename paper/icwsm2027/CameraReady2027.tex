@@ -1,9 +1,8 @@
-%File: anonymous-submission-latex-2026.tex
 \documentclass[letterpaper]{article} % DO NOT CHANGE THIS
-\usepackage[submission]{aaai2026}  % DO NOT CHANGE THIS
-\usepackage{times}  % DO NOT CHANGE THIS
-\usepackage{helvet}  % DO NOT CHANGE THIS
-\usepackage{courier}  % DO NOT CHANGE THIS
+\usepackage{aaai2027}  % DO NOT CHANGE THIS
+% The serif, sans-serif, and monospaced fonts are loaded automatically by
+% aaai2027.sty (newtxtext, helvet, courier). DO NOT add \usepackage{times},
+% \usepackage{helvet}, \usepackage{courier}, or any other font package.
 \usepackage[hyphens]{url}  % DO NOT CHANGE THIS
 \usepackage{graphicx} % DO NOT CHANGE THIS
 \urlstyle{rm} % DO NOT CHANGE THIS
@@ -11,15 +10,13 @@
 \usepackage{natbib}  % DO NOT CHANGE THIS AND DO NOT ADD ANY OPTIONS TO IT
 \usepackage{caption} % DO NOT CHANGE THIS AND DO NOT ADD ANY OPTIONS TO IT
 \frenchspacing  % DO NOT CHANGE THIS
-\setlength{\pdfpagewidth}{8.5in} % DO NOT CHANGE THIS
-\setlength{\pdfpageheight}{11in} % DO NOT CHANGE THIS
 %
 % These are recommended to typeset algorithms but not required. See the subsubsection on algorithms. Remove them if you don't have algorithms in your paper.
 \usepackage{algorithm}
 \usepackage{algorithmic}
 
 %
-% These are are recommended to typeset listings but not required. See the subsubsection on listing. Remove this block if you don't have listings in your paper.
+% These are recommended to typeset listings but not required. See the subsubsection on listing. Remove this block if you don't have listings in your paper.
 \usepackage{newfloat}
 \usepackage{listings}
 \DeclareCaptionStyle{ruled}{labelfont=normalfont,labelsep=colon,strut=off} % DO NOT CHANGE THIS
@@ -31,31 +28,33 @@
 \floatstyle{ruled}
 \newfloat{listing}{tb}{lst}{}
 \floatname{listing}{Listing}
+
+%
+% Recommended for better-looking tables
+\usepackage{booktabs}
+
 %
 % Keep the \pdfinfo as shown here. There's no need
 % for you to add the /Title and /Author tags.
 \pdfinfo{
-/TemplateVersion (2026.1)
+/TemplateVersion (2027.2)
 }
 
 % DISALLOWED PACKAGES
 % \usepackage{authblk} -- This package is specifically forbidden
 % \usepackage{balance} -- This package is specifically forbidden
-% \usepackage{color (if used in text)
 % \usepackage{CJK} -- This package is specifically forbidden
 % \usepackage{float} -- This package is specifically forbidden
 % \usepackage{flushend} -- This package is specifically forbidden
-% \usepackage{fontenc} -- This package is specifically forbidden
 % \usepackage{fullpage} -- This package is specifically forbidden
 % \usepackage{geometry} -- This package is specifically forbidden
-% \usepackage{grffile} -- This package is specifically forbidden
 % \usepackage{hyperref} -- This package is specifically forbidden
 % \usepackage{navigator} -- This package is specifically forbidden
 % (or any other package that embeds links such as navigator or hyperref)
-% \indentfirst} -- This package is specifically forbidden
-% \layout} -- This package is specifically forbidden
-% \multicol} -- This package is specifically forbidden
-% \nameref} -- This package is specifically forbidden
+% \usepackage{indentfirst} -- This package is specifically forbidden
+% \usepackage{layout} -- This package is specifically forbidden
+% \usepackage{multicol} -- This package is specifically forbidden
+% \usepackage{nameref} -- This package is specifically forbidden
 % \usepackage{savetrees} -- This package is specifically forbidden
 % \usepackage{setspace} -- This package is specifically forbidden
 % \usepackage{stfloats} -- This package is specifically forbidden
@@ -72,7 +71,7 @@
 % \clearpage -- No page breaks of any kind may be used for the final version of your paper
 % \columnsep -- This command may not be used
 % \newpage -- No page breaks of any kind may be used for the final version of your paper
-% \pagebreak -- No page breaks of any kind may be used for the final version of your paperr
+% \pagebreak -- No page breaks of any kind may be used for the final version of your paper
 % \pagestyle -- This command may not be used
 % \tiny -- This is not an acceptable font size.
 % \vspace{- -- No negative value may be used in proximity of a caption, figure, table, section, subsection, subsubsection, or reference
@@ -80,7 +79,7 @@
 
 \setcounter{secnumdepth}{0} %May be changed to 1 or 2 if section numbers are desired.
 
-% The file aaai2026.sty is the style file for AAAI Press
+% The file aaai2027.sty is the style file for AAAI Press
 % proceedings, working notes, and technical reports.
 %
 
@@ -91,18 +90,18 @@
 % nouns, adverbs, adjectives should be capitalized, including both words in hyphenated terms, while
 % articles, conjunctions, and prepositions are lower case unless they
 % directly follow a colon or long dash
-\title{AAAI Press Anonymous Submission\\Instructions for Authors Using \LaTeX{}}
+\title{AAAI Press Formatting Instructions \\for Authors Using \LaTeX{} --- A Guide}
 \author{
     %Authors
     % All authors must be in the same font size and format.
     Written by AAAI Press Staff\textsuperscript{\rm 1}\thanks{With help from the AAAI Publications Committee.}\\
-    AAAI Style Contributions by Pater Patel Schneider,
+    AAAI Style Contributions by Peter Patel Schneider,
     Sunil Issar,\\
     J. Scott Penberthy,
     George Ferguson,
     Hans Guesgen,
-    Francisco Cruz\equalcontrib,
-    Marc Pujol-Gonzalez\equalcontrib
+    Francisco Cruz\equalcontrib\corresponding,
+    Marc Pujol-Gonzalez\equalcontrib\corresponding
 }
 \affiliations{
     %Afiliations
@@ -113,7 +112,7 @@
 
     % Sunil Issar\textsuperscript{\rm 2},
     % J. Scott Penberthy\textsuperscript{\rm 3},
-    % George Ferguson\textsuperscript{\rm 4},
+    % George Ferguson\textsuperscript{\rm 4}\corresponding,
     % Hans Guesgen\textsuperscript{\rm 5}
     % Note that the comma should be placed after the superscript
 
@@ -143,9 +142,9 @@
 \title{My Publication Title --- Multiple Authors}
 \author {
     % Authors
-    First Author Name\textsuperscript{\rm 1},
-    Second Author Name\textsuperscript{\rm 2},
-    Third Author Name\textsuperscript{\rm 1}
+    First Author Name\textsuperscript{\rm 1,\rm 2}\equalcontrib,
+    Second Author Name\textsuperscript{\rm 2}\equalcontrib,
+    Third Author Name\textsuperscript{\rm 1}\corresponding
 }
 \affiliations {
     % Affiliations
@@ -155,11 +154,6 @@
 }
 \fi
 
-
-% REMOVE THIS: bibentry
-% This is only needed to show inline citations in the guidelines document. You should not need it and can safely delete it.
-\usepackage{bibentry}
-% END REMOVE bibentry
 
 \begin{document}
 
@@ -171,38 +165,13 @@ AAAI creates proceedings, working notes, and technical reports directly from ele
 
 % Uncomment the following to link to your code, datasets, an extended version or similar.
 % You must keep this block between (not within) the abstract and the main body of the paper.
-% \begin{links}
-%     \link{Code}{https://aaai.org/example/code}
-%     \link{Datasets}{https://aaai.org/example/datasets}
-%     \link{Extended version}{https://aaai.org/example/extended-version}
-% \end{links}
+\begin{links}
+    \link{Code}{https://aaai.org/example/code}
+    \link{Datasets}{https://aaai.org/example/datasets}
+    \link{Extended version}{https://aaai.org/example/extended-version}
+\end{links}
 
-\section{Preparing an Anonymous Submission}
-
-This document details the formatting requirements for anonymous submissions. The requirements are the same as for camera ready papers but with a few notable differences:
-
-\begin{itemize}
-    \item Anonymous submissions must not include the author names and affiliations. Write ``Anonymous Submission'' as the ``sole author'' and leave the affiliations empty.
-    \item The PDF document's metadata should be cleared with a metadata-cleaning tool before submitting it. This is to prevent leaked information from revealing your identity.
-    \item References must be anonymized whenever the reader can infer that they are to the authors' previous work.
-    \item AAAI's copyright notice should not be included as a footer in the first page.
-    \item Only the PDF version is required at this stage. No source versions will be requested, nor any copyright transfer form.
-\end{itemize}
-
-You can remove the copyright notice and ensure that your names aren't shown by including \texttt{submission} option when loading the \texttt{aaai2026} package:
-
-\begin{quote}\begin{scriptsize}\begin{verbatim}
-\documentclass[letterpaper]{article}
-\usepackage[submission]{aaai2026}
-\end{verbatim}\end{scriptsize}\end{quote}
-
-The remainder of this document are the original camera-
-ready instructions. Any contradiction of the above points
-ought to be ignored while preparing anonymous submis-
-sions.
-
-\section{Camera-Ready Guidelines}
-
+\section{Introduction}
 Congratulations on having a paper selected for inclusion in an AAAI Press proceedings or technical report! This document details the requirements necessary to get your accepted paper published using PDF\LaTeX{}. If you are using Microsoft Word, instructions are provided in a different document. AAAI Press does not support any other formatting software.
 
 The instructions herein are provided as a general guide for experienced \LaTeX{} users. If you do not know how to use \LaTeX{}, please obtain assistance locally. AAAI cannot provide you with support and the accompanying style files are \textbf{not} guaranteed to work. If the results you obtain are not in accordance with the specifications you received, you must correct your source file to achieve the correct result.
@@ -210,7 +179,7 @@ The instructions herein are provided as a general guide for experienced \LaTeX{}
 These instructions are generic. Consequently, they do not include specific dates, page charges, and so forth. Please consult your specific written conference instructions for details regarding your submission. Please review the entire document for specific instructions that might apply to your particular situation. All authors must comply with the following:
 
 \begin{itemize}
-\item You must use the 2026 AAAI Press \LaTeX{} style file and the aaai2026.bst bibliography style files, which are located in the 2026 AAAI Author Kit (aaai2026.sty, aaai2026.bst).
+\item You must use the 2027 AAAI Press \LaTeX{} style file and the aaai2027.bst bibliography style files, which are located in the 2027 AAAI Author Kit (aaai2027.sty, aaai2027.bst).
 \item You must complete, sign, and return by the deadline the AAAI copyright form (unless directed by AAAI Press to use the AAAI Distribution License instead).
 \item You must read and format your paper source and PDF according to the formatting instructions for authors.
 \item You must submit your electronic files and abstract using our electronic submission form \textbf{on time.}
@@ -222,7 +191,7 @@ These instructions are generic. Consequently, they do not include specific dates
 All papers submitted for publication by AAAI Press must be accompanied by a valid signed copyright form. They must also contain the AAAI copyright notice at the bottom of the first page of the paper. There are no exceptions to these requirements. If you fail to provide us with a signed copyright form or disable the copyright notice, we will be unable to publish your paper. There are \textbf{no exceptions} to this policy. You will find a PDF version of the AAAI copyright form in the AAAI AuthorKit. Please see the specific instructions for your conference for submission details.
 
 \section{Formatting Requirements in Brief}
-We need source and PDF files that can be used in a variety of ways and can be output on a variety of devices. The design and appearance of the paper is strictly governed by the aaai style file (aaai2026.sty).
+We need source and PDF files that can be used in a variety of ways and can be output on a variety of devices. The design and appearance of the paper is strictly governed by the aaai style file (aaai2027.sty).
 \textbf{You must not make any changes to the aaai style file, nor use any commands, packages, style files, or macros within your own paper that alter that design, including, but not limited to spacing, floats, margins, fonts, font size, and appearance.} AAAI imposes requirements on your source and PDF files that must be followed. Most of these requirements are based on our efforts to standardize conference manuscript properties and layout. All papers submitted to AAAI for publication will be recompiled for standardization purposes. Consequently, every paper submission must comply with the following requirements:
 
 \begin{itemize}
@@ -234,19 +203,18 @@ We need source and PDF files that can be used in a variety of ways and can be ou
 \item You may not alter the font sizes of text elements, footnotes, heading elements, captions, or title information (for references and mathematics, please see the limited exceptions provided herein).
 \item You may not alter the line spacing of text.
 \item Your title must follow Title Case capitalization rules (not sentence case).
-\item \LaTeX{} documents must use the Times or Nimbus font package (you may not use Computer Modern for the text of your paper).
-\item No \LaTeX{} 209 documents may be used or submitted.
-\item Your source must not require use of fonts for non-Roman alphabets within the text itself. If your paper includes symbols in other languages (such as, but not limited to, Arabic, Chinese, Hebrew, Japanese, Thai, Russian and other Cyrillic languages), you must restrict their use to bit-mapped figures. Fonts that require non-English language support (CID and Identity-H) must be converted to outlines or 300 dpi bitmap or removed from the document (even if they are in a graphics file embedded in the document).
+\item \LaTeX{} documents must use the Times-like serif text font provided automatically by the aaai2027 style file. You may not use Computer Modern or Palatino for the text of your paper, and you must not load \texttt{times} or any other text-font package in your preamble---the style file manages the text font automatically.
+\item Your source must not require use of fonts for non-Roman alphabets within the text itself. If your paper includes symbols in other languages (such as, but not limited to, Arabic, Chinese, Hebrew, Japanese, Thai, Russian and other Cyrillic languages), you must restrict their use to bit-mapped figures. Fonts that require non-English language support (CID and Identity-H) must be converted to outlines or removed from the document (even if they are in a graphics file embedded in the document).
 \item Two-column format in AAAI style is required for all papers.
 \item The paper size for final submission must be US letter without exception.
 \item The source file must exactly match the PDF.
-\item The document margins may not be exceeded (no overfull boxes).
+\item The document margins may not be exceeded (no content should overflow into the margins or gutter).
 \item The number of pages and the file size must be as specified for your event.
 \item No document may be password protected.
 \item Neither the PDFs nor the source may contain any embedded links or bookmarks (no hyperref or navigator packages).
 \item Your source and PDF must not have any page numbers, footers, or headers (no pagestyle commands).
-\item Your PDF must be compatible with Acrobat 5 or higher.
-\item Your \LaTeX{} source file (excluding references) must consist of a \textbf{single} file (use of the ``input" command is not allowed.
+\item Your PDF must conform to PDF version 1.5 or higher.
+\item Your \LaTeX{} sources archive must not contain unnecessary files (figures, extra .tex files, etc.).
 \item Your graphics must be sized appropriately outside of \LaTeX{} (do not use the ``clip" or ``trim'' command) .
 \end{itemize}
 
@@ -263,7 +231,7 @@ You must submit the following items to ensure that your paper is published:
 \item The \LaTeX{}-generated files (e.g. .aux,  .bbl file, PDF, etc.).
 \end{itemize}
 
-Your \LaTeX{} source will be reviewed and recompiled on our system (if it does not compile, your paper will be returned to you. \textbf{Do not submit your source in multiple text files.} Your single \LaTeX{} source file must include all your text, your bibliography (formatted using aaai2026.bst), and any custom macros.
+Your \LaTeX{} source will be reviewed and recompiled on our system (if it does not compile, your paper will be returned to you). \textbf{Do not submit your source in multiple text files.} Your single \LaTeX{} source file must include all your text, your bibliography (formatted using aaai2027.bst), and any custom macros.
 
 Your files should work without any supporting files (other than the program itself) on any computer with a standard \LaTeX{} distribution.
 
@@ -281,7 +249,7 @@ The latest version of the AAAI style file is available on AAAI's website. Downlo
 
 \subsection{Document Preamble}
 
-In the \LaTeX{} source for your paper, you \textbf{must} place the following lines as shown in the example in this subsection. This command set-up is for three authors. Add or subtract author and address lines as necessary, and uncomment the portions that apply to you. In most instances, this is all you need to do to format your paper in the Times font. The helvet package will cause Helvetica to be used for sans serif. These files are part of the PSNFSS2e package, which is freely available from many Internet sites (and is often part of a standard installation).
+In the \LaTeX{} source for your paper, you \textbf{must} place the following lines as shown in the example in this subsection. Add or subtract author and address lines as necessary, and uncomment the portions that apply to you. In most instances, this is all you need to do to format your paper correctly. The aaai2027 style file automatically loads all required text fonts (\texttt{newtxtext} for serif, \texttt{helvet} for sans-serif, \texttt{courier} for monospaced); do not add \textbackslash usepackage\{times\}, \textbackslash usepackage\{helvet\}, \textbackslash usepackage\{courier\}, or any other font package, as doing so will conflict with the style.
 
 Leave the setcounter for section number depth commented out and set at 0 unless you want to add section numbers to your paper. If you do add section numbers, you must uncomment this line and change the number to 1 (for section numbers), or 2 (for section and subsection numbers). The style file will not work properly with numbering of subsubsections, so do not use a number higher than 2.
 
@@ -290,25 +258,19 @@ Leave the setcounter for section number depth commented out and set at 0 unless 
 \begin{scriptsize}\begin{verbatim}
 \documentclass[letterpaper]{article}
 % DO NOT CHANGE THIS
-\usepackage[submission]{aaai2026} % DO NOT CHANGE THIS
-\usepackage{times} % DO NOT CHANGE THIS
-\usepackage{helvet} % DO NOT CHANGE THIS
-\usepackage{courier} % DO NOT CHANGE THIS
+\usepackage{aaai2027} % DO NOT CHANGE THIS
 \usepackage[hyphens]{url} % DO NOT CHANGE THIS
 \usepackage{graphicx} % DO NOT CHANGE THIS
 \urlstyle{rm} % DO NOT CHANGE THIS
 \def\UrlFont{\rm} % DO NOT CHANGE THIS
-\usepackage{graphicx}  % DO NOT CHANGE THIS
 \usepackage{natbib}  % DO NOT CHANGE THIS
 \usepackage{caption}  % DO NOT CHANGE THIS
 \frenchspacing % DO NOT CHANGE THIS
-\setlength{\pdfpagewidth}{8.5in} % DO NOT CHANGE THIS
-\setlength{\pdfpageheight}{11in} % DO NOT CHANGE THIS
 %
 % Keep the \pdfinfo as shown here. There's no need
 % for you to add the /Title and /Author tags.
 \pdfinfo{
-/TemplateVersion (2026.1)
+/TemplateVersion (2027.1)
 }
 \end{verbatim}\end{scriptsize}
 \end{quote}
@@ -334,7 +296,7 @@ After the preamble above, you should prepare your paper as follows:
   \link{Extended version}{https://aaai.org/example}
 \end{links}\end{verbatim}\end{scriptsize}
 \end{quote}
-\noindent Make sure that you do not de-anonymize yourself with these links.
+\noindent Make sure that you do not de-anonymize yourself with these links if you are preparing an anonymous submission.
 
 \noindent You should then continue with the body of your paper. Your paper must conclude with the references, which should be inserted as follows:
 \begin{quote}
@@ -346,70 +308,58 @@ After the preamble above, you should prepare your paper as follows:
 \end{verbatim}\end{scriptsize}
 \end{quote}
 
-\begin{quote}
-\begin{scriptsize}\begin{verbatim}
-\begin{document}\\
-\maketitle\\
-...\\
-\bibliography{Bibliography-File}\\
-\end{document}\\
-\end{verbatim}\end{scriptsize}
-\end{quote}
-
 \subsection{Commands and Packages That May Not Be Used}
 \begin{table*}[t]
 \centering
 
-\begin{tabular}{l|l|l|l}
-\textbackslash abovecaption &
-\textbackslash abovedisplay &
-\textbackslash addevensidemargin &
-\textbackslash addsidemargin \\
-\textbackslash addtolength &
-\textbackslash baselinestretch &
-\textbackslash belowcaption &
-\textbackslash belowdisplay \\
-\textbackslash break &
-\textbackslash clearpage &
-\textbackslash clip &
-\textbackslash columnsep \\
-\textbackslash float &
-\textbackslash input &
-\textbackslash input &
-\textbackslash linespread \\
-\textbackslash newpage &
-\textbackslash pagebreak &
-\textbackslash renewcommand &
-\textbackslash setlength \\
-\textbackslash text height &
-\textbackslash tiny &
-\textbackslash top margin &
-\textbackslash trim \\
-\textbackslash vskip\{- &
-\textbackslash vspace\{- \\
+\begin{tabular}{llll}
+  \toprule
+  \textbackslash abovecaption &
+  \textbackslash abovedisplay &
+  \textbackslash addevensidemargin &
+  \textbackslash addsidemargin \\
+  \textbackslash addtolength &
+  \textbackslash baselinestretch &
+  \textbackslash belowcaption &
+  \textbackslash belowdisplay \\
+  \textbackslash break &
+  \textbackslash clearpage &
+  \textbackslash clip &
+  \textbackslash columnsep \\
+  \textbackslash float &
+  \textbackslash linespread &
+  \textbackslash newpage &
+  \textbackslash pagebreak \\
+  \textbackslash setlength &
+  \textbackslash textheight &
+  \textbackslash tiny &
+  \textbackslash topmargin \\
+  \textbackslash trim &
+  \textbackslash vskip\{- &
+  \textbackslash vspace\{- \\
+  \bottomrule
 \end{tabular}
-%}
 \caption{Commands that must not be used}
 \label{table1}
 \end{table*}
 
 \begin{table}[t]
 \centering
-%\resizebox{.95\columnwidth}{!}{
-\begin{tabular}{l|l|l|l}
-    authblk & babel & cjk & dvips \\
+\begin{tabular}{llll}
+  \toprule
+    authblk & babel & balance & cjk \\
     epsf & epsfig & euler & float \\
     fullpage & geometry & graphics & hyperref \\
-    layout & linespread & lmodern & maltepaper \\
-    navigator & pdfcomment & pgfplots & psfig \\
-    pstricks & t1enc & titlesec & tocbind \\
-    ulem
+    layout & lmodern & navigator & pdfcomment \\
+    pgfplots & psfig & pstricks & t1enc \\
+    times & titlesec & tocbibind & ulem \\
+  \bottomrule
 \end{tabular}
 \caption{LaTeX style packages that must not be used.}
 \label{table2}
 \end{table}
 
-There are a number of packages, commands, scripts, and macros that are incompatable with aaai2026.sty. The common ones are listed in tables \ref{table1} and \ref{table2}. Generally, if a command, package, script, or macro alters floats, margins, fonts, sizing, linespacing, or the presentation of the references and citations, it is unacceptable. Note that negative vskip and vspace may not be used except in certain rare occurances, and may never be used around tables, figures, captions, sections, subsections, subsubsections, or references.
+There are a number of packages, commands, scripts, and macros that are incompatible with aaai2027.sty. The common ones are listed in tables \ref{table1} and \ref{table2}. Generally, if a command, package, script, or macro alters float spacings, margins, fonts, sizing, linespacing, or the presentation of the references and citations, it is unacceptable. Note that negative vskip and vspace may not be used except in certain rare occurrences, and may never be used around tables, figures, captions, sections, subsections, subsubsections, or references.
 
 
 \subsection{Page Breaks}
@@ -426,11 +376,11 @@ Papers must be formatted to print in two-column format on 8.5 x 11 inch US lette
 \end{itemize}
 
 
-The default paper size in most installations of \LaTeX{} is A4. However, because we require that your electronic paper be formatted in US letter size, the preamble we have provided includes commands that alter the default to US letter size. Please note that using any other package to alter page size (such as, but not limited to the Geometry package) will result in your final paper being returned to you for correction.
+The default paper size in most installations of \LaTeX{} is A4. However, because we require that your electronic paper be formatted in US letter size, the aaai2027.sty style file enforces US letter page size automatically. Please note that using any other package to alter page size (such as, but not limited to the Geometry package) will result in your final paper being returned to you for correction.
 
 
 \subsubsection{Column Width and Margins.}
-To ensure maximum readability, your paper must include two columns. Each column should be 3.3 inches wide (slightly more than 3.25 inches), with a .375 inch (.952 cm) gutter of white space between the two columns. The aaai2026.sty file will automatically create these columns for you.
+To ensure maximum readability, your paper must include two columns. Each column should be 3.3 inches wide (slightly more than 3.25 inches), with a .375 inch (.952 cm) gutter of white space between the two columns. The aaai2027.sty file will automatically create these columns for you.
 
 \subsection{Overlength Papers}
 If your paper is too long and you resort to formatting tricks to make it fit, it is quite likely that it will be returned to you. The best way to retain readability if the paper is overlength is to cut text, figures, or tables. There are a few acceptable ways to reduce paper size that don't affect readability. First, turn on \textbackslash frenchspacing, which will reduce the space after periods. Next, move all your figures and tables to the top of the page. Consider removing less important portions of a figure. If you use \textbackslash centering instead of \textbackslash begin\{center\} in your figure environment, you can also buy some space. For mathematical environments, you may reduce fontsize {\bf but not below 6.5 point}.
@@ -440,21 +390,15 @@ Commands that alter page layout are forbidden. These include \textbackslash colu
 
 
 \subsection{Type Font and Size}
-Your paper must be formatted in Times Roman or Nimbus. We will not accept papers formatted using Computer Modern or Palatino or some other font as the text or heading typeface. Sans serif, when used, should be Courier. Use Symbol or Lucida or Computer Modern for \textit{mathematics only. }
+Your paper must be formatted using the Times-like serif text font provided automatically by the aaai2027 style file (\texttt{newtxtext}). We will not accept papers formatted using Computer Modern or Palatino or some other text typeface. Do not load \texttt{times}, \texttt{helvet}, \texttt{courier}, or any other font package in your preamble; the style file loads all three automatically. Sans-serif text, when used, is Helvetica (\texttt{helvet}); monospaced text is Courier (\texttt{courier}). Use Symbol, Lucida, or Computer Modern for \textit{mathematics only.}
 
 Do not use type 3 fonts for any portion of your paper, including graphics. Type 3 bitmapped fonts are designed for fixed resolution printers. Most print at 300 dpi even if the printer resolution is 1200 dpi or higher. They also often cause high resolution imagesetter devices to crash. Consequently, AAAI will not accept electronic files containing obsolete type 3 fonts. Files containing those fonts (even in graphics) will be rejected. (Authors using blackboard symbols must avoid packages that use type 3 fonts.)
 
-Fortunately, there are effective workarounds that will prevent your file from embedding type 3 bitmapped fonts. The easiest workaround is to use the required times, helvet, and courier packages with \LaTeX{}2e. (Note that papers formatted in this way will still use Computer Modern for the mathematics. To make the math look good, you'll either have to use Symbol or Lucida, or you will need to install type 1 Computer Modern fonts --- for more on these fonts, see the section ``Obtaining Type 1 Computer Modern.")
+Fortunately, the aaai2027 style file --- which loads \texttt{newtxtext}, \texttt{helvet}, and \texttt{courier} --- embeds Type~1 outlines automatically under PDF\LaTeX{}. Computer Modern used for mathematics is also fine: current TeX Live and MiKTeX distributions include cm-super and Latin Modern Type~1 fonts by default, so no manual font installation is required.
 
-If you are unsure if your paper contains type 3 fonts, view the PDF in Acrobat Reader. The Properties/Fonts window will display the font name, font type, and encoding properties of all the fonts in the document. If you are unsure if your graphics contain type 3 fonts (and they are PostScript or encapsulated PostScript documents), create PDF versions of them, and consult the properties window in Acrobat Reader.
+If you are unsure whether your paper contains Type~3 fonts, open the PDF in a viewer such as Adobe Acrobat Reader and inspect the font list (File $>$ Properties $>$ Fonts). Each embedded font should be listed as ``Type~1,'' ``TrueType,'' or ``OpenType'' --- not ``Type~3.'' The same inspection applies to embedded figures: export them from your illustration tool as PDF or high-resolution PNG/JPEG rather than EPS or PostScript.
 
 The default size for your type must be ten-point with twelve-point leading (line spacing). Start all pages (except the first) directly under the top margin. (See the next section for instructions on formatting the title page.) Indent ten points when beginning a new paragraph, unless the paragraph begins directly below a heading or subheading.
-
-
-\subsubsection{Obtaining Type 1 Computer Modern for \LaTeX{}.}
-
-If you use Computer Modern for the mathematics in your paper (you cannot use it for the text) you may need to download type 1 Computer fonts. They are available without charge from the American Mathematical Society:
-http://www.ams.org/tex/type1-fonts.html.
 
 \subsubsection{Nonroman Fonts.}
 If your paper includes symbols in other languages (such as, but not limited to, Arabic, Chinese, Hebrew, Japanese, Thai, Russian and other Cyrillic languages), you must restrict their use to bit-mapped figures.
@@ -465,7 +409,7 @@ Your title must appear centered over both text columns in sixteen-point bold typ
 Author's names should appear below the title of the paper, centered in twelve-point type (with fifteen point leading), along with affiliation(s) and complete address(es) (including electronic mail address if available) in nine-point roman type (the twelve point leading). You should begin the two-column format when you come to the abstract.
 
 \subsubsection{Formatting Author Information.}
-Author information has to be set according to the following specification depending if you have one or more than one affiliation. You may not use a table nor may you employ the \textbackslash authorblk.sty package. For one or several authors from the same institution, please separate them with commas and write all affiliation directly below (one affiliation per line) using the macros \textbackslash author and \textbackslash affiliations:
+Author information has to be set according to the following specification depending if you have one or more than one affiliation. You may not use a table nor may you employ the \texttt{authorblk.sty} package. For one or several authors from the same institution, please separate them with commas and write all affiliation directly below (one affiliation per line) using the macros \textbackslash author and \textbackslash affiliations:
 
 \begin{quote}\begin{scriptsize}\begin{verbatim}
 \author{
@@ -479,15 +423,15 @@ Author information has to be set according to the following specification depend
 \end{verbatim}\end{scriptsize}\end{quote}
 
 
-\noindent For authors from different institutions, use \textbackslash textsuperscript \{\textbackslash rm x \} to match authors and affiliations. Notice that there should not be any spaces between the author name (or comma following it) and the superscript.
+\noindent For authors from multiple institutions, use \textbackslash textsuperscript \{\textbackslash rm x\} to link authors to their affiliations. Ensure there are no spaces between the author name and the superscript. The comma should be placed after the superscript.
 
 \begin{quote}\begin{scriptsize}\begin{verbatim}
 \author{
     AuthorOne\equalcontrib\textsuperscript{\rm 1,\rm 2},
     AuthorTwo\equalcontrib\textsuperscript{\rm 2},
     AuthorThree\textsuperscript{\rm 3},\\
-    AuthorFour\textsuperscript{\rm 4},
-    AuthorFive \textsuperscript{\rm 5}}
+    AuthorFour\textsuperscript{\rm 4},\\
+    AuthorFive\textsuperscript{\rm 5}
 }
 \affiliations {
     \textsuperscript{\rm 1}AffiliationOne,\\
@@ -504,10 +448,12 @@ Author information has to be set according to the following specification depend
 
 You can indicate that some authors contributed equally using the \textbackslash equalcontrib command. This will add a marker after the author names and a footnote on the first page.
 
+Similarly, you can mark author(s) as corresponding author(s) with the \textbackslash corresponding command within the \textbackslash author environment.
+
 Note that you may want to  break the author list for better visualization. You can achieve this using a simple line break (\textbackslash  \textbackslash).
 
 \subsection{\LaTeX{} Copyright Notice}
-The copyright notice automatically appears if you use aaai2026.sty. It has been hardcoded and may not be disabled.
+If you use aaai2027.sty in camera-ready mode the copyright notice is inserted automatically and may not be disabled. In submission mode the copyright disclaimer is automatically suppressed.
 
 \subsection{Credits}
 Any credits to a sponsoring agency should appear in the acknowledgments section, unless the agency requires different placement. If it is necessary to include this information on the front page, use
@@ -519,7 +465,7 @@ For example:
  supported by everybody.\}\}
 \end{small}
 \end{quote}
-Multiple \textbackslash thanks commands can be given. Each will result in a separate footnote indication in the author or title with the corresponding text at the botton of the first column of the document. Note that the \textbackslash thanks command is fragile. You will need to use \textbackslash protect.
+Multiple \textbackslash thanks commands can be given. Each will result in a separate footnote indication in the author or title with the corresponding text at the bottom of the first column of the document. Note that the \textbackslash thanks command is fragile. You will need to use \textbackslash protect.
 
 Please do not include \textbackslash pubnote commands in your document.
 
@@ -548,45 +494,46 @@ This is an example of an extract or quotation. Note the indent on both sides. Qu
 Use footnotes judiciously, taking into account that they interrupt the reading of the text. When required, they should be consecutively numbered throughout with superscript Arabic numbers. Footnotes should appear at the bottom of the page, separated from the text by a blank line space and a thin, half-point rule.
 
 \subsection{Headings and Sections}
-When necessary, headings should be used to separate major sections of your paper. Remember, you are writing a short paper, not a lengthy book! An overabundance of headings will tend to make your paper look more like an outline than a paper. The aaai2026.sty package will create headings for you. Do not alter their size nor their spacing above or below.
+When necessary, headings should be used to separate major sections of your paper. Remember, you are writing a short paper, not a lengthy book! An overabundance of headings will tend to make your paper look more like an outline than a paper. The aaai2027.sty package will create headings for you. Do not alter their size nor their spacing above or below.
 
 \subsubsection{Section Numbers.}
 The use of section numbers in AAAI Press papers is optional. To use section numbers in \LaTeX{}, uncomment the setcounter line in your document preamble and change the 0 to a 1. Section numbers should not be used in short poster papers and/or extended abstracts.
 
 \subsubsection{Section Headings.}
-Sections should be arranged and headed as follows:
+Sections must appear in the following order:
 \begin{enumerate}
 \item Main content sections
-\item Appendices (optional)
+\item Content Appendices (optional).  These appendices are considered part of the main paper, count towards page limits and and are subject to the same formatting and review requirements.
 \item Ethical Statement (optional, unnumbered)
-\item Acknowledgements (optional, unnumbered)
+\item Acknowledgments (optional, unnumbered)
 \item References (unnumbered)
+\item Supplementary Material / Technical Appendices (only if permitted by the conference). Policies regarding supplementary material vary across conferences: some require technical appendices to be submitted as separate documents, some permit them at submission time but do not publish them in the proceedings, and others do not allow them at all. Consult the conference website for the applicable instructions.
 \end{enumerate}
 
-\subsubsection{Appendices.}
-Any appendices must appear after the main content. If your main sections are numbered, appendix sections must use letters instead of arabic numerals. In \LaTeX{} you can use the \texttt{\textbackslash appendix} command to achieve this effect and then use \texttt{\textbackslash section\{Heading\}} normally for your appendix sections.
+\subsubsection{Content Appendices.}
+Content appendices must appear after the main content. If your main sections are numbered, appendix sections must use letters instead of arabic numerals. In \LaTeX{} you can use the \texttt{\textbackslash appendix} command to achieve this effect and then use \texttt{\textbackslash section\{Heading\}} normally for your appendix sections.
 
 \subsubsection{Ethical Statement.}
 You can write a statement about the potential ethical impact of your work, including its broad societal implications, both positive and negative. If included, such statement must be written in an unnumbered section titled \emph{Ethical Statement}.
 
 \subsubsection{Acknowledgments.}
-The acknowledgments section, if included, appears right before the references and is headed ``Acknowledgments". It must not be numbered even if other sections are (use \texttt{\textbackslash section*\{Acknowledgements\}} in \LaTeX{}). This section includes acknowledgments of help from associates and colleagues, credits to sponsoring agencies, financial support, and permission to publish. Please acknowledge other contributors, grant support, and so forth, in this section. Do not put acknowledgments in a footnote on the first page. If your grant agency requires acknowledgment of the grant on page 1, limit the footnote to the required statement, and put the remaining acknowledgments at the back. Please try to limit acknowledgments to no more than three sentences.
+The acknowledgments section, if included, appears right before the references and is headed ``Acknowledgments". It must not be numbered even if other sections are (use \texttt{\textbackslash section*\{Acknowledgments\}} in \LaTeX{}). This section includes acknowledgments of help from associates and colleagues, credits to sponsoring agencies, financial support, and permission to publish. Please acknowledge other contributors, grant support, and so forth, in this section. Do not put acknowledgments in a footnote on the first page. If your grant agency requires acknowledgment of the grant on page 1, limit the footnote to the required statement, and put the remaining acknowledgments at the back. Please try to limit acknowledgments to no more than three sentences.
 
 \subsubsection{References.}
 The references section should be labeled ``References" and must appear at the very end of the paper (don't end the paper with references, and then put a figure by itself on the last page). A sample list of references is given later on in these instructions. Please use a consistent format for references. Poorly prepared or sloppy references reflect badly on the quality of your paper and your research. Please prepare complete and accurate citations.
 
-\subsection{Illustrations and  Figures}
+\subsection{Illustrations and Figures}
 
 \begin{figure}[t]
 \centering
-\includegraphics[width=0.9\columnwidth]{figure1} % Reduce the figure size so that it is slightly narrower than the column. Don't use precise values for figure width.This setup will avoid overfull boxes.
+\includegraphics[width=0.9\columnwidth]{Figures/figure1} % Reduce the figure size so that it is slightly narrower than the column. Don't use precise values for figure width.This setup will avoid overfull boxes.
 \caption{Using the trim and clip commands produces fragile layers that can result in disasters (like this one from an actual paper) when the color space is corrected or the PDF combined with others for the final proceedings. Crop your figures properly in a graphics program -- not in LaTeX.}
 \label{fig1}
 \end{figure}
 
 \begin{figure*}[t]
 \centering
-\includegraphics[width=0.8\textwidth]{figure2} % Reduce the figure size so that it is slightly narrower than the column.
+\includegraphics[width=0.8\textwidth]{Figures/figure2} % Reduce the figure size so that it is slightly narrower than the column.
 \caption{Adjusting the bounding box instead of actually removing the unwanted data resulted multiple layers in this paper. It also needlessly increased the PDF size. In this case, the size of the unwanted layer doubled the paper's size, and produced the following surprising results in final production. Crop your figures properly in a graphics program. Don't just alter the bounding box.}
 \label{fig2}
 \end{figure*}
@@ -600,20 +547,18 @@ Your paper must compile in PDF\LaTeX{}. Consequently, all your figures must be .
 
 Figures, drawings, tables, and photographs should be placed throughout the paper on the page (or the subsequent page) where they are first discussed. Do not group them together at the end of the paper. If placed at the top of the paper, illustrations may run across both columns. Figures must not invade the top, bottom, or side margin areas. Figures must be inserted using the \textbackslash usepackage\{graphicx\}. Number figures sequentially, for example, figure 1, and so on. Do not use minipage to group figures.
 
-If you normally create your figures using pgfplots, please create the figures first, and then import them as pdfs with proper bounding boxes, as the bounding and trim boxes created by pfgplots are fragile and not valid.
+If you normally create your figures using pgfplots, note that pgfplots itself must not be used in your paper source (see Table~\ref{table2}). Pre-generate your figures externally, export them as PDF files, and import them with \textbackslash includegraphics. Bounding and trim boxes created by pgfplots are fragile and tend to create issues.
 
-When you include your figures, you must crop them \textbf{outside} of \LaTeX{}. The command \textbackslash includegraphics*[clip=true, viewport 0 0 10 10]{...} might result in a PDF that looks great, but the image is \textbf{not really cropped.} The full image can reappear (and obscure whatever it is overlapping) when page numbers are applied or color space is standardized. Figures \ref{fig1}, and \ref{fig2} display some unwanted results that often occur.
+When you include your figures, you must crop them \textbf{outside} of \LaTeX{}. The command \textbackslash includegraphics*[clip=true, viewport 0 0 10 10]{...} might result in a PDF that looks great, but the image is not really cropped, so \textbf{this is forbidden}. The full image can reappear (and obscure whatever it is overlapping) when page numbers are applied or color space is standardized. Figures \ref{fig1}, and \ref{fig2} display some unwanted results that often occur.
 
-If your paper includes illustrations that are not compatible with PDF\TeX{} (such as .eps or .ps documents), you will need to convert them. The epstopdf package will usually work for eps files. You will need to convert your ps files to PDF in either case.
+All figures must be in .jpg, .png, or .pdf format before submission. Pre-convert any EPS or PostScript illustrations using tools such as \texttt{epstopdf} (for EPS to PDF) or \texttt{ps2pdf} (for PostScript to PDF) outside of \LaTeX{}, and verify the resulting PDF for correct bounding boxes.
 
 \subsubsection {Figure Captions.}The illustration number and caption must appear \textit{under} the illustration. Labels and other text with the actual illustration must be at least nine-point type. However, the font and size of figure captions must be 10 point roman. Do not make them smaller, bold, or italic. (Individual words may be italicized if the context requires differentiation.)
 
 \subsection{Tables}
 
-\subsection{Tables}
-
 Tables should be presented in 10 point roman type. If necessary, they may be altered to 9 point type. You must not use \texttt{\textbackslash resizebox} or other commands that resize the entire table to make it smaller, because you can't control the final font size this way.
-If your table is too large you can use \texttt{\textbackslash setlength\{\textbackslash tabcolsep\}\{1mm\}} to compress the columns a bit or you can adapt the content (e.g.: reduce the decimal precision when presenting numbers, use shortened column titles, make some column duble-line to get it narrower).
+If your table is too large you can use \texttt{\textbackslash setlength\{\textbackslash tabcolsep\}\{1mm\}} to compress the columns a bit or you can adapt the content (e.g.: reduce the decimal precision when presenting numbers, use shortened column titles, make some column double-line to get it narrower). (Note: \texttt{\textbackslash setlength\{\textbackslash tabcolsep\}} is a permitted exception to the general \texttt{\textbackslash setlength} ban in Table~\ref{table1}.)
 
 Tables that do not fit in a single column must be placed across double columns. If your table won't fit within the margins even when spanning both columns and using the above techniques, you must split it in two separate tables.
 
@@ -629,7 +574,7 @@ You may not use low-resolution (such as 72 dpi) screen-dumps and GIF files---the
 
 
 \subsubsection{Using Color.}
-Use of color is restricted to figures only. It must be WACG 2.0 compliant. (That is, the contrast ratio must be greater than 4.5:1 no matter the font size.) It must be CMYK, NOT RGB. It may never be used for any portion of the text of your paper. The archival version of your paper will be printed in black and white and grayscale. The web version must be readable by persons with disabilities. Consequently, because conversion to grayscale can cause undesirable effects (red changes to black, yellow can disappear, and so forth), we strongly suggest you avoid placing color figures in your document. If you do include color figures, you must (1) use the CMYK (not RGB) colorspace and (2) be mindful of readers who may happen to have trouble distinguishing colors. Your paper must be decipherable without using color for distinction.
+Use of color should be limited to figures and minor text details (it is ok to colorize one word, but not an entire sentence). It must be WCAG 2.0 compliant. (That is, the contrast ratio must be greater than 4.5:1 no matter the font size.) It may never be used for any portion of the text of your paper. The archival version of your paper may be printed in grayscale. The web version should be readable by persons with disabilities. Consequently, because conversion to grayscale can cause undesirable effects (red changes to black, yellow can disappear, and so forth), we strongly suggest you test the figures in your document when converted to grayscale. Also, you should be mindful of readers who may happen to have trouble distinguishing colors. Hence, your paper must be decipherable without using color for distinction.
 
 \subsubsection{Drawings.}
 We suggest you use computer drawing software (such as Adobe Illustrator or, (if unavoidable), the drawing tools in Microsoft Word) to create your illustrations. Do not use Microsoft Publisher. These illustrations will look best if all line widths are uniform (half- to two-point in size), and you do not create labels over shaded areas. Shading should be 133 lines per inch if possible. Use Times Roman or Helvetica for all figure call-outs. \textbf{Do not use hairline width lines} --- be sure that the stroke width of all lines is at least .5 pt. Zero point lines will print on a laser printer, but will completely disappear on the high-resolution devices used by our printers.
@@ -685,7 +630,7 @@ quicksort (p:xs) = (quicksort lesser) ++ [p] ++ (quicksort greater)
 \end{listing}
 
 \subsection{References}
-The AAAI style includes a set of definitions for use in formatting references with BibTeX. These definitions make the bibliography style fairly close to the ones  specified in the Reference Examples appendix below. To use these definitions, you also need the BibTeX style file ``aaai2026.bst," available in the AAAI Author Kit on the AAAI web site. Then, at the end of your paper but before \textbackslash end{document}, you need to put the following lines:
+The AAAI style includes a set of definitions for use in formatting references with BibTeX. These definitions make the bibliography style fairly close to the ones  specified in the Reference Examples appendix below. To use these definitions, you also need the BibTeX style file ``aaai2027.bst," available in the AAAI Author Kit on the AAAI web site. Then, at the end of your paper but before \textbackslash end{document}, you need to put the following lines:
 
 \begin{quote}
 \begin{small}
@@ -693,7 +638,7 @@ The AAAI style includes a set of definitions for use in formatting references wi
 \end{small}
 \end{quote}
 
-Please note that the aaai2026.sty class already sets the bibliographystyle for you, so you do not have to place any \textbackslash bibliographystyle command in the document yourselves. The aaai2026.sty file is incompatible with the hyperref and navigator packages. If you use either, your references will be garbled and your paper will be returned to you.
+Please note that the aaai2027.sty class already sets the bibliographystyle for you, so you do not have to place any \textbackslash bibliographystyle command in the document yourselves. The aaai2027.sty file is incompatible with the hyperref and navigator packages. If you use either, your references will be garbled and your paper will be returned to you.
 
 References may be the same size as surrounding text.
 However, in this section (only), you may reduce the size to {\em \textbackslash small} (9pt) if your paper exceeds the allowable number of pages. Making it any smaller than 9 point with 10 point linespacing, however, is not allowed.
@@ -711,7 +656,7 @@ You may also use any of the \emph{natbib} citation commands.
 
 
 \section{Proofreading Your PDF}
-Please check all the pages of your PDF file. The most commonly forgotten element is the acknowledgements --- especially the correct grant number. Authors also commonly forget to add the metadata to the source, use the wrong reference style file, or don't follow the capitalization rules or comma placement for their author-title information properly. A final common problem is text (expecially equations) that runs into the margin. You will need to fix these common errors before submitting your file.
+Please check all the pages of your PDF file. The most commonly forgotten element is the acknowledgments --- especially the correct grant number. Authors also commonly forget to add the metadata to the source, use the wrong reference style file, or don't follow the capitalization rules or comma placement for their author-title information properly. A final common problem is text (especially equations) that runs into the margin. You will need to fix these common errors before submitting your file.
 
 \section{Improperly Formatted Files }
 In the past, AAAI has corrected improperly formatted files submitted by the authors. Unfortunately, this has become an increasingly burdensome expense that we can no longer absorb). Consequently, if your file is improperly formatted, it will be returned to you for correction.
@@ -734,33 +679,74 @@ Washington, DC 20004 USA\\
 \end{quote}
 
 \section{Additional Resources}
-\LaTeX{} is a difficult program to master. If you've used that software, and this document didn't help or some items were not explained clearly, we recommend you read Michael Shell's excellent document (testflow doc.txt V1.0a 2002/08/13) about obtaining correct PS/PDF output on \LaTeX{} systems. (It was written for another purpose, but it has general application as well). It is available at www.ctan.org in the tex-archive.
+\LaTeX{} is a difficult program to master. If you encounter issues producing correct PDF output, please consult your TeX distribution documentation (TeX Live or MiKTeX) and ensure you are using an up-to-date PDF\LaTeX{} workflow. Most compilation and font issues can be resolved by updating your distribution and avoiding deprecated packages.
 
 \appendix
 \section{Reference Examples}
 \label{sec:reference_examples}
 
-\nobibliography*
 Formatted bibliographies should look like the following examples. You should use BibTeX to generate the references. Missing fields are unacceptable when compiling references, and usually indicate that you are using the wrong type of entry (BibTeX class).
 
-\paragraph{Book with multiple authors~\nocite{em:86}} Use the \texttt{@book} class.\\[.2em]
-\bibentry{em:86}.
+\paragraph{Book with multiple authors} Use the \texttt{@book} class.\\[.2em]
+\nocite{em:86}
+%%BIBENTRY-BEGIN:em:86|.%%
+Engelmore, R.; and Morgan, A., eds. 1986.
+\newblock \emph{Blackboard Systems}.
+\newblock Reading, Mass.: Addison-Wesley.
+%%BIBENTRY-END:em:86%%
 
-\paragraph{Journal and magazine articles~\nocite{r:80, hcr:83}} Use the \texttt{@article} class.\\[.2em]
-\bibentry{r:80}.\\[.2em]
-\bibentry{hcr:83}.
+\paragraph{Journal and magazine articles} Use the \texttt{@article} class.\\[.2em]
+\nocite{r:80}
+%%BIBENTRY-BEGIN:r:80|.\\[.2em]%%
+Robinson, A.~L. 1980.
+\newblock New Ways to Make Microcircuits Smaller.
+\newblock \emph{Science}, 208(4447): 1019--1022.\\[.2em]
+%%BIBENTRY-END:r:80%%
+\nocite{hcr:83}
+%%BIBENTRY-BEGIN:hcr:83|.%%
+Hasling, D.~W.; Clancey, W.~J.; and Rennels, G. 1984.
+\newblock Strategic explanations for a diagnostic consultation system.
+\newblock \emph{International Journal of Man-Machine Studies}, 20(1): 3--19.
+%%BIBENTRY-END:hcr:83%%
 
-\paragraph{Proceedings paper published by a society, press or publisher~\nocite{c:83, c:84}} Use the \texttt{@inproceedings} class. You may abbreviate the \emph{booktitle} field, but make sure that the conference edition is clear.\\[.2em]
-\bibentry{c:84}.\\[.2em]
-\bibentry{c:83}.
+\paragraph{Proceedings paper published by a society, press or publisher} Use the \texttt{@inproceedings} class. You may abbreviate the \emph{booktitle} field, but make sure that the conference edition is clear.\\[.2em]
+\nocite{c:84}
+%%BIBENTRY-BEGIN:c:84|.\\[.2em]%%
+Clancey, W.~J. 1984.
+\newblock {Classification Problem Solving}.
+\newblock In \emph{Proceedings of the Fourth National Conference on Artificial
+  Intelligence}, 45--54. Menlo Park, Calif.: AAAI Press.\\[.2em]
+%%BIBENTRY-END:c:84%%
+\nocite{c:83}
+%%BIBENTRY-BEGIN:c:83|.%%
+Clancey, W.~J. 1983.
+\newblock {Communication, Simulation, and Intelligent Agents: Implications of
+  Personal Intelligent Machines for Medical Education}.
+\newblock In \emph{Proceedings of the Eighth International Joint Conference on
+  Artificial Intelligence {(IJCAI-83)}}, 556--560. Menlo Park, Calif: {IJCAI
+  Organization}.
+%%BIBENTRY-END:c:83%%
 
-\paragraph{University technical report~\nocite{r:86}} Use the \texttt{@techreport} class.\\[.2em]
-\bibentry{r:86}.
+\paragraph{University technical report} Use the \texttt{@techreport} class.\\[.2em]
+\nocite{r:86}
+%%BIBENTRY-BEGIN:r:86|.%%
+Rice, J. 1986.
+\newblock {Poligon: A System for Parallel Problem Solving}.
+\newblock Technical Report KSL-86-19, Dept.\ of Computer Science, Stanford
+  Univ.
+%%BIBENTRY-END:r:86%%
 
-\paragraph{Dissertation or thesis~\nocite{c:79}} Use the \texttt{@phdthesis} class.\\[.2em]
-\bibentry{c:79}.
+\paragraph{Dissertation or thesis} Use the \texttt{@phdthesis} class.\\[.2em]
+\nocite{c:79}
+%%BIBENTRY-BEGIN:c:79|.%%
+Clancey, W.~J. 1979.
+\newblock \emph{{Transfer of Rule-Based Expertise through a Tutorial
+  Dialogue}}.
+\newblock {Ph.D.} diss., Dept.\ of Computer Science, Stanford Univ., Stanford,
+  Calif.
+%%BIBENTRY-END:c:79%%
 
-\paragraph{Forthcoming publication~\nocite{c:21}} Use the \texttt{@misc} class with a \texttt{note="Forthcoming"} annotation.
+\paragraph{Forthcoming publication} Use the \texttt{@misc} class with a \texttt{note="Forthcoming"} annotation.
 \begin{quote}
 \begin{footnotesize}
 \begin{verbatim}
@@ -771,9 +757,14 @@ Formatted bibliographies should look like the following examples. You should use
 \end{verbatim}
 \end{footnotesize}
 \end{quote}
-\bibentry{c:21}.
+\nocite{c:21}
+%%BIBENTRY-BEGIN:c:21|.%%
+Clancey, W.~J. 2021.
+\newblock {The Engineering of Qualitative Models}.
+\newblock Forthcoming.
+%%BIBENTRY-END:c:21%%
 
-\paragraph{ArXiv paper~\nocite{c:22}} Fetch the BibTeX entry from the "Export Bibtex Citation" link in the arXiv website. Notice it uses the \texttt{@misc} class instead of the \texttt{@article} one, and that it includes the \texttt{eprint} and \texttt{archivePrefix} keys.
+\paragraph{ArXiv paper} Fetch the BibTeX entry from the ``Export Bibtex Citation" link in the arXiv website. Notice it uses the \texttt{@misc} class instead of the \texttt{@article} one, and that it includes the \texttt{eprint} and \texttt{archivePrefix} keys.
 \begin{quote}
 \begin{footnotesize}
 \begin{verbatim}
@@ -785,9 +776,15 @@ Formatted bibliographies should look like the following examples. You should use
 \end{verbatim}
 \end{footnotesize}
 \end{quote}
-\bibentry{c:22}.
+\nocite{c:22}
+%%BIBENTRY-BEGIN:c:22|.%%
+Vaswani, A.; Shazeer, N.; Parmar, N.; Uszkoreit, J.; Jones, L.; Gomez, A.~N.;
+  Kaiser, L.; and Polosukhin, I. 2023.
+\newblock Attention Is All You Need.
+\newblock arXiv:1706.03762.
+%%BIBENTRY-END:c:22%%
 
-\paragraph{Website or online resource~\nocite{c:23}} Use the \texttt{@misc} class. Add the url in the \texttt{howpublished} field and the date of access in the \texttt{note} field:
+\paragraph{Website or online resource} Use the \texttt{@misc} class. Add the url in the \texttt{howpublished} field and the date of access in the \texttt{note} field:
 \begin{quote}
 \begin{footnotesize}
 \begin{verbatim}
@@ -799,19 +796,26 @@ Formatted bibliographies should look like the following examples. You should use
 \end{verbatim}
 \end{footnotesize}
 \end{quote}
-\bibentry{c:23}.
+\nocite{c:23}
+%%BIBENTRY-BEGIN:c:23|.%%
+{NASA}. 2015.
+\newblock Pluto: The 'Other' Red Planet.
+\newblock \url{https://www.nasa.gov/nh/pluto-the-other-red-planet}.
+\newblock Accessed: 2018-12-06.
+%%BIBENTRY-END:c:23%%
 
-\vspace{.2em}
-For the most up to date version of the AAAI reference style, please consult the \textit{AI Magazine} Author Guidelines at \url{https://aaai.org/ojs/index.php/aimagazine/about/submissions#authorGuidelines}
-
-\section{Acknowledgments}
+\section*{Acknowledgments}
 AAAI is especially grateful to Peter Patel Schneider for his work in implementing the original aaai.sty file, liberally using the ideas of other style hackers, including Barbara Beeton. We also acknowledge with thanks the work of George Ferguson for his guide to using the style and BibTeX files --- which has been incorporated into this document --- and Hans Guesgen, who provided several timely modifications, as well as the many others who have, from time to time, sent in suggestions on improvements to the AAAI style. We are especially grateful to Francisco Cruz, Marc Pujol-Gonzalez, and Mico Loretan for the improvements to the Bib\TeX{} and \LaTeX{} files made in 2020.
 
-The preparation of the \LaTeX{} and Bib\TeX{} files that implement these instructions was supported by Schlumberger Palo Alto Research, AT\&T Bell Laboratories, Morgan Kaufmann Publishers, The Live Oak Press, LLC, and AAAI Press. Bibliography style changes were added by Sunil Issar. \verb+\+pubnote was added by J. Scott Penberthy. George Ferguson added support for printing the AAAI copyright slug. Additional changes to aaai2026.sty and aaai2026.bst have been made by Francisco Cruz and Marc Pujol-Gonzalez.
+The preparation of the \LaTeX{} and Bib\TeX{} files that implement these instructions was supported by Schlumberger Palo Alto Research, AT\&T Bell Laboratories, Morgan Kaufmann Publishers, The Live Oak Press, LLC, and AAAI Press. Bibliography style changes were added by Sunil Issar. \verb+\+pubnote was added by J. Scott Penberthy. George Ferguson added support for printing the AAAI copyright slug. Additional changes to aaai2027.sty and aaai2027.bst have been made by Francisco Cruz, Marc Pujol-Gonzalez, and Mico Loretan.
 
 \bigskip
 \noindent Thank you for reading these instructions carefully. We look forward to receiving your electronic files!
 
-\bibliography{aaai2026}
+\bibliography{aaai2027}
+
+% Check whether the conference requires a reproducibility checklist to be included in the paper.
+% If so, you can uncomment the following line and ajust the path to include it.
+% \input{ReproducibilityChecklist.tex}
 
 \end{document}
